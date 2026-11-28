@@ -1,9 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-11-27T17:39:19.676Z",
-    "autoUpdated": [
-      "strix-launch-14"
-    ]
+    "lastUpdated": "2026-11-28T16:23:40.689Z",
+    "autoUpdated": []
   },
   "missions": [
     {
@@ -2955,11 +2953,11 @@
       "launched": "18 dec 2026",
       "objective": "Lancering van de tweede Metop-SG B-weersatelliet van EUMETSAT in een zonsynchrone baan.",
       "body": "Sun-Synchronous Orbit",
-      "highlight": "Gepland voor 31 december 2026 met Ariane 62",
+      "highlight": "Gepland voor 18 december 2026",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
-      "description": "Metop-SG B1 is de tweede van de tweede generatie Metop-weersatellieten van EUMETSAT. De lancering staat gepland voor 31 december 2026 met een Ariane 62-raket van Arianespace. De satelliet wordt in een zonsynchrone baan geplaatst.",
+      "description": "Metop-SG B1 is de tweede van EUMETSAT's tweede generatie Metop-weersatellieten. De lancering staat gepland voor 18 december 2026 met een Ariane 62-raket van Arianespace. De satelliet wordt in een zonsynchrone baan gebracht.",
       "vehicle": "Ariane 62",
       "launchSite": "Ariane Launch Area 4",
       "duration": "Onbekend",
@@ -2990,7 +2988,7 @@
         "zonnesynchrone baan",
         "arianespace"
       ],
-      "_lastClaudeUpdate": "2026-10-29T14:38:41.831Z",
+      "_lastClaudeUpdate": "2026-11-28T16:23:31.766Z",
       "launchPrecision": "Minute"
     },
     {
@@ -3296,11 +3294,11 @@
       "launched": "6 jan 2027",
       "objective": "Demonstratievlucht van de Astrobotic Griffin-lander met de FLIP-rover van Astrolab naar de maan.",
       "body": "Maan",
-      "highlight": "Gepland voor 31 december 2026",
+      "highlight": "Gepland voor 6 januari 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
-      "description": "Griffin Mission One is een demonstratievlucht van de Astrobotic Griffin-lander en diens motoren. De missie was oorspronkelijk gecontracteerd voor de NASA VIPER-missie, maar die payload-slot is nu ingevuld door de FLIP (FLEX Lunar Innovation Platform) maanrover van Astrolab. De lancering staat gepland voor eind december 2026 met een Falcon Heavy.",
+      "description": "Griffin Mission One is een demonstratievlucht van de Astrobotic Griffin-lander en zijn motoren. De missie was oorspronkelijk gecontracteerd voor de NASA VIPER-missie, maar die vrije plek wordt nu ingenomen door de FLIP (FLEX Lunar Innovation Platform) maanrover van Astrolab. De lancering staat gepland voor 6 januari 2027 met een Falcon Heavy.",
       "vehicle": "Falcon Heavy",
       "launchSite": "Launch Complex 39A",
       "duration": "Onbekend",
@@ -3324,9 +3322,11 @@
         "griffin-lander",
         "astrolab flip",
         "maanlander",
-        "astrolab"
+        "astrolab",
+        "griffin",
+        "flip"
       ],
-      "_lastClaudeUpdate": "2026-10-29T14:38:46.081Z",
+      "_lastClaudeUpdate": "2026-11-28T16:23:36.130Z",
       "launchPrecision": "Day"
     },
     {
@@ -5956,7 +5956,7 @@
       "status": "gepland",
       "soort": "lancering",
       "launched": "29 nov 2026",
-      "launchPrecision": "Minute",
+      "launchPrecision": "Second",
       "objective": "Geclassificeerde missie voor de United States Space Force naar een lage aardbaan.",
       "body": "Low Earth Orbit",
       "highlight": "Lancering gepland: 29 nov 2026",
