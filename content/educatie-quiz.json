@@ -1474,6 +1474,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-11-28",
+      "slug": "nasas-ng-25-mission-to-launch-pioneering-space-crops-researc",
+      "titel": "Bevoorradingsvlucht NG-25 brengt nieuwe ruimtemoestuin en minibreinen naar het ISS",
+      "beg": {
+        "q": "Waarom is het in de ruimte lastig om planten water te geven?",
+        "options": [
+          "Water wordt in de ruimte door zonlicht onmiddellijk in gas omgezet",
+          "Water zakt daar niet vanzelf naar de wortels, maar blijft zweven of als laagje ergens hangen",
+          "Water bevriest in de ruimte meteen tot een harde klomp ijs",
+          "Planten nemen in de ruimte helemaal geen water op"
+        ],
+        "correct": 1,
+        "explain": "Op het ISS is bijna geen zwaartekracht te voelen, dus water valt niet naar beneden. Het vormt zwevende druppels of blijft als laagje aan wortels en onderdelen plakken. Daarom is een slim watersysteem nodig; op aarde zorgt de zwaartekracht hier gratis voor."
+      },
+      "ama": {
+        "q": "Waarom werkt gewoon gieten niet in de microzwaartekracht van het ISS?",
+        "options": [
+          "Aarde in potten kan in de ruimte geen water vasthouden door de straling",
+          "Zonder merkbare zwaartekracht stroomt water niet naar beneden; oppervlaktespanning bepaalt dan hoe het zich gedraagt",
+          "Het water is in een baan om de aarde veel lichter en verdampt daardoor direct",
+          "De luchtdruk aan boord is te laag om water vloeibaar te houden"
+        ],
+        "correct": 1,
+        "explain": "In vrije val rond de aarde voelen ISS en inhoud vrijwel geen gewicht, dus water zakt niet naar de wortels. Oppervlaktespanning en kleefkrachten bepalen dan waar het water blijft. Daarom gebruiken ruimtekweeksystemen vaak capillaire werking of actieve pompen om water gericht aan te voeren."
+      },
+      "pro": {
+        "q": "Welk natuurkundig mechanisme domineert de vloeistofverdeling in een wortelzone in microzwaartekracht, nu hydrostatische druk vrijwel wegvalt?",
+        "options": [
+          "Convectie door dichtheidsverschillen, omdat die in microzwaartekracht juist sterker wordt",
+          "Centrifugaalkracht door de baanbeweging van het ISS rond de aarde, die water naar buiten drijft",
+          "Oppervlaktespanning en capillaire krachten, omdat het Bondgetal ruim onder 1 komt",
+          "Hydrostatische druk, omdat de baansnelheid de zwaartekracht verdubbelt"
+        ],
+        "correct": 2,
+        "explain": "Het Bondgetal Bo = ρgL²/σ vergelijkt zwaartekracht met oppervlaktespanning. Bij effectieve g ≈ 10⁻⁶ g₀ wordt Bo veel kleiner dan 1, dus capillaire krachten bepalen het gedrag. Natuurlijke convectie verdwijnt juist grotendeels, wat ook de gas- en warmtetransport rond planten verandert."
+      }
+    },
+    {
       "datum": "2026-11-27",
       "slug": "nasas-ng-25-mission-to-launch-pioneering-space-crops-researc",
       "titel": "Bevoorradingsvlucht NG-25 brengt nieuwe ruimtemoestuin en minibreinen naar het ISS",
@@ -1966,45 +2004,7 @@
         "correct": 3,
         "explain": "De beschikbare brandstof is evenredig met M en het verbruik met L, dus t ∝ M/L ∝ M^-2,5. Voor M = 10 geeft dat 10^2,5 ≈ 300 keer korter. Bij zeer zware sterren vlakt de relatie af, maar de orde van grootte klopt."
       }
-    },
-    {
-      "datum": "2026-11-14",
-      "slug": "gemini-astronaut-photos-inspired-early-earth-observation-pro",
-      "titel": "Foto's van Gemini-astronauten legden de basis voor Landsat",
-      "beg": {
-        "q": "Waarom is een foto van de aarde die vanuit een baan om de aarde is gemaakt nuttig voor wetenschappers?",
-        "options": [
-          "Je kunt in één keer een groot gebied overzien en zo veranderingen op het land zien",
-          "Foto's uit de ruimte tonen alleen de wolken, en die zijn belangrijk voor het weer",
-          "Alleen vanuit de ruimte kun je mensen en huizen op de grond zien",
-          "Foto's uit de ruimte laten zien hoe het binnenin de aarde eruitziet"
-        ],
-        "correct": 0,
-        "explain": "Vanuit een baan zie je enorme gebieden tegelijk, zoals rivieren, bossen en landbouwgrond. De foto's van de Gemini-astronauten lieten zien hoe handig dat is, en dat leidde uiteindelijk tot de Landsat-satellieten."
-      },
-      "ama": {
-        "q": "Welke ontwikkeling werd mede in gang gezet door de foto's van de Gemini-astronauten?",
-        "options": [
-          "De bouw van het internationale ruimtestation ISS",
-          "De eerste weersatelliet in een geostationaire baan",
-          "Het ontwerp van de maanlander voor Apollo",
-          "Het Landsat-programma voor aardobservatie, via het EROS-programma"
-        ],
-        "correct": 3,
-        "explain": "Volgens William Pecora van de USGS werd het EROS-programma in 1966 bedacht als gevolg van het nut van de orbitale fotografie van Mercury en Gemini. EROS baande de weg voor Landsat, dat nog steeds actief is."
-      },
-      "pro": {
-        "q": "Wat maakt vanuit een baan om de aarde genomen beelden bijzonder geschikt voor onderzoek naar aardse hulpbronnen en landgebruik?",
-        "options": [
-          "In de ruimte is er geen atmosfeer, dus wolken en nevel storen nooit",
-          "Beelden uit de ruimte kunnen direct de diepte van ertslagen onder de grond meten",
-          "Een satelliet in een lage baan staat boven één punt stil en kan dat gebied continu filmen",
-          "Een satelliet in een lage baan kan met dezelfde sensor herhaaldelijk grote delen van het oppervlak systematisch en uniform in kaart brengen"
-        ],
-        "correct": 3,
-        "explain": "Een satelliet in een lage baan overvliegt steeds nieuwe stroken van de aarde en komt periodiek terug, waardoor je grote gebieden consistent en herhaald kunt vergelijken. Daarom is Landsat zo geschikt voor het volgen van veranderingen. Een lage baan staat niet stil boven één punt, en wolken verstoren optische beelden wel degelijk."
-      }
     }
   ],
-  "bijgewerkt": "2026-11-27T17:35:17.197Z"
+  "bijgewerkt": "2026-11-28T16:17:30.658Z"
 }
