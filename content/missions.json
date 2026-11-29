@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "lastUpdated": "2026-11-28T16:23:40.689Z",
+    "lastUpdated": "2026-11-29T16:30:08.398Z",
     "autoUpdated": []
   },
   "missions": [
@@ -5955,11 +5955,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "29 nov 2026",
-      "launchPrecision": "Second",
+      "launched": "30 nov 2026",
+      "launchPrecision": "Minute",
       "objective": "Geclassificeerde missie voor de United States Space Force naar een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 29 nov 2026",
+      "highlight": "Lancering gepland: 30 nov 2026",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -5971,7 +5971,7 @@
       "missionUrl": "https://www.spaceforce.mil/",
       "timeline": [
         {
-          "date": "29 nov 2026",
+          "date": "30 nov 2026",
           "event": "Geplande lancering van USSF-380"
         }
       ],
