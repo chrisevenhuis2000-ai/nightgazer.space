@@ -1474,6 +1474,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-11-29",
+      "slug": "apod-2026-november-29-barnard-68-dark-molecular-cloud",
+      "titel": "Barnard 68: het donkere 'gat' in de hemel waar een nieuwe ster kan ontstaan",
+      "beg": {
+        "q": "Waarom kunnen astronomen met een infraroodcamera wel door een donkere wolk als Barnard 68 heen kijken, terwijl dat met het blote oog niet lukt?",
+        "options": [
+          "Infraroodlicht is sneller dan zichtbaar licht en schiet daardoor door de wolk",
+          "Infraroodcamera's maken de wolk zelf lichter door hem te verwarmen",
+          "Infraroodlicht heeft een langere golflengte en wordt veel minder door stofdeeltjes tegengehouden",
+          "In infrarood is de wolk doorzichtig omdat hij daarin zelf geen stof bevat"
+        ],
+        "correct": 2,
+        "explain": "Stofdeeltjes houden licht met een korte golflengte, zoals zichtbaar licht, veel beter tegen dan infraroodlicht met een langere golflengte. Daarom kijkt bijvoorbeeld de James Webb-telescoop met infrarood dwars door stofwolken heen. Alle soorten licht reizen in vacuüm even snel."
+      },
+      "ama": {
+        "q": "Waarom wordt het licht van achtergrondsterren door het stof in Barnard 68 sterk verzwakt in zichtbaar licht, maar veel minder in nabij-infrarood?",
+        "options": [
+          "Het moleculaire gas zendt in infrarood juist extra licht uit dat de verzwakking opheft",
+          "Stofdeeltjes verstrooien en absorberen korte golflengtes veel efficiënter dan lange golflengtes",
+          "Sterren zenden achter een wolk bij voorkeur infraroodlicht uit",
+          "Infraroodstraling wordt door de zwaartekracht van de wolk naar ons toe gebogen"
+        ],
+        "correct": 1,
+        "explain": "De extinctie door stof neemt sterk af met toenemende golflengte, omdat de stofkorrels klein zijn, ongeveer van de orde van de golflengte van zichtbaar licht. Daardoor schijnt een ster in het infrarood veel minder verzwakt door de wolk. Door die verzwakking te meten kunnen astronomen ook de stofverdeling in de wolk in kaart brengen."
+      },
+      "pro": {
+        "q": "Welke eigenschap van interstellair stof verklaart dat de extinctie A_λ in een donkere wolk als Barnard 68 sterk afneemt van optisch naar nabij-infrarood?",
+        "options": [
+          "Het stof is bij infrarode golflengtes volledig geïoniseerd en daardoor transparant",
+          "Het stof koelt af tot onder de 3 K, waardoor het infrarood niet meer absorbeert",
+          "De Doppler-roodverschuiving door de wolk verplaatst het licht uit het absorberende bereik",
+          "De korrelgrootte is vergelijkbaar met of kleiner dan optische golflengtes, waardoor de extinctiedoorsnede bij langere golflengtes afneemt"
+        ],
+        "correct": 3,
+        "explain": "Voor korrels met een grootte rond of onder de golflengte neemt de extinctiedoorsnede sterk af met toenemende golflengte, ruwweg als een afnemende machtswet. Daardoor is A_K maar een klein deel van A_V, en lichten achtergrondsterren in nabij-infrarood wel door de wolk heen. De kleurverandering van die sterren wordt gebruikt om de kolomdichtheid van het stof te meten."
+      }
+    },
+    {
       "datum": "2026-11-28",
       "slug": "nasas-ng-25-mission-to-launch-pioneering-space-crops-researc",
       "titel": "Bevoorradingsvlucht NG-25 brengt nieuwe ruimtemoestuin en minibreinen naar het ISS",
@@ -1966,45 +2004,7 @@
         "correct": 3,
         "explain": "De extinctie door interstellair stof daalt sterk met de golflengte, grofweg als een machtswet. Daardoor is de extinctie in het infrarood een fractie van die in het visuele. Stof zendt zelf juist wel thermische infraroodstraling uit, waardoor het ook direct zichtbaar wordt."
       }
-    },
-    {
-      "datum": "2026-11-15",
-      "slug": "apod-2026-november-13-ngc-206-and-the-star-clouds-of-androme",
-      "titel": "NGC 206: een reusachtige sterrenwolk in de Andromedanevel",
-      "beg": {
-        "q": "Waarom vertelt de felblauwe kleur van de sterren in NGC 206 ons dat die sterren jong zijn?",
-        "options": [
-          "Sterren worden blauw zodra ze net uit hun gaswolk zijn gekomen en worden daarna vanzelf rood.",
-          "Blauwe sterren zijn zware, hete sterren die hun brandstof snel opmaken en dus maar kort leven.",
-          "Stof in Andromeda kleurt alle sterren blauw, dus de kleur zegt iets over de stof en niet over de leeftijd.",
-          "Blauw licht is het enige licht dat de lange reis van 2,5 miljoen lichtjaar overleeft."
-        ],
-        "correct": 1,
-        "explain": "Zware sterren zijn heet en stralen blauw licht uit, maar ze verbruiken hun brandstof zo snel dat ze maar kort bestaan. Als je ze nog ziet, zijn ze dus kosmisch gezien net geboren. Stof maakt licht juist roder, niet blauwer."
-      },
-      "ama": {
-        "q": "Onze zon wordt ongeveer 10 miljard jaar oud; hoe lang leeft een hete blauwe ster van ongeveer 20 zonsmassa's, zoals in NGC 206, ruwweg?",
-        "options": [
-          "Ongeveer 1 miljard jaar.",
-          "Ongeveer 10 duizend jaar.",
-          "Ongeveer 10 miljoen jaar.",
-          "Ongeveer 10 miljard jaar, want alle sterren leven even lang."
-        ],
-        "correct": 2,
-        "explain": "Een ster van 20 zonsmassa's is veel lichtkrachtiger en leeft in de orde van tien miljoen jaar. Daarom zijn de jongste zware sterren in NGC 206 minder dan 10 miljoen jaar oud. Zulke sterren eindigen als supernova."
-      },
-      "pro": {
-        "q": "Als de lichtkracht van hoofdreekssterren ruwweg schaalt als L ∝ M^3.5, met welke factor is de hoofdreeksleeftijd van een ster van 10 zonsmassa's dan ongeveer korter dan die van de zon?",
-        "options": [
-          "Ongeveer een factor 30, want t ∝ M^-1,5.",
-          "Ongeveer een factor 3000, want t ∝ M^-3,5.",
-          "Ongeveer een factor 3, want t ∝ M^-0,5.",
-          "Ongeveer een factor 300, want t ∝ M/L ∝ M^-2,5."
-        ],
-        "correct": 3,
-        "explain": "De beschikbare brandstof is evenredig met M en het verbruik met L, dus t ∝ M/L ∝ M^-2,5. Voor M = 10 geeft dat 10^2,5 ≈ 300 keer korter. Bij zeer zware sterren vlakt de relatie af, maar de orde van grootte klopt."
-      }
     }
   ],
-  "bijgewerkt": "2026-11-28T16:17:30.658Z"
+  "bijgewerkt": "2026-11-29T16:21:57.616Z"
 }
