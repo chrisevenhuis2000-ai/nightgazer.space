@@ -1,7 +1,9 @@
 {
   "_meta": {
-    "lastUpdated": "2026-11-29T16:30:08.398Z",
-    "autoUpdated": []
+    "lastUpdated": "2026-11-30T20:30:19.877Z",
+    "autoUpdated": [
+      "ussf-380"
+    ]
   },
   "missions": [
     {
@@ -5953,13 +5955,13 @@
       "name": "USSF-380",
       "agency": "SpaceX",
       "agencyColor": "#3dcfdf",
-      "status": "gepland",
+      "status": "voltooid",
       "soort": "lancering",
       "launched": "30 nov 2026",
-      "launchPrecision": "Minute",
+      "launchPrecision": "Second",
       "objective": "Geclassificeerde missie voor de United States Space Force naar een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 30 nov 2026",
+      "highlight": "Gelanceerd op 30 nov 2026 met Falcon 9",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -5972,7 +5974,7 @@
       "timeline": [
         {
           "date": "30 nov 2026",
-          "event": "Geplande lancering van USSF-380"
+          "event": "Gelanceerd"
         }
       ],
       "facts": [],
