@@ -60,9 +60,9 @@ const GIDSEN: Gids[] = [
   },
   {
     href: '/gidsen/noorderlicht/', soort: 'Noorderlicht', kop: 'Noorderlicht zien in Nederland',
-    tekst: 'Vanaf welke Kp-index het kan, waar en hoe laat je kijkt, en hoe je het met je telefoon vastlegt.',
-    meta: '7 vragen beantwoord', actie: 'Lees de gids',
-    beeld: { nasaId: 'iss072e159172', titel: 'Noorderlicht gezien vanaf het ISS, oktober 2024', credit: 'NASA', pos: '45% 58%' },
+    tekst: 'Hoe het ontstaat, vanaf welke Kp-index je het ziet, en waar en wanneer je kijkt.',
+    meta: 'Met 3D-schets om zelf te draaien', actie: 'Lees de gids',
+    beeld: { nasaId: 'iss072e188141', titel: 'Groen noorderlicht gezien vanaf het ISS, november 2024', credit: 'NASA', pos: '50% 60%' },
   },
   {
     href: '/sterrenkijken/hemelkalender/', soort: `Hemelkalender ${KALENDER_JAAR}`, kop: 'Het hele hemeljaar aan de muur',
