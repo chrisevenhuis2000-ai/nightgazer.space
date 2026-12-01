@@ -27,6 +27,7 @@ const POOL: [number, number] = [80.65, -72.68] // geomagnetische noordpool
 const NL: [number, number] = [53.2, 6.6]       // Groningen
 const OMWENTELING = 48                  // seconden per rondje
 const DEELTJES = 240
+const ZON_RITME = 11           // seconden tussen twee uitbarstingen in de schets
 
 const kleur = {
   wind: '242,196,109',
@@ -96,7 +97,7 @@ export default function Ontstaan3D() {
   const canvas = useRef<HTMLCanvasElement>(null)
   const [kp, setKp] = useState(6)
   const [loopt, setLoopt] = useState(true)
-  const staat = useRef({ kp: 6, loopt: true, yaw: -0.62, pitch: 0.34, theta: 1.9, sleep: null as null | { x: number; y: number; yaw: number; pitch: number } })
+  const staat = useRef({ kp: 6, loopt: true, yaw: -0.62, pitch: 0.34, theta: 1.9, tijd: 0, sleep: null as null | { x: number; y: number; theta: number; pitch: number } })
   const teken = useRef<() => void>(() => {})
 
   useEffect(() => { staat.current.kp = kp; teken.current() }, [kp])
@@ -294,14 +295,35 @@ export default function Ontstaan3D() {
          ligt net buiten de linkerrand, zodat een rustige sikkel in beeld blijft. */
       const zs = Math.max(Math.min(H * 0.7, W * 0.42), 150)
       const zx = -zs * 0.16, zy = cy, zr = zs * 1.1
+      /* De zon leeft: de gloed ademt, de schijf draait langzaam, en om de
+         ZON_RITME seconden volgt een uitbarsting richting de aarde. */
+      const fase = (st.tijd % ZON_RITME) / ZON_RITME
+      const uitbarsting = fase < 0.16 ? Math.sin((fase / 0.16) * Math.PI) : 0
+      const adem = 0.45 * (1 + 0.12 * Math.sin(st.tijd * 1.1)) + 0.2 * uitbarsting
       const g = ctx.createRadialGradient(zx, zy, zs * 0.3, zx, zy, zr)
-      g.addColorStop(0, 'rgba(255,190,110,0.45)')
+      g.addColorStop(0, `rgba(255,190,110,${adem.toFixed(3)})`)
       g.addColorStop(0.3, 'rgba(240,130,60,0.12)')
       g.addColorStop(1, 'rgba(200,90,40,0)')
       ctx.fillStyle = g
       ctx.fillRect(0, 0, W, H)
       if (zonBeeld.width) {
-        ctx.drawImage(zonBeeld, zx - zs / 2, zy - zs / 2, zs, zs)
+        ctx.save()
+        ctx.translate(zx, zy)
+        ctx.rotate(Math.sin(st.tijd * 0.05) * 0.35)
+        ctx.drawImage(zonBeeld, -zs / 2, -zs / 2, zs, zs)
+        ctx.restore()
+      }
+      if (uitbarsting > 0) {
+        /* Uitbarsting aan de rand van de zon, aan de kant van de aarde. */
+        const ux = zx + zs * 0.38, ur = zs * (0.12 + 0.35 * (fase / 0.16))
+        const u = ctx.createRadialGradient(ux, zy, 0, ux, zy, ur)
+        u.addColorStop(0, `rgba(255,235,180,${(0.85 * uitbarsting).toFixed(3)})`)
+        u.addColorStop(0.4, `rgba(255,150,70,${(0.35 * uitbarsting).toFixed(3)})`)
+        u.addColorStop(1, 'rgba(255,120,50,0)')
+        ctx.globalCompositeOperation = 'lighter'
+        ctx.fillStyle = u
+        ctx.fillRect(ux - ur, zy - ur, ur * 2, ur * 2)
+        ctx.globalCompositeOperation = 'source-over'
       }
       label('Zon', 16, Math.max(26, zy - zs * 0.39 - 14), '255,226,160')
 
@@ -412,6 +434,18 @@ export default function Ontstaan3D() {
     const stap = (dt: number) => {
       const kpNu = st.kp
       st.theta += (dt / OMWENTELING) * Math.PI * 2
+      const voor = st.tijd % ZON_RITME
+      st.tijd += dt
+      /* Bij het begin van een uitbarsting vertrekt een dichte wolk deeltjes. */
+      if (st.tijd % ZON_RITME < voor) {
+        let n = 0
+        for (let i = 0; i < deeltjes.length && n < 70; i++) {
+          if (deeltjes[i].pad || deeltjes[i].p[0] < -6) continue
+          const d = nieuwDeeltje(kpNu, -11.5 - Math.random() * 1.5)
+          d.p = [d.p[0], d.p[1] * 0.55, d.p[2] * 0.55]
+          deeltjes[i] = d; n++
+        }
+      }
       const snel = (2.3 + 0.32 * kpNu) * dt
       const rs = schildStraal(kpNu)
       const rand = ovaalRand(kpNu) * RAD
@@ -480,15 +514,16 @@ export default function Ontstaan3D() {
     }
     raf = requestAnimationFrame(lus)
 
-    /* Slepen draait de kijkrichting. */
+    /* Slepen draait de aarde om haar as en kantelt het beeld een beetje.
+       De zon blijft links staan, dus de zonnewind komt altijd van de zon. */
     const neer = (e: PointerEvent) => {
-      st.sleep = { x: e.clientX, y: e.clientY, yaw: st.yaw, pitch: st.pitch }
+      st.sleep = { x: e.clientX, y: e.clientY, theta: st.theta, pitch: st.pitch }
       cv.setPointerCapture(e.pointerId)
     }
     const beweeg = (e: PointerEvent) => {
       if (!st.sleep) return
-      st.yaw = Math.max(-1.3, Math.min(0.9, st.sleep.yaw - (e.clientX - st.sleep.x) * 0.006))
-      st.pitch = Math.max(-0.7, Math.min(0.85, st.sleep.pitch + (e.clientY - st.sleep.y) * 0.006))
+      st.theta = st.sleep.theta + (e.clientX - st.sleep.x) * 0.008
+      st.pitch = Math.max(0.05, Math.min(0.75, st.sleep.pitch + (e.clientY - st.sleep.y) * 0.004))
       tekenFrame()
     }
     const op = () => { st.sleep = null }
