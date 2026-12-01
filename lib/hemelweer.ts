@@ -9,6 +9,7 @@
    ══════════════════════════════════════════════════════════════════════════ */
 
 import { altAz, julianDay, sunAltitude, sunPosition } from './sky-chart'
+import { type Bronnen, type NuMeting, type Samen, effectief, kansUitWolk, metMeting, samenUur } from './hemelbronnen'
 
 const D2R = Math.PI / 180
 const R2D = 180 / Math.PI
@@ -125,7 +126,15 @@ export interface Uur {
   t: Date
   licht: Licht
   zon: number
-  wolk: number; laag: number; midden: number; hoog: number
+  /** Effectieve bewolking: lagen gewogen, en waar het kan het gemiddelde van drie bronnen. */
+  wolk: number
+  /** Wat het hoofdmodel als totaal opgeeft, ongewogen. */
+  wolkTotaal: number
+  laag: number; midden: number; hoog: number
+  /** Kans op een heldere hemel in dit uur, 0–100. */
+  kans: number
+  /** De drie bronnen voor dit uur, als ze er zijn. */
+  bron: Samen | null
   regen: number
   temp: number; dauwpunt: number; vocht: number
   wind: number; jet: number | null
@@ -161,7 +170,7 @@ export function seeing(jet: number | null, wind: number): number {
 }
 
 /** De score van één uur. Wolken wegen het zwaarst; de maan telt mee als hij op staat. */
-export function uurScore(u: Omit<Uur, 'score'>, verlicht: number): number {
+export function uurScore(u: Pick<Uur, 'licht' | 'wolk' | 'regen' | 'doorzicht' | 'seeing' | 'maan'>, verlicht: number): number {
   if (u.licht === 'dag') return 0
   let s = 100 - u.wolk
   if (u.regen >= 50) s = Math.min(s, 10)
@@ -180,8 +189,11 @@ export function leesUren(data: { hourly?: Ruw }, lat: number, lon: number): Uur[
        browser leest dat als eigen lokale tijd. Klopt voor heel NL en BE. */
     const t = new Date(ts)
     const zon = sunAltitude(lat, lon, t)
-    const wolk = getal(h.cloud_cover, i, 100)
+    const wolkTotaal = getal(h.cloud_cover, i, 100)
     const hoog = getal(h.cloud_cover_high, i, 0)
+    const laag = getal(h.cloud_cover_low, i, wolkTotaal)
+    const midden = getal(h.cloud_cover_mid, i, 0)
+    const wolk = effectief(wolkTotaal, laag, midden, hoog)
     const vocht = getal(h.relative_humidity_2m, i, 80)
     const zicht = getal(h.visibility, i, 24000)
     const temp = getal(h.temperature_2m, i, 5)
@@ -190,10 +202,10 @@ export function leesUren(data: { hourly?: Ruw }, lat: number, lon: number): Uur[
     const jetRuw = getal(h.wind_speed_250hPa, i, -1)
     const jet = jetRuw < 0 ? null : jetRuw
     const basis = {
-      t, zon, wolk, hoog, vocht, zicht, temp, dauwpunt, wind, jet,
+      t, zon, wolk, wolkTotaal, laag, midden, hoog, vocht, zicht, temp, dauwpunt, wind, jet,
       licht: (zon > -6 ? 'dag' : zon > -12 ? 'schemer' : 'donker') as Licht,
-      laag: getal(h.cloud_cover_low, i, wolk),
-      midden: getal(h.cloud_cover_mid, i, 0),
+      kans: Math.round(100 * kansUitWolk(wolk)),
+      bron: null,
       regen: getal(h.precipitation_probability, i, 0),
       maan: moonAltitude(lat, lon, t),
       doorzicht: doorzicht(vocht, zicht, hoog),
@@ -204,6 +216,31 @@ export function leesUren(data: { hourly?: Ruw }, lat: number, lon: number): Uur[
   })
 }
 
+/**
+ * Legt de drie bronnen over de uren van het hoofdmodel. De bewolking en de
+ * kans per uur komen dan uit het gemiddelde van KNMI, DWD en MET Norway; de
+ * rest (vocht, doorzicht, wind) blijft van het hoofdmodel. Is er een meting
+ * van een weerstation in de buurt, dan weegt die mee in dit uur en het
+ * volgende. Uren die geen enkele bron kent, houden hun eigen getal.
+ */
+export function metBronnen(uren: Uur[], b: Bronnen | null, meting: NuMeting | null, nu: Date): Uur[] {
+  if (!b && !meting) return uren
+  const nuUur = Math.floor(nu.getTime() / 3600e3)
+  return uren.map(u => {
+    const s = b ? samenUur(b, u.t.getTime()) : null
+    const vanafNu = Math.floor(u.t.getTime() / 3600e3) - nuUur
+    const basisWolk = s ? s.wolk : u.wolk
+    const basisKans = s ? s.kans : u.kans
+    const g = meting && vanafNu >= 0 && vanafNu <= 1 && u.licht !== 'dag'
+    const wolk = g ? metMeting(basisWolk, meting, vanafNu) : basisWolk
+    const kans = g && wolk !== basisWolk
+      ? Math.round(basisKans + (100 * kansUitWolk(wolk) - 100 * kansUitWolk(basisWolk)))
+      : basisKans
+    const nieuw = { ...u, wolk, kans: Math.max(0, Math.min(100, kans)), bron: s }
+    return { ...nieuw, score: uurScore(nieuw, moonIllumination(u.t)) }
+  })
+}
+
 // ── De nacht ─────────────────────────────────────────────────────────────
 
 export interface Nacht {
@@ -211,6 +248,7 @@ export interface Nacht {
   uren: Uur[]           // van een uur voor het donker tot een uur erna
   donker: Uur[]         // alleen de uren met zon onder -6°
   score: number         // het beste blok van drie donkere uren
+  kans: number          // kans op helder, 0–100, over datzelfde soort blok
   venster: { van: Date; tot: Date; score: number } | null
   wolk: number          // gemiddelde bewolking over de donkere uren
   verlicht: number      // maan, 0–1, om middernacht
@@ -239,13 +277,16 @@ export function nacht(uren: Uur[], lat: number, lon: number, avond: Date, nu?: D
   /* Voor het venster telt alleen wat nog komt: om 02:00 heb je niets aan 21:00. */
   const nog = nu ? donker.filter(u => u.t.getTime() + uurMs > nu.getTime()) : donker
 
-  let score = 0
+  let score = 0, kans = 0
   for (let i = 0; i < nog.length; i++) {
     const blok = nog.slice(i, i + 3)
     score = Math.max(score, Math.round(blok.reduce((s, u) => s + u.score, 0) / blok.length))
+    kans = Math.max(kans, Math.round(blok.reduce((s, u) => s + u.kans, 0) / blok.length))
   }
 
-  /* Het venster: de langste aaneengesloten reeks uren van 60 of beter.
+  /* Het venster: de langste aaneengesloten reeks uren met minstens 60% kans
+     op een heldere hemel. Op helderheid, niet op de kijkscore: een heldere
+     avond met een felle maan is nog steeds helder.
      Bij gelijke lengte de vroegste — dan hoef je niet om vier uur op. */
   let venster: Nacht['venster'] = null
   let run: Uur[] = []
@@ -259,13 +300,13 @@ export function nacht(uren: Uur[], lat: number, lon: number, avond: Date, nu?: D
     }
     run = []
   }
-  for (const u of nog) { if (u.score >= 60) run.push(u); else sluit() }
+  for (const u of nog) { if (u.kans >= 60) run.push(u); else sluit() }
   sluit()
 
   const middernacht = new Date(van + 12 * uurMs)
   const gem = (f: (u: Uur) => number) => donker.length ? Math.round(donker.reduce((s, u) => s + f(u), 0) / donker.length) : 0
   return {
-    avond, uren: lijn, donker, score, venster,
+    avond, uren: lijn, donker, score, kans, venster,
     wolk: gem(u => u.wolk), wind: gem(u => u.wind),
     verlicht: moonIllumination(middernacht),
     grenzen: nachtgrenzen(lat, lon, avond),
@@ -273,7 +314,7 @@ export function nacht(uren: Uur[], lat: number, lon: number, avond: Date, nu?: D
 }
 
 export function oordeel(score: number): string {
-  return score >= 80 ? 'Uitstekend' : score >= 60 ? 'Goed' : score >= 40 ? 'Matig' : score >= 20 ? 'Slecht' : 'Onmogelijk'
+  return score >= 80 ? 'Uitstekend' : score >= 60 ? 'Goed' : score >= 40 ? 'Matig' : score >= 20 ? 'Slecht' : 'Bewolkt'
 }
 
 const hhmm = (d: Date) => d.toLocaleTimeString('nl-NL', { hour: '2-digit', minute: '2-digit' })

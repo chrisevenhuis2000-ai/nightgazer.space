@@ -19,7 +19,8 @@ import {
   PRESET_LOCATIONS, DARK_SPOTS, METEORS, hemelVoorMaand,
   calcDistance,
 } from '@/lib/sky-data'
-import { type Uur, hemelUrl, leesUren, nacht, huidigeAvond, oordeel, hhmm } from '@/lib/hemelweer'
+import { nacht, huidigeAvond, oordeel, hhmm } from '@/lib/hemelweer'
+import { useHemelweer } from '@/lib/useHemelweer'
 import { Oordeel, Uurstrook, toon } from './Hemelweer'
 import { Ico } from '@/app/_plate/Instruments'
 import {
@@ -213,13 +214,8 @@ function maandSleutel(d: Date, plus: number): string {
 
 export default function Belichtingstabel() {
   const [location, setLocation] = useState<Location>({ lat: 52.3676, lon: 4.9041, name: 'Amsterdam' })
-  const [uren, setUren] = useState<Uur[]>([])
   const [kp, setKp] = useState<number | null>(null)
-  const [status, setStatus] = useState<'loading' | 'ok' | 'failed'>('loading')
-  const [bijgewerkt, setBijgewerkt] = useState<Date | null>(null)
-  const [laden, setLaden] = useState(false)
   const [nu, setNu] = useState(() => new Date())
-  const [ronde, setRonde] = useState(0)
   const [spot, setSpot] = useState(0)
   // Maand als YYYY-MM: de planeten verschillen per jaar.
   const [maandKey, setMaandKey] = useState(() => maandSleutel(new Date(), 0))
@@ -258,47 +254,17 @@ export default function Belichtingstabel() {
     try { localStorage.setItem(LOC_KEY, JSON.stringify(l)) } catch { /* niet erg */ }
   }, [])
 
-  /* Hemelweer ophalen: één verzoek, acht dagen per uur. Rechtstreeks bij
-     Open-Meteo (CORS staat open), zodat de eigen proxy dicht kan blijven en
-     ook de PR-voorbeeldsites live data krijgen. */
-  /* Andere plaats: oude uren weg, zodat een mislukte haal nooit het weer van
-     de vorige plaats onder de nieuwe naam laat staan. */
-  useEffect(() => { setUren([]); setStatus('loading') }, [location])
+  /* Hemelweer: het hoofdmodel, drie bronnen voor de bewolking en wat het
+     weerstation in de buurt nu ziet (lib/useHemelweer.ts). */
+  const hw = useHemelweer(location.lat, location.lon)
+  const { uren, status, bijgewerkt, laden } = hw
 
+  /* De klok loopt elke minuut, zodat 'nu' in de uurstrook meeschuift. */
   useEffect(() => {
-    let alive = true
-    setLaden(true)
-    const url = hemelUrl(location.lat, location.lon)
-    fetch(url)
-      /* Een onbekend veld geeft bij Open-Meteo een 400 voor alles; dan nog één
-         keer zonder de straalstroom, en wordt seeing 'redelijk' in plaats van leeg. */
-      .then(r => r.status === 400 ? fetch(url.replace(',wind_speed_250hPa', '')) : r)
-      .then(r => r.ok ? r.json() : Promise.reject(r.status))
-      .then(data => {
-        if (!alive) return
-        setUren(leesUren(data, location.lat, location.lon))
-        setBijgewerkt(new Date()); setNu(new Date())
-        setStatus('ok')
-      })
-      /* Bij een mislukte verversing blijft de vorige stand staan. */
-      .catch(() => { if (alive) setStatus(st => st === 'loading' ? 'failed' : st) })
-      .finally(() => { if (alive) setLaden(false) })
-    return () => { alive = false }
-  }, [location, ronde])
-
-  /* Live blijven: elke minuut de klok, elk half uur (of bij terugkomen in het
-     tabblad na een half uur) nieuwe data. Open-Meteo rekent elk uur opnieuw. */
-  useEffect(() => {
-    const vers = () => {
-      setNu(new Date())
-      if (document.visibilityState === 'visible' && bijgewerkt && Date.now() - bijgewerkt.getTime() > 30 * 60000) {
-        setRonde(r => r + 1)
-      }
-    }
-    const t = setInterval(vers, 60000)
-    document.addEventListener('visibilitychange', vers)
-    return () => { clearInterval(t); document.removeEventListener('visibilitychange', vers) }
-  }, [bijgewerkt])
+    const t = setInterval(() => setNu(new Date()), 60000)
+    return () => clearInterval(t)
+  }, [])
+  useEffect(() => { if (bijgewerkt) setNu(new Date()) }, [bijgewerkt])
 
   /* Ruimteweer: Kp bepaalt of poollicht überhaupt kan.
      Rechtstreeks bij NOAA in plaats van via de eigen proxy — die geeft sinds
@@ -393,7 +359,7 @@ export default function Belichtingstabel() {
             </p>
           ) : (
             <>
-              <div className="pl-tonight">
+              <div className="pl-hw">
                 {!vannacht ? (
                   <>
                     <div className="pl-verdict">
@@ -411,7 +377,10 @@ export default function Belichtingstabel() {
                       kp={kp}
                       bijgewerkt={bijgewerkt}
                       laden={laden}
-                      verversen={() => setRonde(r => r + 1)}
+                      verversen={hw.ververs}
+                      bronnen={hw.bronnen}
+                      meting={hw.meting}
+                      nu={nu}
                     />
                     <Uurstrook n={vannacht} nu={nu} />
                   </>
@@ -422,11 +391,12 @@ export default function Belichtingstabel() {
               <div className="pl-eph pl-zevennacht">
                 <table>
                   <caption>
-                    <span className="pl-label">Zeven nachten · over de donkere uren</span>
+                    <span className="pl-label">Zeven nachten · drie bronnen, over de donkere uren</span>
                   </caption>
                   <thead>
                     <tr>
                       <th scope="col">Nacht</th>
+                      <th scope="col">Kans helder</th>
                       <th scope="col">Bewolking</th>
                       <th scope="col">Beste venster</th>
                       <th scope="col">Maan</th>
@@ -436,7 +406,7 @@ export default function Belichtingstabel() {
                   </thead>
                   <tbody>
                     {status === 'loading' && Array.from({ length: 7 }, (_, i) => (
-                      <tr key={i}><td colSpan={6} style={{ padding: '0 18px' }}>
+                      <tr key={i}><td colSpan={7} style={{ padding: '0 18px' }}>
                         <span className="pl-skel" style={{ display: 'block', height: 13 }} />
                       </td></tr>
                     ))}
@@ -446,7 +416,8 @@ export default function Belichtingstabel() {
                           {DAYS[d.avond.getDay()]} {d.avond.getDate()} {d.avond.toLocaleDateString('nl-NL', { month: 'short' })}
                           {i === 0 && <span className="pl-label" style={{ marginLeft: 8 }}>vannacht</span>}
                         </td>
-                        <td className="pl-live">{d.wolk}%</td>
+                        <td className="pl-live" style={{ color: toon(d.kans), fontWeight: 700 }}>{d.kans}%</td>
+                        <td>{d.wolk}%</td>
                         <td>{d.venster ? `${hhmm(d.venster.van)}–${hhmm(d.venster.tot)}` : '·'}</td>
                         <td>{Math.round(d.verlicht * 100)}%</td>
                         <td>{d.wind} km/u</td>
@@ -520,13 +491,18 @@ export default function Belichtingstabel() {
         <section className="pl-wrap pl-gap-lg" aria-labelledby="pl-meld">
           <div className="pl-band">
             <div className="pl-band__t">
-              <h2 id="pl-meld" className="pl-h2">Laat het me weten</h2>
+              <h2 id="pl-meld" className="pl-h2">Seintje als het helder wordt</h2>
               <span className="pl-label">meldingen op je telefoon</span>
             </div>
             <p className="pl-label">{location.name}</p>
           </div>
 
-          <Meldingen lat={location.lat} lon={location.lon} plaats={location.name} />
+          <Meldingen
+            lat={location.lat} lon={location.lon} plaats={location.name}
+            kans={vannacht?.kans ?? null}
+            venster={vannacht?.venster ? `${hhmm(vannacht.venster.van)} tot ${hhmm(vannacht.venster.tot)}` : null}
+            zonOnder={vannacht?.grenzen.zonOnder ? hhmm(vannacht.grenzen.zonOnder) : null}
+          />
         </section>
 
         {/* ══ Waar ══ */}
@@ -696,7 +672,7 @@ export default function Belichtingstabel() {
         </div>
       </main>
 
-      <SiteFooter cols={FOOTER_COLS} note="Weer: Open-Meteo · Ruimteweer: NOAA SWPC" />
+      <SiteFooter cols={FOOTER_COLS} note="Weer: KNMI Harmonie en DWD ICON via Open-Meteo, MET Norway, metingen Buienradar · Ruimteweer: NOAA SWPC" />
     </div>
   )
 }

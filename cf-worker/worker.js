@@ -4,6 +4,8 @@ import { WORKFLOW_CRONS, startWorkflow } from './workflows.mjs'
 import { maakDatapunt, statsSql, TEL_DATASET } from './teller.mjs'
 import { GEM_PREFIX, keurTelling, telSleutel, uitslag } from './geminiden.mjs'
 import { bouwVerzoek, snoeiAntwoord, MAX_TEKST } from './claude.mjs'
+import { heldereAvond, drempelVan, HELDER_DREMPELS } from './heldere-avond.mjs'
+import { BUIENRADAR_URL } from '../lib/hemelbronnen.ts'
 
 const ALLOWED_ORIGINS = [
   'https://nightgazer.space',
@@ -80,7 +82,7 @@ async function vapidHeader(endpoint, env) {
   const aud = new URL(endpoint).origin
   const kop = b64url(new TextEncoder().encode(JSON.stringify({ typ: 'JWT', alg: 'ES256' })))
   const eis = b64url(new TextEncoder().encode(JSON.stringify({
-    aud, exp: Math.floor(Date.now() / 1000) + 12 * 3600, sub: VAPID_SUB,
+    aud, exp: Math.floor(Date.now() / 1000) + 3600, sub: VAPID_SUB,
   })))
   const basis = `${kop}.${eis}`
   const sig = await crypto.subtle.sign(
@@ -94,46 +96,45 @@ async function vapidHeader(endpoint, env) {
  * abonnement niet meer en ruimen we het op — anders blijft de lijst vollopen
  * met apparaten die nooit meer luisteren.
  */
-async function stuurPush(rec, env) {
+async function stuurPush(rec, env, ttl = 900) {
   const res = await fetch(rec.endpoint, {
     method: 'POST',
     headers: {
       Authorization: await vapidHeader(rec.endpoint, env),
-      TTL: '900',
+      TTL: String(ttl),
       Urgency: 'high',
       'Content-Length': '0',
     },
+    redirect: 'manual',
   })
   if (res.status === 404 || res.status === 410) return 'weg'
-  return res.ok ? 'ok' : `fout ${res.status}`
+  if (res.ok) return 'ok'
+  /* Apple en Google zeggen waarom ({"reason":"BadJwtToken"}); dat hoort in de fout. */
+  const t = (await res.text().catch(() => '')).replace(/\s+/g, ' ').trim()
+  let reden = t
+  try { reden = String(JSON.parse(t).reason ?? t) } catch { /* platte tekst */ }
+  return `fout ${res.status}${reden ? `: ${reden.slice(0, 120)}` : ''}`
+}
+
+/* Alleen de pushdiensten van de browsers. Zo kan niemand de worker naar een
+   willekeurig adres laten posten (overgenomen uit Crixium Control). */
+const PUSHDIENSTEN = /^https:\/\/(([a-z0-9-]+\.)*push\.apple\.com|fcm\.googleapis\.com|android\.googleapis\.com|([a-z0-9-]+\.)*push\.services\.mozilla\.com|([a-z0-9-]+\.)*notify\.windows\.com)\//
+
+/** De voorkeur zoals de browser hem stuurt, gekeurd en afgerond. */
+function leesVoorkeur(v) {
+  const r = rondAf(v)
+  const seinen = Array.isArray(r.seinen) ? r.seinen.filter(x => ['helder', 'noorderlicht', 'iss', 'lancering'].includes(x)) : []
+  return {
+    seinen,
+    lat: typeof r.lat === 'number' && Math.abs(r.lat) <= 90 ? r.lat : undefined,
+    lon: typeof r.lon === 'number' && Math.abs(r.lon) <= 180 ? r.lon : undefined,
+    plaats: typeof r.plaats === 'string' ? r.plaats.slice(0, 40) : '',
+    kpDrempel: [5, 6, 7].includes(Number(r.kpDrempel)) ? Number(r.kpDrempel) : 6,
+    helderDrempel: HELDER_DREMPELS.includes(Number(r.helderDrempel)) ? Number(r.helderDrempel) : drempelVan(r),
+  }
 }
 
 // ── De seinen ─────────────────────────────────────────────────────────────
-
-/** Maanfase 0..1; zelfde berekening als lib/sky-data.ts, zodat ze niet uiteenlopen. */
-function maanFase(d) {
-  const NIEUW = Date.parse('2000-01-06T18:14:00Z')
-  const SYN = 29.53059 * 86400000
-  return ((((d.getTime() - NIEUW) % SYN) + SYN) % SYN) / SYN
-}
-function maanVerlicht(d) {
-  return Math.round((1 - Math.abs(maanFase(d) - 0.5) * 2) * 100)
-}
-
-/** Bewolking vannacht om 22:00 lokaal, via Open-Meteo. */
-async function bewolkingVannacht(lat, lon) {
-  const u = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}`
-    + `&hourly=cloud_cover&forecast_days=2&timezone=auto`
-  const r = await fetch(u)
-  if (!r.ok) return null
-  const d = await r.json()
-  const uren = d?.hourly?.cloud_cover
-  if (!Array.isArray(uren)) return null
-  // index 22 = 22:00 vandaag in de lokale tijdzone van het punt
-  const venster = uren.slice(21, 26).filter(v => typeof v === 'number')
-  if (!venster.length) return null
-  return Math.round(venster.reduce((a, b) => a + b, 0) / venster.length)
-}
 
 /** De hoogste gemeten Kp van dit moment. */
 async function huidigeKp() {
@@ -708,8 +709,8 @@ export default {
       let body
       try { body = await request.json() } catch { return cors(request, JSON.stringify({ error: 'geen json' }), 400) }
       const endpoint = body?.subscription?.endpoint
-      if (typeof endpoint !== 'string' || !/^https:\/\//.test(endpoint)) {
-        return cors(request, JSON.stringify({ error: 'geen geldig abonnement' }), 400)
+      if (typeof endpoint !== 'string' || endpoint.length > 1000 || !PUSHDIENSTEN.test(endpoint)) {
+        return cors(request, JSON.stringify({ error: 'geen adres van een bekende pushdienst' }), 400)
       }
       const id = await sha256hex(endpoint)
       /* Een vervangen abonnement laat anders een dode sleutel achter. */
@@ -717,8 +718,10 @@ export default {
       const bestaand = await env.SUBS.get(`sub:${id}`, 'json')
       await env.SUBS.put(`sub:${id}`, JSON.stringify({
         endpoint,
-        voorkeur: rondAf(body.voorkeur),
-        wekkers: Array.isArray(body.wekkers) ? body.wekkers.slice(0, 40) : [],
+        /* De pushsubscriptionchange in de service worker stuurt geen voorkeur
+           mee: dan de bestaande houden. */
+        voorkeur: body.voorkeur ? leesVoorkeur(body.voorkeur) : (bestaand?.voorkeur || leesVoorkeur({})),
+        wekkers: Array.isArray(body.wekkers) ? body.wekkers.slice(0, 40) : (bestaand?.wekkers || []),
         laatst: bestaand?.laatst || {},
         bericht: bestaand?.bericht || null,
         bijgewerkt: Date.now(),
@@ -733,6 +736,57 @@ export default {
       try { body = await request.json() } catch { return cors(request, JSON.stringify({ error: 'geen json' }), 400) }
       if (typeof body?.endpoint === 'string') await env.SUBS.delete(`sub:${await sha256hex(body.endpoint)}`)
       return cors(request, JSON.stringify({ ok: true }))
+    }
+
+    // ── Push: een proefmelding naar dit ene toestel ──────────────────────
+    // Zoals in Crixium Control: na het aanzetten zie je meteen hoe hij eruitziet.
+    // Hooguit één per minuut per toestel.
+    if (request.method === 'POST' && url.pathname === '/push/proef') {
+      if (!env.SUBS || !env.VAPID_PUBLIC_KEY || !env.VAPID_PRIVATE_KEY) return cors(request, JSON.stringify({ error: 'push nog niet ingericht' }), 503)
+      let body
+      try { body = await request.json() } catch { return cors(request, JSON.stringify({ error: 'geen json' }), 400) }
+      if (typeof body?.endpoint !== 'string') return cors(request, JSON.stringify({ error: 'geen toestel' }), 400)
+      const sleutel = `sub:${await sha256hex(body.endpoint)}`
+      const rec = await env.SUBS.get(sleutel, 'json')
+      if (!rec) return cors(request, JSON.stringify({ error: 'Dit toestel staat niet aan voor meldingen.' }), 404)
+      rec.laatst = rec.laatst || {}
+      if (Date.now() - (rec.laatst.proef || 0) < 60000) return cors(request, JSON.stringify({ error: 'Even wachten, er is net een proef verstuurd.' }), 429)
+      const p = rec.voorkeur?.plaats || ''
+      rec.bericht = {
+        title: p ? `Vanavond helder boven ${p}` : 'Vanavond wordt het helder',
+        body: 'Dit is een proef. Zo ziet je seintje eruit als de kans op een heldere hemel boven je drempel komt.',
+        url: '/vannacht/?van=proef', tag: 'proef', image: '/meldingen/heldere-avond.jpg',
+      }
+      rec.laatst.proef = Date.now()
+      await env.SUBS.put(sleutel, JSON.stringify(rec))
+      const uitkomst = await stuurPush(rec, env, 300).catch(e => `fout ${e?.message || e}`)
+      if (uitkomst === 'weg') {
+        await env.SUBS.delete(sleutel)
+        return cors(request, JSON.stringify({ error: 'Dit toestel is niet meer bereikbaar; zet meldingen opnieuw aan.' }), 410)
+      }
+      if (uitkomst !== 'ok') return cors(request, JSON.stringify({ error: `De pushdienst weigerde de melding (${uitkomst}).` }), 502)
+      return cors(request, JSON.stringify({ ok: true }))
+    }
+
+    // ── Hemel nu: wat de weerstations van Buienradar meten ───────────────
+    // Voor als de browser Buienradar niet rechtstreeks mag lezen. Tien
+    // minuten bewaard: de stations meten elke tien minuten.
+    if (request.method === 'GET' && url.pathname === '/hemel/nu') {
+      const cache = caches.default
+      const sleutel = new Request('https://cache.nightgazer/hemel-nu')
+      const bewaard = await cache.match(sleutel)
+      if (bewaard) return cors(request, await bewaard.text(), 200, { 'Cache-Control': 'public, max-age=300' })
+      const r = await fetch(BUIENRADAR_URL, { headers: { Accept: 'application/json' } }).catch(() => null)
+      if (!r?.ok) return cors(request, JSON.stringify({ error: 'buienradar onbereikbaar' }), 502)
+      const d = await r.json().catch(() => null)
+      /* Alleen de stations, niet de hele feed met verwachtingen en teksten. */
+      const st = (d?.actual?.stationmeasurements || []).map(x => ({
+        stationname: x.stationname, lat: x.lat, lon: x.lon, weatherdescription: x.weatherdescription,
+        timestamp: x.timestamp, visibility: x.visibility,
+      }))
+      const tekst = JSON.stringify({ actual: { stationmeasurements: st } })
+      await cache.put(sleutel, new Response(tekst, { headers: { 'Cache-Control': 'max-age=600' } }))
+      return cors(request, tekst, 200, { 'Cache-Control': 'public, max-age=300' })
     }
 
     // ── Push: de tekst bij de zojuist verstuurde melding ─────────────────
@@ -863,35 +917,31 @@ export default {
         }
       }
 
-      // 4. Heldere nacht — alleen aan het eind van de middag, één keer per dag
-      if (!bericht && seinen.includes('helder') && uurUtc >= 15 && uurUtc < 18
-          && typeof v.lat === 'number' && nu - (laatst.helder || 0) > 20 * 3600000) {
-        const sleutelWeer = `${v.lat.toFixed(1)},${v.lon.toFixed(1)}`
-        if (!weerCache.has(sleutelWeer)) {
-          try { weerCache.set(sleutelWeer, await bewolkingVannacht(v.lat, v.lon)) }
-          catch { weerCache.set(sleutelWeer, null) }
-        }
-        const wolk = weerCache.get(sleutelWeer)
-        const maan = maanVerlicht(new Date(nu))
-        /* Streng genoeg dat de melding iets betekent. Wie elke halfbewolkte
-           avond een seintje krijgt, zet hem binnen een week uit. */
-        if (wolk !== null && wolk <= 20 && maan <= 55) {
-          bericht = {
-            title: 'Heldere nacht vannacht',
-            body: `${wolk}% bewolking en de maan staat voor ${maan}% aan${v.plaats ? ` boven ${v.plaats}` : ''}. Goede avond om eropuit te gaan.`,
-            url: '/sterrenkijken/', tag: 'helder',
+      // 4. Heldere avond — een uur voor zonsondergang, één keer per dag,
+      //    alleen boven de drempel (cf-worker/heldere-avond.mjs)
+      let gewijzigd = false
+      if (!bericht && seinen.includes('helder')) {
+        try {
+          const h = await heldereAvond(v, laatst, nu, weerCache)
+          if (h.klaar) {
+            laatst.helderDag = new Date(nu).toLocaleDateString('sv-SE', { timeZone: 'Europe/Amsterdam' })
+            laatst.helderKans = h.kans
+            gewijzigd = true
           }
-          laatst.helder = nu
-        }
+          if (h.bericht) { bericht = h.bericht; laatst.helder = nu }
+        } catch { /* volgende kwartier opnieuw */ }
       }
 
-      if (!bericht) continue
+      if (!bericht) {
+        if (gewijzigd) { rec.laatst = laatst; await env.SUBS.put(sleutel.name, JSON.stringify(rec)) }
+        continue
+      }
 
       rec.bericht = bericht
       rec.laatst = laatst
       await env.SUBS.put(sleutel.name, JSON.stringify(rec))
       try {
-        const uitkomst = await stuurPush(rec, env)
+        const uitkomst = await stuurPush(rec, env, bericht.tag === 'helder' ? 3600 : 900)
         if (uitkomst === 'weg') await env.SUBS.delete(sleutel.name)
       } catch { /* volgende ronde opnieuw */ }
     }

@@ -14,9 +14,10 @@
 
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import {
-  SEINEN, omgeving, serverSleutel, huidigAbonnement, abonneer, zegOp,
+  SEINEN, HELDER_DREMPELS, omgeving, serverSleutel, huidigAbonnement, abonneer, zegOp, stuurProef,
   type Sein, type Wekker,
 } from '@/lib/push'
+import { MeldingVoorbeeld } from './MeldingVoorbeeld'
 import { telGebeurtenis } from '@/lib/tel'
 import { haalTle, vindPassages, helderheid } from '@/lib/iss'
 import { compass, KOMPAS_VOLUIT } from '@/lib/sky-chart'
@@ -30,13 +31,17 @@ const VERVERS_NA = 12 * 3600 * 1000
 
 type Staat = 'kijken' | 'kan-niet' | 'in-app' | 'ios-beginscherm' | 'niet-ingericht' | 'uit' | 'aan' | 'geweigerd'
 
-export default function Meldingen({ lat, lon, plaats }: {
+export default function Meldingen({ lat, lon, plaats, kans, venster, zonOnder }: {
   lat: number; lon: number; plaats: string
+  /** Voor het voorbeeld: de echte kans en het venster van vanavond, als die er zijn. */
+  kans?: number | null; venster?: string | null; zonOnder?: string | null
 }) {
   const [staat, setStaat] = useState<Staat>('kijken')
   const [sleutel, setSleutel] = useState<string | null>(null)
   const [gekozen, setGekozen] = useState<Sein[]>(['helder', 'noorderlicht', 'iss'])
   const [kpDrempel, setKpDrempel] = useState(6)
+  const [helderDrempel, setHelderDrempel] = useState(60)
+  const [proef, setProef] = useState<'' | 'bezig' | 'ok' | string>('')
   const [bezig, setBezig] = useState(false)
   const [fout, setFout] = useState<string | null>(null)
   const [gekopieerd, setGekopieerd] = useState(false)
@@ -52,6 +57,7 @@ export default function Meldingen({ lat, lon, plaats }: {
           const k = JSON.parse(raw)
           if (Array.isArray(k?.seinen)) setGekozen(k.seinen)
           if (typeof k?.kpDrempel === 'number') setKpDrempel(k.kpDrempel)
+          if (HELDER_DREMPELS.includes(k?.helderDrempel)) setHelderDrempel(k.helderDrempel)
         }
       } catch { /* voorkeuren niet beschikbaar */ }
 
@@ -78,8 +84,8 @@ export default function Meldingen({ lat, lon, plaats }: {
     if (staat !== 'kijken') telGebeurtenis('push-staat', staat)
   }, [staat])
 
-  const bewaar = useCallback((seinen: Sein[], drempel: number) => {
-    try { localStorage.setItem(KEUZE_KEY, JSON.stringify({ seinen, kpDrempel: drempel })) }
+  const bewaar = useCallback((seinen: Sein[], drempel: number, helder: number) => {
+    try { localStorage.setItem(KEUZE_KEY, JSON.stringify({ seinen, kpDrempel: drempel, helderDrempel: helder })) }
     catch { /* niet erg */ }
   }, [])
 
@@ -116,8 +122,8 @@ export default function Meldingen({ lat, lon, plaats }: {
         return
       }
       const wekkers = await maakWekkers()
-      await abonneer({ seinen: gekozen, lat, lon, plaats, kpDrempel }, wekkers, sleutel)
-      bewaar(gekozen, kpDrempel)
+      await abonneer({ seinen: gekozen, lat, lon, plaats, kpDrempel, helderDrempel }, wekkers, sleutel)
+      bewaar(gekozen, kpDrempel, helderDrempel)
       try { localStorage.setItem(VERVERST_KEY, String(Date.now())) } catch { /* niet erg */ }
       telGebeurtenis('push-aan', gekozen.join(','))
       setStaat('aan')
@@ -128,18 +134,18 @@ export default function Meldingen({ lat, lon, plaats }: {
     } finally {
       setBezig(false)
     }
-  }, [sleutel, gekozen, kpDrempel, lat, lon, plaats, maakWekkers, bewaar])
+  }, [sleutel, gekozen, kpDrempel, helderDrempel, lat, lon, plaats, maakWekkers, bewaar])
 
   /* Bij een wijziging terwijl het aanstaat: meteen doorgeven, anders denkt
      de bezoeker dat hij iets heeft uitgezet wat nog gewoon binnenkomt. */
-  const wijzig = useCallback(async (seinen: Sein[], drempel: number) => {
-    setGekozen(seinen); setKpDrempel(drempel); bewaar(seinen, drempel)
+  const wijzig = useCallback(async (seinen: Sein[], drempel: number, helder: number = helderDrempel) => {
+    setGekozen(seinen); setKpDrempel(drempel); setHelderDrempel(helder); bewaar(seinen, drempel, helder)
     if (staat !== 'aan' || !sleutel) return
     try {
       const wekkers = seinen.includes('iss') ? await maakWekkers() : []
-      await abonneer({ seinen, lat, lon, plaats, kpDrempel: drempel }, wekkers, sleutel)
+      await abonneer({ seinen, lat, lon, plaats, kpDrempel: drempel, helderDrempel: helder }, wekkers, sleutel)
     } catch { /* volgende poging opnieuw */ }
-  }, [staat, sleutel, lat, lon, plaats, maakWekkers, bewaar])
+  }, [staat, sleutel, lat, lon, plaats, helderDrempel, maakWekkers, bewaar])
 
   /* Staat het al aan, dan bij elk bezoek (hooguit twee keer per dag) de
      ISS-wekkers en de plek opnieuw doorgeven. */
@@ -151,11 +157,17 @@ export default function Meldingen({ lat, lon, plaats }: {
     ;(async () => {
       try {
         const wekkers = await maakWekkers()
-        await abonneer({ seinen: gekozen, lat, lon, plaats, kpDrempel }, wekkers, sleutel)
+        await abonneer({ seinen: gekozen, lat, lon, plaats, kpDrempel, helderDrempel }, wekkers, sleutel)
         localStorage.setItem(VERVERST_KEY, String(Date.now()))
       } catch { /* volgende bezoek opnieuw */ }
     })()
-  }, [staat, sleutel, gekozen, kpDrempel, lat, lon, plaats, maakWekkers])
+  }, [staat, sleutel, gekozen, kpDrempel, helderDrempel, lat, lon, plaats, maakWekkers])
+
+  const doeProef = useCallback(async () => {
+    setProef('bezig')
+    try { await stuurProef(); setProef('ok'); telGebeurtenis('push-proef') }
+    catch (e) { setProef(e instanceof Error ? e.message : 'proef mislukt') }
+  }, [])
 
   const zetUit = useCallback(async () => {
     setBezig(true)
@@ -192,6 +204,7 @@ export default function Meldingen({ lat, lon, plaats }: {
   }, [staat])
 
   return (
+    <div className="pl-meldw">
     <div className="pl-meldk" data-staat={staat}>
       <div className="pl-meldk__kop">
         <div>
@@ -240,6 +253,22 @@ export default function Meldingen({ lat, lon, plaats }: {
                 </span>
               </button>
 
+              {s.id === 'helder' && aan && (
+                <div className="pl-meldk__drempel">
+                  <span className="pl-label">vanaf kans</span>
+                  <div className="pl-seg pl-seg--smal" role="group" aria-label="Drempel voor een heldere avond">
+                    {HELDER_DREMPELS.map(n => (
+                      <button
+                        key={n}
+                        aria-pressed={helderDrempel === n}
+                        disabled={!bruikbaar}
+                        onClick={() => wijzig(gekozen, kpDrempel, n)}
+                      >{n}%</button>
+                    ))}
+                  </div>
+                </div>
+              )}
+
               {s.id === 'noorderlicht' && aan && (
                 <div className="pl-meldk__drempel">
                   <span className="pl-label">vanaf Kp</span>
@@ -269,9 +298,14 @@ export default function Meldingen({ lat, lon, plaats }: {
           </button>
         )}
         {staat === 'aan' && (
-          <button type="button" className="pl-btn" onClick={zetUit} disabled={bezig}>
-            {bezig ? 'Bezig…' : 'Zet meldingen uit'}
-          </button>
+          <>
+            <button type="button" className="pl-btn pl-btn--act" onClick={doeProef} disabled={proef === 'bezig'}>
+              {proef === 'bezig' ? 'Versturen…' : 'Stuur een proefmelding'}
+            </button>
+            <button type="button" className="pl-btn" onClick={zetUit} disabled={bezig}>
+              {bezig ? 'Bezig…' : 'Zet meldingen uit'}
+            </button>
+          </>
         )}
         {staat === 'kijken' && <span className="pl-label">even kijken…</span>}
 
@@ -280,6 +314,19 @@ export default function Meldingen({ lat, lon, plaats }: {
           {staat === 'aan' || staat === 'uit' ? `gebaseerd op ${plaats}` : ''}
         </span>
       </div>
+      {proef && proef !== 'bezig' && (
+        <p className={`pl-body-s ${proef === 'ok' ? 'pl-meldk__ok' : 'pl-meldk__fout'}`} role="status">
+          {proef === 'ok' ? 'Verstuurd. Hij kan een paar seconden onderweg zijn.' : proef}
+        </p>
+      )}
+    </div>
+    <MeldingVoorbeeld
+      plaats={plaats}
+      kans={kans != null && kans >= helderDrempel ? kans : Math.max(helderDrempel + 8, 72)}
+      venster={venster ?? '19:00 tot 23:00'}
+      zonOnder={zonOnder ?? '16:31'}
+      drempel={helderDrempel}
+    />
     </div>
   )
 }

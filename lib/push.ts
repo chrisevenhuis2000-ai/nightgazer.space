@@ -13,7 +13,7 @@ import { PROXY } from './home-content'
 export type Sein = 'helder' | 'noorderlicht' | 'iss' | 'lancering'
 
 export const SEINEN: { id: Sein; naam: string; uitleg: string }[] = [
-  { id: 'helder',       naam: 'Heldere, donkere nacht', uitleg: 'Weinig bewolking én een maan die niet in de weg staat, bij jou in de buurt.' },
+  { id: 'helder',       naam: 'Heldere avond',          uitleg: 'Eén seintje op de dag zelf, een uur voor zonsondergang. Alleen als drie weermodellen samen boven je drempel uitkomen.' },
   { id: 'noorderlicht', naam: 'Noorderlicht',           uitleg: 'Zodra de Kp-index hoog genoeg is dat het vanuit Nederland kan.' },
   { id: 'iss',          naam: 'ISS-overkomst',          uitleg: 'Een kwartier voor een zichtbare overkomst boven jouw plek.' },
   { id: 'lancering',    naam: 'Lancering',              uitleg: 'De ochtend van een lancering met een vaste datum.' },
@@ -26,7 +26,11 @@ export interface Voorkeur {
   plaats: string
   /** Vanaf welke Kp het noorderlicht een melding waard is. */
   kpDrempel: number
+  /** Vanaf welke kans op een heldere hemel (in %) de avondmelding komt. */
+  helderDrempel: number
 }
+
+export const HELDER_DREMPELS = [50, 60, 70, 80]
 
 export type PushStaat =
   | 'niet-ondersteund'   // geen service worker of geen push in deze browser
@@ -142,4 +146,22 @@ export async function zegOp(): Promise<void> {
     body: JSON.stringify({ endpoint: sub.endpoint }),
   }).catch(() => { /* lokaal opzeggen lukt sowieso */ })
   await sub.unsubscribe()
+}
+
+/**
+ * Een proefmelding naar dit toestel, zoals in Crixium Control: na het
+ * aanzetten zie je meteen hoe hij eruitziet. Gooit een fout met de reden.
+ */
+export async function stuurProef(): Promise<void> {
+  const sub = await huidigAbonnement()
+  if (!sub) throw new Error('Meldingen staan niet aan op dit toestel.')
+  const res = await fetch(`${PROXY}/push/proef`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ endpoint: sub.endpoint }),
+  })
+  if (!res.ok) {
+    const d = await res.json().catch(() => null)
+    throw new Error(d?.error || `proef mislukt (${res.status})`)
+  }
 }

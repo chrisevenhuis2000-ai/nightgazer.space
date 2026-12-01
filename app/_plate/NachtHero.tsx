@@ -9,10 +9,11 @@
    daar koos (anders Amsterdam), zodat de twee pagina's nooit verschillen.
    ══════════════════════════════════════════════════════════════════════════ */
 
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
+import { useHemelweer } from '@/lib/useHemelweer'
 import Link from 'next/link'
 import {
-  type Nacht, hemelUrl, leesUren, nacht, huidigeAvond, oordeel, kopzin, hhmm,
+  type Nacht, nacht, huidigeAvond, oordeel, kopzin, hhmm,
   moonName, moonWaxing, moonIllumination,
 } from '@/lib/hemelweer'
 import { useUpcoming } from './Instruments'
@@ -58,32 +59,25 @@ function Zin({ n }: { n: Nacht }) {
 
 export function NachtHero({ total }: { total: number }) {
   const [plaats, setPlaats] = useState<Plaats>(STANDAARD)
-  const [stand, setStand] = useState<Stand>({ status: 'loading' })
+  const [gelezen, setGelezen] = useState(false)
   const { mounted, list } = useUpcoming()
   const volgende = list[0]
 
   useEffect(() => {
-    let p = STANDAARD
     try {
       const l = JSON.parse(localStorage.getItem(LOC_KEY) || 'null')
-      if (typeof l?.lat === 'number' && typeof l?.lon === 'number') p = { lat: l.lat, lon: l.lon, name: l.name || 'jouw plek' }
+      if (typeof l?.lat === 'number' && typeof l?.lon === 'number') setPlaats({ lat: l.lat, lon: l.lon, name: l.name || 'jouw plek' })
     } catch { /* geen opgeslagen plaats */ }
-    setPlaats(p)
-
-    let alive = true
-    const url = hemelUrl(p.lat, p.lon, 2)
-    fetch(url)
-      .then(r => r.status === 400 ? fetch(url.replace(',wind_speed_250hPa', '')) : r)
-      .then(r => r.ok ? r.json() : Promise.reject(r.status))
-      .then(data => {
-        if (!alive) return
-        const nu = new Date()
-        const n = nacht(leesUren(data, p.lat, p.lon), p.lat, p.lon, huidigeAvond(nu), nu)
-        setStand({ status: 'ok', n, op: nu })
-      })
-      .catch(() => { if (alive) setStand({ status: 'failed' }) })
-    return () => { alive = false }
+    setGelezen(true)
   }, [])
+
+  /* Zelfde drie bronnen als /sterrenkijken, zodat beide hetzelfde zeggen. */
+  const hw = useHemelweer(gelezen ? plaats.lat : NaN, gelezen ? plaats.lon : NaN, 2)
+  const stand: Stand = useMemo(() => {
+    if (hw.status !== 'ok' || !hw.uren.length) return { status: hw.status === 'failed' ? 'failed' : 'loading' }
+    const nu = hw.bijgewerkt ?? new Date()
+    return { status: 'ok', n: nacht(hw.uren, plaats.lat, plaats.lon, huidigeAvond(nu), nu), op: nu }
+  }, [hw.status, hw.uren, hw.bijgewerkt, plaats])
 
   const n = stand.status === 'ok' ? stand.n : null
   /* Afronden naar beneden, zodat cijfer en oordeel (grenzen 20/40/60/80) altijd kloppen. */

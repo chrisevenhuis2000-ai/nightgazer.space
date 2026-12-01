@@ -6150,3 +6150,204 @@ a:hover .pl-emulsion--kleur > img { filter: none; transform: none; }
   .pl-nl-stap + .pl-nl-stap, .pl-nl-veld + .pl-nl-veld { border-top: 1px solid var(--pl-rule); }
   .pl-nl-kleur__beeld, .pl-nl-oog__beeld { min-height: 0; }
 }
+
+/* ══ Hemelweer: drie bronnen, nu gemeten (sterrenkijken) ═════════════════ */
+.pl-hw {
+  display: grid;
+  grid-template-columns: 340px minmax(0, 1fr);
+  gap: 1px;
+  background: var(--pl-rule);
+  border: 1px solid var(--pl-rule);
+}
+.pl-verdict__n small { font-size: 0.45em; font-weight: 700; letter-spacing: 0; margin-left: 2px; }
+.pl-verdict__wat { font-size: 0.875rem; line-height: 1.25; color: var(--pl-ink-2); }
+.pl-verdict__kijk { display: flex; align-items: baseline; gap: 10px; margin: -6px 0 0; font-size: 0.875rem; flex-wrap: wrap; }
+.pl-verdict__kijk .pl-label { color: var(--pl-ink-3); }
+.pl-verdict__kijk .pl-body-s { color: var(--pl-ink-3); margin: 0; }
+
+.pl-bron { border-top: 1px solid var(--pl-rule-soft); padding-top: 14px; }
+.pl-bron__kop { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+.pl-bron__kop .pl-label { color: var(--pl-ink-3); }
+.pl-bron__eens { color: var(--pl-good); font-size: 0.8125rem; white-space: nowrap; }
+.pl-bron__eens[data-oneens='1'] { color: var(--pl-stamp); }
+.pl-bron ul { list-style: none; margin: 0; padding: 0; display: grid; }
+.pl-bron li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 92px 46px;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--pl-rule-soft);
+}
+.pl-bron li:last-child { border-bottom: 0; }
+.pl-bron__naam { font-size: 0.875rem; color: var(--pl-ink); line-height: 1.2; }
+.pl-bron__naam small { display: block; font-size: 0.75rem; color: var(--pl-ink-3); margin-top: 2px; }
+.pl-bron__strook { display: flex; gap: 2px; height: 16px; align-items: stretch; }
+.pl-bron__strook i { flex: 1; background: var(--pl-ink-2); min-width: 3px; }
+.pl-bron__strook i[data-leeg='1'] { background: none; border-bottom: 1px dashed var(--pl-rule); }
+.pl-bron__pct { text-align: right; font-size: 0.95rem; font-weight: 700; }
+
+.pl-nu {
+  display: grid;
+  gap: 4px;
+  padding: 12px 14px;
+  background: var(--pl-ground);
+  border-left: 2px solid var(--pl-orbit);
+}
+.pl-nu p { display: flex; align-items: center; gap: 9px; margin: 0; color: var(--pl-mark); }
+.pl-nu .pl-label { color: var(--pl-ink-3); }
+.pl-nu strong { font-size: 1rem; color: var(--pl-ink); font-weight: 600; }
+.pl-nu .pl-body-s { color: var(--pl-ink-2); margin: 2px 0 0; }
+
+.pl-uur__meer {
+  float: right;
+  background: none;
+  border: 1px solid var(--pl-rule);
+  color: var(--pl-act);
+  font: 600 0.75rem/1 var(--font-archivo), system-ui, sans-serif;
+  padding: 7px 10px;
+  cursor: pointer;
+  margin-top: -4px;
+}
+.pl-uur__meer:hover { border-color: var(--pl-act); }
+.pl-uur__meer:focus-visible { outline: 1px solid var(--pl-act); outline-offset: 2px; }
+.pl-uur__bron th { color: var(--pl-ink-3); font-weight: 500; }
+
+@media (max-width: 1100px) {
+  .pl-hw { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ══ /vannacht: de landingsplek van de melding ═══════════════════════════ */
+.pl-vn {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 1px;
+  background: var(--pl-rule);
+  border: 1px solid var(--pl-rule);
+}
+.pl-vn > div { background: var(--pl-plate); padding: clamp(20px, 2.6vw, 34px); }
+.pl-vn__antwoord { display: grid; align-content: start; gap: 20px; }
+.pl-vn__antwoord > .pl-label { color: var(--pl-ink-3); }
+.pl-vn__kop {
+  margin: 0;
+  font-size: clamp(1.85rem, 3.3vw, 2.95rem);
+  font-weight: 800;
+  letter-spacing: -0.032em;
+  line-height: 1.02;
+  color: var(--pl-ink);
+  text-wrap: balance;
+}
+.pl-vn__cijfers {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0;
+  border-top: 1px solid var(--pl-rule-soft);
+  border-bottom: 1px solid var(--pl-rule-soft);
+}
+.pl-vn__cijfers > div { padding: 14px 14px 14px 0; border-right: 1px solid var(--pl-rule-soft); margin-right: 14px; min-width: 0; }
+.pl-vn__cijfers > div:last-child { border-right: 0; margin-right: 0; }
+.pl-vn__cijfers dt { color: var(--pl-ink-3); margin-bottom: 8px; }
+.pl-vn__cijfers dd { margin: 0; font-size: clamp(1.2rem, 2.2vw, 1.65rem); font-weight: 700; color: var(--pl-ink); letter-spacing: -0.02em; }
+.pl-vn__cijfers dd small { display: block; font-family: var(--font-archivo), system-ui, sans-serif; font-size: 0.75rem; font-weight: 500; color: var(--pl-ink-3); letter-spacing: 0; margin-top: 4px; }
+.pl-vn__zin { margin: 0; color: var(--pl-ink-2); max-width: 62ch; text-wrap: pretty; }
+.pl-vn__bronnen { display: grid; align-content: start; gap: 18px; }
+.pl-vn__bronnen .pl-bron { border-top: 0; padding-top: 0; }
+
+@media (max-width: 900px) {
+  .pl-vn { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 560px) {
+  .pl-vn__cijfers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pl-vn__cijfers > div:nth-child(2) { border-right: 0; margin-right: 0; }
+  .pl-vn__cijfers > div:nth-child(-n+2) { border-bottom: 1px solid var(--pl-rule-soft); }
+  .pl-vn__cijfers > div:nth-child(n+3) { padding-top: 14px; }
+}
+
+/* ══ Meldingen: instellingen naast het voorbeeld ═════════════════════════ */
+.pl-meldw {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 1px;
+  background: var(--pl-rule);
+  border: 1px solid var(--pl-rule);
+}
+.pl-meldw > .pl-meldk { border: 0; align-content: start; }
+.pl-meldk__ok { color: var(--pl-good); margin: 0; }
+
+.pl-meldv { margin: 0; background: var(--pl-plate); padding: clamp(18px, 2.4vw, 28px); display: grid; gap: 20px; align-content: start; }
+.pl-meldv__scherm {
+  position: relative;
+  padding: 26px 14px 18px;
+  border-radius: 26px;
+  border: 1px solid var(--pl-rule);
+  background:
+    linear-gradient(180deg, rgba(7, 9, 21, 0.25), rgba(7, 9, 21, 0.75)),
+    url('/meldingen/heldere-avond.jpg') center 30% / cover;
+  max-width: 360px;
+  width: 100%;
+  justify-self: center;
+}
+.pl-meldv__klok {
+  margin: 0;
+  text-align: center;
+  color: #F4F7FD;
+  font-size: clamp(2.8rem, 6vw, 3.6rem);
+  font-weight: 300;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.pl-meldv__dag { margin: 6px 0 22px; text-align: center; color: rgba(238, 242, 251, 0.75); font-size: 0.8125rem; }
+.pl-meldv__kaart {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr);
+  gap: 4px 11px;
+  padding: 12px;
+  border-radius: 18px;
+  background: rgba(21, 24, 47, 0.82);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 10px 30px rgba(6, 8, 20, 0.5);
+}
+.pl-meldv__ico { width: 38px; height: 38px; border-radius: 10px; display: block; }
+.pl-meldv__tekst { min-width: 0; }
+.pl-meldv__app { display: flex; justify-content: space-between; margin: 0 0 2px; font-size: 0.75rem; color: rgba(238, 242, 251, 0.62); }
+.pl-meldv__titel { margin: 0 0 2px; color: #F4F7FD; font-size: 0.9rem; font-weight: 700; line-height: 1.25; }
+.pl-meldv__body { margin: 0; color: rgba(238, 242, 251, 0.86); font-size: 0.8125rem; line-height: 1.35; }
+.pl-meldv__foto { grid-column: 1 / -1; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; border-radius: 10px; margin-top: 8px; display: block; }
+.pl-meldv__actie {
+  grid-column: 1 / -1;
+  margin: 6px 0 0;
+  padding-top: 9px;
+  border-top: 1px solid rgba(238, 242, 251, 0.12);
+  text-align: center;
+  color: #F4F7FD;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+.pl-meldv figcaption { margin: 0; }
+.pl-meldv__stappen { margin: 0; padding: 0; list-style: none; counter-reset: stap; display: grid; gap: 10px; }
+.pl-meldv__stappen li {
+  counter-increment: stap;
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr);
+  gap: 10px;
+  color: var(--pl-ink-2);
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+.pl-meldv__stappen li::before {
+  content: counter(stap);
+  font-family: var(--font-jetbrains), ui-monospace, monospace;
+  font-size: 0.75rem;
+  color: var(--pl-stamp);
+  border: 1px solid var(--pl-rule);
+  height: 24px;
+  display: grid;
+  place-items: center;
+}
+.pl-meldv__stappen b { color: var(--pl-ink); font-weight: 600; }
+
+@media (max-width: 900px) {
+  .pl-meldw { grid-template-columns: minmax(0, 1fr); }
+}
