@@ -42,16 +42,26 @@ self.addEventListener('push', event => {
     try { b = await haalBericht() } catch { /* net stuk; val terug */ }
 
     const titel = b?.title ?? 'NightGazer'
+    /* Alleen paden op de eigen site: '//ergens.nl' zou naar een andere site gaan. */
+    const pad = v => typeof v === 'string' && /^\/(?![/\\])/.test(v) ? v : null
     const opties = {
       body: b?.body ?? 'Er is iets te zien vannacht. Tik om te kijken.',
-      icon: '/icon-192.png',
-      badge: '/icon-192.png',
+      /* Het profielplaatje naast de melding, en het kleine witte teken in de
+         statusbalk van Android (dat moet eenkleurig zijn, anders wordt het een vlek). */
+      icon: '/meldingen/icoon-192.png',
+      badge: '/meldingen/badge-96.png',
       tag: b?.tag ?? 'nightgazer',
       renotify: true,
-      data: { url: b?.url ?? '/sterrenkijken/' },
+      timestamp: Date.now(),
+      data: { url: pad(b?.url) ?? '/sterrenkijken/' },
       /* Een overkomst duurt een paar minuten; die melding mag niet vanzelf
          verdwijnen voordat je je telefoon hebt gepakt. */
       requireInteraction: b?.tag === 'iss',
+    }
+    /* De grote foto onder de tekst: Chrome en Edge op Android en Windows. */
+    if (pad(b?.image)) opties.image = pad(b.image)
+    if (b?.tag === 'helder' || b?.tag === 'proef') {
+      opties.actions = [{ action: 'kijk', title: 'Wat zie ik vanavond?' }]
     }
     await self.registration.showNotification(titel, opties)
   })())
