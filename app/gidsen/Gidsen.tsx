@@ -59,6 +59,12 @@ const GIDSEN: Gids[] = [
     beeld: { nasaId: 'GSFC_20171208_Archive_e001864', titel: 'Een wassende maansikkel, uit LRO-data', credit: 'NASA/Goddard Scientific Visualization Studio', pos: '50% 50%' },
   },
   {
+    href: '/gidsen/noorderlicht/', soort: 'Noorderlicht', kop: 'Noorderlicht zien in Nederland',
+    tekst: 'Hoe het ontstaat, vanaf welke Kp-index je het ziet, en waar en wanneer je kijkt.',
+    meta: 'Met 3D-schets om zelf te draaien', actie: 'Lees de gids',
+    beeld: { nasaId: 'iss072e188141', titel: 'Groen noorderlicht gezien vanaf het ISS, november 2024', credit: 'NASA', pos: '50% 60%' },
+  },
+  {
     href: '/sterrenkijken/hemelkalender/', soort: `Hemelkalender ${KALENDER_JAAR}`, kop: 'Het hele hemeljaar aan de muur',
     tekst: 'Elke nacht de maan, per maand de planeten, meteorenzwermen en verduisteringen. Pdf om zelf te printen.',
     meta: `12 platen, ${KALENDER_PRIJS}`, actie: 'Bekijk de kalender',

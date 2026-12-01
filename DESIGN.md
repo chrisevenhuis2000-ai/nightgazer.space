@@ -100,7 +100,8 @@ and the chinagraph blue at 4.26:1 on a translucent tooltip ground.
   from `missions.json` are deliberately not rendered.
 - **Images get one art direction.** `.pl-emulsion` applies a silver-gelatin
   grade pulled toward the brand blue. Exception: `.pl-emulsion--map`, because
-  a map is a diagram and legibility beats art direction.
+  a map is a diagram and legibility beats art direction. Second exception: `.pl-emulsion--kleur` on
+  /gidsen/noorderlicht, because there the colour of the aurora is the information.
 
 ## The hero
 
