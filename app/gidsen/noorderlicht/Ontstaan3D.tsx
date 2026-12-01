@@ -116,6 +116,106 @@ export default function Ontstaan3D() {
     let flitsen: Flits[] = []
     let font = 'sans-serif'
 
+    /* NASA-kaarten: Blue Marble (december 2004) voor de dag, Black Marble 2012 voor de nacht.
+       Lokaal in /public, omdat we hun pixels lezen (dat mag niet van een ander domein). */
+    const TW = 1024, TH = 512
+    let dag: Uint8ClampedArray | null = null, nacht: Uint8ClampedArray | null = null
+    const laad = (src: string, klaar: (d: Uint8ClampedArray) => void) => {
+      const img = new Image()
+      img.decoding = 'async'
+      img.onload = () => {
+        const c = document.createElement('canvas'); c.width = TW; c.height = TH
+        const x = c.getContext('2d', { willReadFrequently: true })
+        if (!x) return
+        x.drawImage(img, 0, 0, TW, TH)
+        klaar(x.getImageData(0, 0, TW, TH).data)
+        teken.current()
+      }
+      img.src = src
+    }
+    laad('/img/noorderlicht/aarde-dag.jpg', d => { dag = d })
+    laad('/img/noorderlicht/aarde-nacht.jpg', d => { nacht = d })
+    /* De SDO-opname krijgt een ronde, zachte rand, zodat de zwarte achtergrond
+       van de foto niet als vierkant in beeld komt. */
+    const zonBeeld = document.createElement('canvas')
+    zonBeeld.width = zonBeeld.height = 0
+    {
+      const img = new Image()
+      img.onload = () => {
+        const n = img.naturalWidth
+        zonBeeld.width = zonBeeld.height = n
+        const x = zonBeeld.getContext('2d')
+        if (!x) return
+        x.drawImage(img, 0, 0, n, n)
+        x.globalCompositeOperation = 'destination-in'
+        const m = x.createRadialGradient(n / 2, n / 2, n * 0.36, n / 2, n / 2, n * 0.5)
+        m.addColorStop(0, 'rgba(0,0,0,1)')
+        m.addColorStop(0.35, 'rgba(0,0,0,0.75)')
+        m.addColorStop(1, 'rgba(0,0,0,0)')
+        x.fillStyle = m
+        x.fillRect(0, 0, n, n)
+        teken.current()
+      }
+      img.src = '/img/noorderlicht/zon-sdo.jpg'
+    }
+
+    /* Zachte lichtpuntjes, één keer getekend en daarna alleen gestempeld. */
+    const maakSprite = (rgb: string) => {
+      const c = document.createElement('canvas'); c.width = c.height = 32
+      const x = c.getContext('2d')
+      if (x) {
+        const gr = x.createRadialGradient(16, 16, 0, 16, 16, 16)
+        gr.addColorStop(0, `rgba(${rgb},1)`)
+        gr.addColorStop(0.28, `rgba(${rgb},0.5)`)
+        gr.addColorStop(1, `rgba(${rgb},0)`)
+        x.fillStyle = gr; x.fillRect(0, 0, 32, 32)
+      }
+      return c
+    }
+    const SPR = { wind: maakSprite('255,214,150'), gevangen: maakSprite('200,228,255'), groen: maakSprite(kleur.groen), rood: maakSprite(kleur.rood) }
+
+    const bol = document.createElement('canvas')
+    const bolCtx = bol.getContext('2d')
+    let bolData: ImageData | null = null, bolN = 0
+    const sterren = document.createElement('canvas')
+
+    /* De bol pixel voor pixel: elke pixel terug naar breedte en lengte op de kaart. */
+    const tekenBol = () => {
+      if (!bolCtx || !bolData || !dag || !nacht) return false
+      const N = bolN, px = bolData.data, kd = dag, kn = nacht
+      const cyw = Math.cos(st.yaw), syw = Math.sin(st.yaw), cp = Math.cos(st.pitch), sp = Math.sin(st.pitch)
+      const ck = Math.cos(KANTEL), sk = Math.sin(KANTEL), ct = Math.cos(st.theta), stt = Math.sin(st.theta)
+      for (let j = 0; j < N; j++) {
+        const vy = 1 - (2 * (j + 0.5)) / N
+        for (let i = 0; i < N; i++) {
+          const vx = (2 * (i + 0.5)) / N - 1
+          const o = (j * N + i) * 4
+          const rr = vx * vx + vy * vy
+          if (rr > 1) { px[o + 3] = 0; continue }
+          const vz = Math.sqrt(1 - rr)
+          const y1 = vy * cp + vz * sp, z1 = -vy * sp + vz * cp
+          const wx = vx * cyw - z1 * syw, wz = vx * syw + z1 * cyw
+          const ex0 = wx * ck - y1 * sk, ey = wx * sk + y1 * ck
+          const ex = ex0 * ct - wz * stt, ez = ex0 * stt + wz * ct
+          const lat = Math.asin(Math.max(-1, Math.min(1, ey))), lon = Math.atan2(-ez, ex)
+          let u = ((lon / Math.PI + 1) * 0.5 * TW) | 0; if (u >= TW) u = TW - 1
+          let v = ((0.5 - lat / Math.PI) * TH) | 0; if (v >= TH) v = TH - 1
+          const t = (v * TW + u) * 4
+          const licht = -wx
+          const d = Math.min(1, Math.max(0, (licht + 0.08) / 0.26))
+          const helder = (0.2 + 0.9 * Math.max(0, licht)) * d
+          const nl = (1 - d) * 1.5
+          const rand = (1 - vz) ** 3
+          px[o] = kd[t] * helder + kn[t] * nl + 30 * rand * d
+          px[o + 1] = kd[t + 1] * helder + kn[t + 1] * nl * 0.9 + 80 * rand * d
+          px[o + 2] = kd[t + 2] * helder + kn[t + 2] * nl * 0.7 + 150 * rand * (0.3 + 0.7 * d)
+          px[o + 3] = rr > 0.97 ? 255 * (1 - rr) / 0.03 : 255
+        }
+      }
+      bolCtx.putImageData(bolData, 0, 0)
+      return true
+    }
+
     const maat = () => {
       const rect = cv.getBoundingClientRect()
       dpr = Math.min(window.devicePixelRatio || 1, 2)
@@ -125,6 +225,22 @@ export default function Ontstaan3D() {
       Rpx = smal ? Math.min(W * 0.17, H * 0.16) : Math.min(W * 0.1, H * 0.19)
       cx = W * (smal ? 0.56 : 0.6); cy = H * (smal ? 0.56 : 0.54)
       font = getComputedStyle(cv).fontFamily || 'sans-serif'
+      bolN = Math.max(16, Math.ceil(2 * Rpx * Math.min(dpr, 1.5)))
+      bol.width = bol.height = bolN
+      bolData = bolCtx ? bolCtx.createImageData(bolN, bolN) : null
+      /* Vaste sterrenhemel, met een vast zaadje zodat hij niet verspringt. */
+      sterren.width = Math.round(W * dpr); sterren.height = Math.round(H * dpr)
+      const sc = sterren.getContext('2d')
+      if (sc) {
+        let zaad = 7
+        const rnd = () => { zaad = (zaad * 16807) % 2147483647; return zaad / 2147483647 }
+        sc.scale(dpr, dpr)
+        for (let i = 0; i < Math.round(W * H / 2600); i++) {
+          const a = 0.15 + rnd() * 0.5, r = rnd() < 0.08 ? 1.2 : 0.7
+          sc.fillStyle = `rgba(220,230,255,${a})`
+          sc.beginPath(); sc.arc(rnd() * W, rnd() * H, r, 0, Math.PI * 2); sc.fill()
+        }
+      }
       teken.current()
     }
 
@@ -147,6 +263,11 @@ export default function Ontstaan3D() {
       ctx.textAlign = uitlijn
       ctx.fillStyle = `rgb(${kl})`
       if ('letterSpacing' in ctx) (ctx as CanvasRenderingContext2D & { letterSpacing: string }).letterSpacing = '1.6px'
+      /* Donkere rand om de letters, zodat een label leesbaar blijft boven de gloed. */
+      ctx.lineJoin = 'round'
+      ctx.lineWidth = 3
+      ctx.strokeStyle = 'rgba(8,10,24,0.85)'
+      ctx.strokeText(tekst.toUpperCase(), x, y)
       ctx.fillText(tekst.toUpperCase(), x, y)
     }
 
@@ -167,16 +288,23 @@ export default function Ontstaan3D() {
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
       ctx.clearRect(0, 0, W, H)
 
-      /* Zon: een gloed aan de linkerrand. */
+      /* Sterren en de zon: een echte SDO-opname, half buiten beeld. */
+      ctx.drawImage(sterren, 0, 0, W, H)
       const zon = scherm([-13, 0, 0])
-      const zx = Math.min(zon.x, W * 0.06), zr = Math.max(H * 0.42, 120)
+      /* Zonsmiddelpunt net buiten de linkerrand, zodat een stuk van de schijf zichtbaar blijft. */
+      const zs = Math.max(Math.min(H * 0.62, W * 0.5), 160)
+      const zx = Math.min(Math.max(zon.x, -zs * 0.14), W * 0.04), zr = Math.max(H * 0.55, 160)
       const g = ctx.createRadialGradient(zx, zon.y, 0, zx, zon.y, zr)
-      g.addColorStop(0, 'rgba(255,226,160,0.95)')
-      g.addColorStop(0.18, 'rgba(242,170,80,0.55)')
-      g.addColorStop(0.55, 'rgba(200,110,50,0.10)')
-      g.addColorStop(1, 'rgba(200,110,50,0)')
+      g.addColorStop(0, 'rgba(255,190,110,0.55)')
+      g.addColorStop(0.35, 'rgba(240,130,60,0.16)')
+      g.addColorStop(1, 'rgba(200,90,40,0)')
       ctx.fillStyle = g
       ctx.fillRect(0, 0, W, H)
+      if (zonBeeld.width) {
+        ctx.globalCompositeOperation = 'lighter'
+        ctx.drawImage(zonBeeld, zx - zs / 2, zon.y - zs / 2, zs, zs)
+        ctx.globalCompositeOperation = 'source-over'
+      }
       label('Zon', 16, 26, '255,226,160')
 
       /* Magnetisch schild: de grens waar de zonnewind omheen buigt. */
@@ -189,29 +317,21 @@ export default function Ontstaan3D() {
       const sl = scherm([Math.cos(128 * RAD) * rs, Math.sin(128 * RAD) * rs, 0])
       if (W >= 620) label('Magnetisch schild', sl.x - 6, sl.y - 8, kleur.inkt3, 'right')
 
-      /* De aarde: dag links, nacht rechts, met een graadnet. */
-      const zonRichting = kijk([-1, 0, 0])
-      const gx = zonRichting[0], gy = -zonRichting[1]
-      const gl = Math.hypot(gx, gy) || 1
-      const ag = ctx.createLinearGradient(cx + (gx / gl) * Rpx, cy + (gy / gl) * Rpx, cx - (gx / gl) * Rpx, cy - (gy / gl) * Rpx)
-      ag.addColorStop(0, '#355a8f')
-      ag.addColorStop(0.45, '#1c2f55')
-      ag.addColorStop(0.62, '#0f1832')
-      ag.addColorStop(1, '#0a1026')
-      ctx.fillStyle = ag
-      ctx.beginPath(); ctx.arc(cx, cy, Rpx, 0, Math.PI * 2); ctx.fill()
-      ctx.strokeStyle = 'rgba(181,212,244,0.25)'; ctx.lineWidth = 1
-      ctx.stroke()
-      for (let lat = -60; lat <= 60; lat += 30) {
-        const pts: V[] = []
-        for (let lon = 0; lon <= 360; lon += 6) pts.push(naarRuimte(opAarde(lat, lon), st.theta))
-        lijn(pts, 'rgba(181,212,244,0.10)', 1)
+      /* De aarde: Blue Marble aan de dagkant, Black Marble (stadslichten) aan de nachtkant. */
+      if (tekenBol()) {
+        ctx.drawImage(bol, cx - Rpx, cy - Rpx, Rpx * 2, Rpx * 2)
+      } else {
+        ctx.fillStyle = '#16264a'
+        ctx.beginPath(); ctx.arc(cx, cy, Rpx, 0, Math.PI * 2); ctx.fill()
       }
-      for (let lon = 0; lon < 360; lon += 30) {
-        const pts: V[] = []
-        for (let lat = -90; lat <= 90; lat += 6) pts.push(naarRuimte(opAarde(lat, lon), st.theta))
-        lijn(pts, 'rgba(181,212,244,0.10)', 1)
-      }
+      /* Dampkring: een dunne blauwe rand. */
+      const atm = ctx.createRadialGradient(cx, cy, Rpx * 0.97, cx, cy, Rpx * 1.1)
+      atm.addColorStop(0, 'rgba(110,170,255,0.32)')
+      atm.addColorStop(1, 'rgba(110,170,255,0)')
+      ctx.globalCompositeOperation = 'lighter'
+      ctx.fillStyle = atm
+      ctx.beginPath(); ctx.arc(cx, cy, Rpx * 1.1, 0, Math.PI * 2); ctx.fill()
+      ctx.globalCompositeOperation = 'source-over'
 
       /* Veldlijnen van de dipool, vervormd door de zonnewind. */
       for (const L of [2.2, 3.4, 5.2]) {
@@ -223,7 +343,7 @@ export default function Ontstaan3D() {
             const r = L * Math.cos(lam) ** 2
             pts.push(vervorm(naarRuimte(magPunt(lam, psi, r), st.theta), kpNu))
           }
-          lijn(pts, `rgba(${kleur.veld},${L > 5 ? 0.42 : 0.58})`, 1)
+          lijn(pts, `rgba(90,150,220,${L > 5 ? 0.22 : 0.32})`, 1)
         }
       }
 
@@ -233,14 +353,16 @@ export default function Ontstaan3D() {
         const s = scherm(d.p)
         if (s.verborgen) continue
         if (d.pad) {
-          ctx.fillStyle = `rgba(${kleur.gevangen},0.95)`
-          ctx.beginPath(); ctx.arc(s.x, s.y, 1.9 * s.k, 0, Math.PI * 2); ctx.fill()
+          const m = 9 * s.k
+          ctx.drawImage(SPR.gevangen, s.x - m / 2, s.y - m / 2, m, m)
           continue
         }
-        const staart = scherm(add(d.p, mul(d.v, -0.22)))
-        ctx.strokeStyle = `rgba(${kleur.wind},0.7)`
-        ctx.lineWidth = 1.4 * s.k
+        const staart = scherm(add(d.p, mul(d.v, -0.3)))
+        ctx.strokeStyle = `rgba(${kleur.wind},0.18)`
+        ctx.lineWidth = 1 * s.k
         ctx.beginPath(); ctx.moveTo(staart.x, staart.y); ctx.lineTo(s.x, s.y); ctx.stroke()
+        const m = 6 * s.k
+        ctx.drawImage(SPR.wind, s.x - m / 2, s.y - m / 2, m, m)
       }
 
       /* De ovaal, in beide halfronden, met flitsen waar deeltjes binnenkomen. */
@@ -259,13 +381,15 @@ export default function Ontstaan3D() {
           const laag = scherm(naarRuimte(magPunt(h * rand, psi, 1.015), st.theta))
           if (laag.verborgen) continue
           const hoog = scherm(naarRuimte(magPunt(h * rand, psi, 1.09 + 0.014 * kpNu), st.theta))
-          const gr = ctx.createLinearGradient(laag.x, laag.y, hoog.x, hoog.y)
-          gr.addColorStop(0, `rgba(${kleur.groen},${0.6 * sterkte})`)
-          gr.addColorStop(0.5, `rgba(${kleur.groen},${0.22 * sterkte})`)
-          gr.addColorStop(1, `rgba(${kleur.rood},${(kpNu >= 5 ? 0.45 : 0.18) * sterkte})`)
-          ctx.strokeStyle = gr
-          ctx.lineWidth = 2 * laag.k
-          ctx.beginPath(); ctx.moveTo(laag.x, laag.y); ctx.lineTo(hoog.x, hoog.y); ctx.stroke()
+          const midden = scherm(naarRuimte(magPunt(h * rand, psi, 1.05 + 0.007 * kpNu), st.theta))
+          const m = (7 + 7 * sterkte) * laag.k
+          ctx.globalAlpha = Math.min(1, 0.75 * sterkte)
+          ctx.drawImage(SPR.groen, laag.x - m / 2, laag.y - m / 2, m, m)
+          ctx.globalAlpha = Math.min(1, 0.4 * sterkte)
+          ctx.drawImage(SPR.groen, midden.x - m / 2, midden.y - m / 2, m, m)
+          ctx.globalAlpha = Math.min(1, (kpNu >= 5 ? 0.5 : 0.2) * sterkte)
+          ctx.drawImage(SPR.rood, hoog.x - m * 0.6, hoog.y - m * 0.6, m * 1.2, m * 1.2)
+          ctx.globalAlpha = 1
         }
       }
       ctx.globalCompositeOperation = 'source-over'

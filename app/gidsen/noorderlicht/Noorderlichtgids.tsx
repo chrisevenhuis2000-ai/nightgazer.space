@@ -251,6 +251,11 @@ export default function Noorderlichtgids() {
                 {' '}({b.credit}){i < BEELDEN.length - 1 ? ', ' : '.'}
               </span>
             ))}
+            {' '}In de 3D-schets: de aarde uit{' '}
+            <a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/" target="_blank" rel="noopener" className="pl-voorw__a">Blue Marble</a>
+            {' '}en de stadslichten uit{' '}
+            <a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/" target="_blank" rel="noopener" className="pl-voorw__a">Black Marble 2012</a>
+            {' '}(NASA Earth Observatory), de zon van SDO (NASA/Goddard/SDO).
           </p>
         </section>
       </main>
