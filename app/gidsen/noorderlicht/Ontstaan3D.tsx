@@ -288,24 +288,22 @@ export default function Ontstaan3D() {
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
       ctx.clearRect(0, 0, W, H)
 
-      /* Sterren en de zon: een echte SDO-opname, half buiten beeld. */
+      /* Sterren en de zon: een echte SDO-opname. */
       ctx.drawImage(sterren, 0, 0, W, H)
-      const zon = scherm([-13, 0, 0])
-      /* Zonsmiddelpunt net buiten de linkerrand, zodat een stuk van de schijf zichtbaar blijft. */
-      const zs = Math.max(Math.min(H * 0.62, W * 0.5), 160)
-      const zx = Math.min(Math.max(zon.x, -zs * 0.14), W * 0.04), zr = Math.max(H * 0.55, 160)
-      const g = ctx.createRadialGradient(zx, zon.y, 0, zx, zon.y, zr)
-      g.addColorStop(0, 'rgba(255,190,110,0.55)')
-      g.addColorStop(0.35, 'rgba(240,130,60,0.16)')
+      /* De zon staat recht tegenover de aarde, op de lijn zon-aarde. Het middelpunt
+         ligt net buiten de linkerrand, zodat een rustige sikkel in beeld blijft. */
+      const zs = Math.max(Math.min(H * 0.7, W * 0.42), 150)
+      const zx = -zs * 0.16, zy = cy, zr = zs * 1.1
+      const g = ctx.createRadialGradient(zx, zy, zs * 0.3, zx, zy, zr)
+      g.addColorStop(0, 'rgba(255,190,110,0.45)')
+      g.addColorStop(0.3, 'rgba(240,130,60,0.12)')
       g.addColorStop(1, 'rgba(200,90,40,0)')
       ctx.fillStyle = g
       ctx.fillRect(0, 0, W, H)
       if (zonBeeld.width) {
-        ctx.globalCompositeOperation = 'lighter'
-        ctx.drawImage(zonBeeld, zx - zs / 2, zon.y - zs / 2, zs, zs)
-        ctx.globalCompositeOperation = 'source-over'
+        ctx.drawImage(zonBeeld, zx - zs / 2, zy - zs / 2, zs, zs)
       }
-      label('Zon', 16, 26, '255,226,160')
+      label('Zon', 16, Math.max(26, zy - zs * 0.39 - 14), '255,226,160')
 
       /* Magnetisch schild: de grens waar de zonnewind omheen buigt. */
       const rs = schildStraal(kpNu)
@@ -406,7 +404,7 @@ export default function Ontstaan3D() {
 
       /* Labels voor zonnewind en ovaal. */
       const wl = scherm([-8.4, 3.9, 0])
-      label('Zonnewind', Math.max(16, wl.x), Math.max(48, wl.y), '242,196,109')
+      label('Zonnewind', Math.max(16, zx + zs * 0.5, wl.x), Math.max(48, wl.y), '242,196,109')
       const pool = scherm(naarRuimte(mul(M, 1.3), st.theta))
       label('Noorderlichtovaal', pool.x - 14, Math.max(20, pool.y - 26), kleur.groen, 'right')
     }
