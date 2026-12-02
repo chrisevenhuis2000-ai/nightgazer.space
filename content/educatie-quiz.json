@@ -1438,6 +1438,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-12-02",
+      "slug": "apod-2026-november-29-barnard-68-dark-molecular-cloud",
+      "titel": "Barnard 68: het donkere 'gat' in de hemel waar een nieuwe ster kan ontstaan",
+      "beg": {
+        "q": "Waarom kunnen infraroodcamera's wel door een donkere stofwolk heen kijken, terwijl onze ogen dat niet kunnen?",
+        "options": [
+          "Infraroodlicht heeft een langere golflengte en wordt veel minder door stofdeeltjes tegengehouden.",
+          "Infraroodlicht is veel feller dan zichtbaar licht en overstemt het stof.",
+          "Infraroodcamera's maken de sterren achter de wolk groter, zodat ze door het stof heen breken.",
+          "Infraroodcamera's zenden zelf een sterke straal uit die het stof wegblaast."
+        ],
+        "correct": 0,
+        "explain": "Stofdeeltjes houden zichtbaar licht goed tegen, maar licht met een langere golflengte, zoals infrarood, gaat er grotendeels doorheen. Daarom ziet de James Webb-telescoop sterren en planeten ontstaan in wolken die er in zichtbaar licht pikzwart uitzien."
+      },
+      "ama": {
+        "q": "Waarom lijkt Barnard 68 in zichtbaar licht een zwart gat in de sterrenhemel, terwijl de achtergrondsterren in het infrarood wel zichtbaar zijn?",
+        "options": [
+          "Het stof verzwakt zichtbaar licht sterk, maar infraroodlicht met zijn langere golflengte veel minder.",
+          "Infraroodcamera's filteren de wolk er digitaal uit, waardoor alleen de sterren overblijven.",
+          "De wolk zendt zelf infraroodstraling uit die de achtergrondsterren oplicht, maar geen zichtbaar licht.",
+          "In het infrarood bevindt de wolk zich op een andere afstand dan in zichtbaar licht."
+        ],
+        "correct": 0,
+        "explain": "Stofkorrels van ongeveer de grootte van de golflengte van zichtbaar licht absorberen en verstrooien dat licht erg effectief. Infraroodlicht heeft een langere golflengte en wordt veel minder verzwakt. Hoeveel het sterlicht in het infrarood verzwakt, laat bovendien zien hoeveel stof er in de wolk zit."
+      },
+      "pro": {
+        "q": "Hoe verloopt de interstellaire extinctie in het nabije infrarood ruwweg als functie van de golflengte, waardoor extinctiemetingen in meerdere banden de stofkolomdichtheid van een wolk als Barnard 68 kunnen bepalen?",
+        "options": [
+          "Ze is onafhankelijk van de golflengte (grijze extinctie), dus alleen de totale hoeveelheid stof telt.",
+          "Ze neemt af met ongeveer λ^-1,7, zodat A_K ruwweg een tiende van A_V is.",
+          "Ze neemt toe met de golflengte, zodat infrarood sterker verzwakt wordt dan zichtbaar licht.",
+          "Ze neemt af met ongeveer λ^-4, zoals bij Rayleigh-verstrooiing door gasmoleculen."
+        ],
+        "correct": 1,
+        "explain": "In het nabije infrarood volgt de extinctie ongeveer een machtswet met index rond -1,7. De extinctie in de K-band is daardoor slechts ongeveer 10% van die in de V-band. Door de roodverkleuring van achtergrondsterren in meerdere banden te meten, kun je de kolomdichtheid van het stof in kaart brengen."
+      }
+    },
+    {
       "datum": "2026-11-30",
       "slug": "alpenglow-bathes-himalayas-in-gold",
       "titel": "Astronaut fotografeert gouden alpengloed op de Himalaya vanuit het ISS",
@@ -1930,45 +1968,7 @@
         "correct": 0,
         "explain": "De GOES-klasse is gebaseerd op de piekflux van zachte röntgenstraling (1–8 Å): C is 10^-6, M is 10^-5 en X is 10^-4 W/m². Het getal erachter is de vermenigvuldigingsfactor, dus M1 is tien keer zo sterk als C1. De Hale-klassen beschrijven zonnevlekkengroepen en niet de vlammen zelf."
       }
-    },
-    {
-      "datum": "2026-11-17",
-      "slug": "apod-2026-november-16-ngc-7129-star-formation-with-jets-from",
-      "titel": "Webb toont jonge sterren en straalstromen in stervormingsgebied NGC 7129",
-      "beg": {
-        "q": "Waarom gebruikt de James Webb-telescoop infrarood licht om jonge sterren in stofwolken te bekijken?",
-        "options": [
-          "Sterren zenden alleen infrarood licht uit",
-          "Infrarood licht maakt de sterren groter",
-          "Infrarood licht is veel feller dan zichtbaar licht",
-          "Infrarood licht dringt beter door stofwolken heen dan zichtbaar licht"
-        ],
-        "correct": 3,
-        "explain": "Stof houdt zichtbaar licht grotendeels tegen, maar infrarood licht komt er veel beter doorheen. Daardoor worden sterren zichtbaar die voor een gewone camera verborgen blijven. Sterren zenden overigens wel ook zichtbaar licht uit."
-      },
-      "ama": {
-        "q": "Waarom kan Webb in infrarood sterren zien die achter stofwolken in een stervormingsgebied verborgen zitten?",
-        "options": [
-          "Stofdeeltjes verstrooien en absorberen licht met een korte golflengte sterker dan infrarood licht",
-          "De spiegel van Webb filtert het stof weg voordat het licht binnenkomt",
-          "Infrarood licht reist sneller door stof dan zichtbaar licht",
-          "Stof zendt zelf bijna geen infrarood licht uit en is daardoor onzichtbaar"
-        ],
-        "correct": 0,
-        "explain": "Stofkorrels zijn ongeveer zo groot als de golflengte van zichtbaar licht, dus dat licht wordt sterk geblokkeerd. Infrarood heeft een grotere golflengte en komt er veel beter doorheen. Dit heet ook wel extinctie, en die neemt af naarmate de golflengte groter wordt."
-      },
-      "pro": {
-        "q": "Hoe verandert de extinctie door interstellair stof globaal met de golflengte in het optisch-infrarode bereik, en waarom helpt dat Webb?",
-        "options": [
-          "Ze neemt af met toenemende golflengte, dus infrarood wordt veel minder gedoofd dan zichtbaar licht",
-          "Ze is alleen sterk bij exact de golflengte van waterstoflijnen",
-          "Ze neemt toe met toenemende golflengte, dus Webb ziet vooral het stof zelf",
-          "Ze is onafhankelijk van de golflengte, dus Webb profiteert alleen van zijn grote spiegel"
-        ],
-        "correct": 0,
-        "explain": "De extinctie door stof volgt in dit bereik grofweg een afnemende machtswet in golflengte, met een index van ongeveer −1 tot −2. Daardoor is de extinctie in het nabije en middeninfrarood een fractie van die in het zichtbare. Zo zijn ingebedde protosterren en jets in gebieden als NGC 7129 te onderzoeken."
-      }
     }
   ],
-  "bijgewerkt": "2026-11-30T20:21:31.457Z"
+  "bijgewerkt": "2026-12-02T04:35:08.191Z"
 }
