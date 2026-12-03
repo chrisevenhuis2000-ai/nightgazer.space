@@ -3,7 +3,7 @@ import Noorderlichtgids from './Noorderlichtgids'
 import { ogBeeld } from '@/lib/og'
 
 export const metadata: Metadata = {
-  title:       'Noorderlicht zien in Nederland: zo ontstaat het, en waar en wanneer je kijkt',
+  title:       'Noorderlicht zien in Nederland: wanneer, waar en vanaf welke Kp-index',
   description: 'Draai zelf aan een 3D-schets van hoe noorderlicht ontstaat. Vanaf welke Kp-index je het ziet vanuit Nederland, waar en wanneer je kijkt, en hoe je het met je telefoon fotografeert.',
   alternates:  { canonical: '/gidsen/noorderlicht/' },
   openGraph: {

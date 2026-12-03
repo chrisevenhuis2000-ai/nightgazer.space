@@ -3,7 +3,7 @@ import Zwermgids from '../Zwermgids'
 import { ogBeeld } from '@/lib/og'
 
 export const metadata: Metadata = {
-  title:       'Geminiden 2026: de beste vallende sterren van het jaar',
+  title:       'Geminiden 2026: vallende sterren kijken op 13-14 december',
   description: 'De Geminiden zijn op hun best in de nacht van 13 op 14 december 2026: 49 tot 65 meteoren per uur, het meest rond 4:30, en de maan stoort niet. Zo zie je ze vanuit Nederland.',
   alternates:  { canonical: '/gidsen/geminiden/' },
   openGraph: {

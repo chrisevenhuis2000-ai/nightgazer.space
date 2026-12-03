@@ -26,7 +26,7 @@ import { MISSIONS } from '@/lib/missions-data'
 import { TOPICS } from '@/lib/topics'
 import { Ico, Tip } from '@/app/_plate/Instruments'
 import {
-  archivo, FOOTER_COLS, PlateHead, AdPlate, editionLabel, Ladder, plateNo, GidsenVerwijzing,
+  archivo, FOOTER_COLS, PlateHead, AdPlate, editionLabel, Ladder, plateNo, GidsTip, kiesGids,
 } from '@/app/_plate/shared'
 
 const ORDER: ReadingLevel[] = ['original', 'beginner', 'amateur', 'pro']
@@ -623,12 +623,13 @@ export default function ArtikelPlaat({ slug, initial = null }: {
           )}
         </div>
 
-        {/* ══ Gidsen, alleen bij onderwerpen die je zelf kunt zien ══
-             Hier komt het zoekverkeer binnen; zonder deze regel was er geen weg
-             naar de telescoopgids, de cadeaugids of de kalender. */}
-        {['sterrenkijken', 'kometen', 'maan'].includes(article?.category?.toLowerCase() ?? '') && (
+        {/* ══ Gidstip: één passende gids onder elk artikel ══
+             Hier komt het zoekverkeer binnen. Vroeger stond dit blok alleen bij
+             een paar categorieën (19 van de ~190 artikelen) en wees het naar
+             /gidsen; nu wijst elk artikel naar de gids die bij het onderwerp past. */}
+        {article && (
           <div className="pl-wrap">
-            <GidsenVerwijzing tekst="Zelf naar buiten? Hoe je een eerste telescoop kiest, wat je nodig hebt om meer te zien, en de Hemelkalender." />
+            <GidsTip gids={kiesGids([article.title, article.category, ...(article.tags ?? [])].join(' '))} />
           </div>
         )}
 

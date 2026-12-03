@@ -64,14 +64,18 @@ if (fs.existsSync(ARTICLES_DIR)) {
   const files = fs.readdirSync(ARTICLES_DIR).filter(f => f.endsWith('.md'))
   for (const file of files) {
     const slug = file.replace(/\.md$/, '')
-    pages.push({ loc: `/nieuws/${slug}`, changefreq: 'monthly', priority: '0.5' })
+    // Echte datum uit de frontmatter: een lastmod die bij elke build 'vandaag'
+    // is, leert Google het veld te negeren.
+    const kop = fs.readFileSync(path.join(ARTICLES_DIR, file), 'utf8').slice(0, 2000)
+    const d = (kop.match(/^(?:date|publishedAt|updatedAt):\s*["']?(\d{4}-\d{2}-\d{2})/m) || [])[1]
+    pages.push({ loc: `/nieuws/${slug}`, changefreq: 'monthly', priority: '0.5', lastmod: d })
   }
 }
 
 // Build XML
 const urls = pages.map(p => `  <url>
     <loc>${DOMAIN}${url(p.loc)}</loc>
-    <lastmod>${today}</lastmod>
+    <lastmod>${p.lastmod || today}</lastmod>
     <changefreq>${p.changefreq}</changefreq>
     <priority>${p.priority}</priority>
   </url>`).join('\n')
