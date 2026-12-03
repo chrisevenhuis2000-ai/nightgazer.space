@@ -1,9 +1,9 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-02T04:58:50.698Z",
+    "lastUpdated": "2026-12-03T09:25:34.167Z",
     "autoUpdated": [
-      "amazon-leo-lf-05",
-      "sda-tranche-2-transport-layer-i"
+      "nrol-53",
+      "ussf-xxx-th-4"
     ]
   },
   "missions": [
@@ -6595,6 +6595,82 @@
         "polar orbit"
       ],
       "_lastClaudeUpdate": "2026-12-02T04:58:46.354Z"
+    },
+    {
+      "id": "nrol-53",
+      "_ll2Id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
+      "name": "NROL-53",
+      "agency": "SpaceX",
+      "agencyColor": "#3dcfdf",
+      "status": "gepland",
+      "soort": "lancering",
+      "launched": "10 dec 2026",
+      "launchPrecision": "Minute",
+      "objective": "Lancering van een geheime lading voor het National Reconnaissance Office.",
+      "body": "Unknown",
+      "highlight": "Lancering gepland: 10 dec 2026",
+      "icon": "🚀",
+      "bgFrom": "#040e14",
+      "bgTo": "#0a2030",
+      "description": "NROL-53 is een geheime missie van SpaceX voor het National Reconnaissance Office. Op basis van de lanceerazimut, die wijst op een retrograde baan, wordt vermoed dat het om een nieuwe generatie radarobservatiesatelliet gaat.",
+      "vehicle": "Falcon 9",
+      "launchSite": "Space Launch Complex 4E",
+      "duration": "Onbekend",
+      "distanceKm": "Onbekend",
+      "missionUrl": "https://www.nro.gov/",
+      "timeline": [
+        {
+          "date": "10 dec 2026",
+          "event": "Geplande lancering van NROL-53"
+        }
+      ],
+      "facts": [],
+      "relatedTags": [
+        "spacex",
+        "falcon 9",
+        "nro",
+        "nrol-53",
+        "retrograde baan"
+      ],
+      "_lastClaudeUpdate": "2026-12-03T09:25:24.293Z"
+    },
+    {
+      "id": "ussf-xxx-th-4",
+      "_ll2Id": "204d06d4-dc38-4551-9f8b-129db30504c5",
+      "name": "USSF-xxx (\"TH-4\")",
+      "agency": "SpaceX",
+      "agencyColor": "#3dcfdf",
+      "status": "gepland",
+      "soort": "lancering",
+      "launched": "13 dec 2026",
+      "launchPrecision": "Minute",
+      "objective": "Geclassificeerde lancering voor de Amerikaanse Space Force naar een polaire baan.",
+      "body": "Polar Orbit",
+      "highlight": "Lancering gepland: 13 dec 2026",
+      "icon": "🚀",
+      "bgFrom": "#040e14",
+      "bgTo": "#0a2030",
+      "description": "USSF-xxx, intern aangeduid als TH-4, is een geclassificeerde missie van SpaceX voor de United States Space Force. De officiële aanduiding van de Space Force is nog niet bekendgemaakt. De missie betreft mogelijk een batch Starshield-satellieten voor het SB-AMTI-programma, dat beoogt luchtdoelen vanuit de ruimte persistent en wereldwijd te detecteren en te volgen in een gelaagde, veerkrachtige architectuur.",
+      "vehicle": "Falcon 9",
+      "launchSite": "Space Launch Complex 4E",
+      "duration": "Onbekend",
+      "distanceKm": "Onbekend",
+      "missionUrl": "https://www.spaceforce.mil/",
+      "timeline": [
+        {
+          "date": "13 dec 2026",
+          "event": "Geplande lancering van USSF-xxx (\"TH-4\")"
+        }
+      ],
+      "facts": [],
+      "relatedTags": [
+        "spacex",
+        "falcon 9",
+        "ussf",
+        "starshield",
+        "sb-amti"
+      ],
+      "_lastClaudeUpdate": "2026-12-03T09:25:28.239Z"
     }
   ]
 }
