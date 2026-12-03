@@ -1438,6 +1438,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-12-03",
+      "slug": "alpenglow-bathes-himalayas-in-gold",
+      "titel": "Astronaut fotografeert gouden alpengloed op de Himalaya vanuit het ISS",
+      "beg": {
+        "q": "Waarom kleuren bergtoppen vlak voor zonsondergang goudkleurig of oranje?",
+        "options": [
+          "Het gesteente van de toppen bevat goud dat het zonlicht weerkaatst",
+          "De maan beschijnt de toppen en geeft ze een gouden kleur",
+          "Het zonlicht legt een lange weg door de lucht af, waardoor vooral gele, oranje en rode lichtkleuren overblijven",
+          "De bergen verwarmen overdag zo sterk dat ze 's avonds zelf goud gaan gloeien"
+        ],
+        "correct": 2,
+        "explain": "Als de zon laag staat, moet het licht veel meer lucht door. Blauw licht wordt onderweg weggestrooid en de gele, oranje en rode kleuren blijven over. Dat is ook de reden dat de avondzon bij ons rood kleurt."
+      },
+      "ama": {
+        "q": "Welk proces zorgt ervoor dat zonlicht bij een lage zonnestand geel tot rood lijkt?",
+        "options": [
+          "Gasmoleculen verstrooien de korte, blauwe golflengten sterker, zodat vooral lange golflengten overblijven",
+          "Het licht wordt door de ozonlaag omgezet in infrarood licht",
+          "De atmosfeer absorbeert alle groene en gele golflengten volledig",
+          "De golflengte van het zonlicht wordt langer doordat de aarde draait"
+        ],
+        "correct": 0,
+        "explain": "Bij een lage zonnestand legt het licht een lang pad door de atmosfeer af. Moleculen verstrooien blauw licht veel sterker dan rood licht. Hetzelfde effect maakt de lucht overdag blauw."
+      },
+      "pro": {
+        "q": "Welke afhankelijkheid van de verstrooiing verklaart de roodverkleuring van zonlicht langs een lang pad door de atmosfeer?",
+        "options": [
+          "De brekingsindex van lucht is voor rood licht hoger, waardoor rood langer door de dampkring reist",
+          "Rayleigh-verstrooiing aan moleculen neemt toe met λ⁻⁴, zodat blauw licht sterker uit de bundel wordt verstrooid dan rood",
+          "Rayleigh-verstrooiing neemt toe met λ⁴, zodat rood licht het sterkst uit de bundel verdwijnt",
+          "Comptonverstrooiing aan vrije elektronen verlaagt de energie van fotonen tot het rode bereik"
+        ],
+        "correct": 1,
+        "explain": "Rayleigh-verstrooiing aan deeltjes veel kleiner dan de golflengte is evenredig met λ⁻⁴. Blauw wordt daardoor ruwweg een factor 5 tot 6 sterker verstrooid dan rood. Bij een lange weg door de lucht, zoals bij lage zonnestand, blijft het directe licht daardoor rood."
+      }
+    },
+    {
       "datum": "2026-12-02",
       "slug": "apod-2026-november-29-barnard-68-dark-molecular-cloud",
       "titel": "Barnard 68: het donkere 'gat' in de hemel waar een nieuwe ster kan ontstaan",
@@ -1930,45 +1968,7 @@
         "correct": 0,
         "explain": "c ≈ 3,0 × 10^5 km/s en een dag heeft 86.400 s, dus d ≈ 2,6 × 10^10 km, ruim 170 astronomische eenheden. Radiogolven zijn elektromagnetische straling en reizen dus met dezelfde snelheid c als zichtbaar licht."
       }
-    },
-    {
-      "datum": "2026-11-18",
-      "slug": "apod-2026-november-18-an-m-class-solar-flare",
-      "titel": "Zonnevlam van middelzware klasse vastgelegd in het licht van waterstof",
-      "beg": {
-        "q": "Waarom gebruikte de fotograaf een H-alfa-filter om de zonnevlam zichtbaar te maken?",
-        "options": [
-          "Het filter maakt de zon kouder, zodat je er veilig met het blote oog naar kunt kijken",
-          "Het filter laat alleen het rode licht door dat waterstof uitzendt, waardoor de structuren in de zonneatmosfeer opvallen",
-          "Het filter verandert röntgenstraling van de zon in zichtbaar licht",
-          "Het filter vergroot de zon zodat de vlam groter lijkt"
-        ],
-        "correct": 1,
-        "explain": "Een H-alfa-filter laat alleen een heel smal stukje rood licht door, precies de kleur die waterstofatomen uitzenden. Daardoor zie je de gloeiende gaswolken en uitbarstingen goed. Kijk nooit zonder speciaal zonnefilter naar de zon: dat veroorzaakt oogschade."
-      },
-      "ama": {
-        "q": "Waarop is de klasse van een zonnevlam, zoals M1, gebaseerd?",
-        "options": [
-          "De afstand tussen de vlam en het zonsoppervlak",
-          "De hoeveelheid zichtbaar licht die de vlam uitzendt",
-          "De helderheid in röntgenstraling, gemeten door GOES-satellieten",
-          "De tijd die de vlam nodig heeft om de aarde te bereiken"
-        ],
-        "correct": 2,
-        "explain": "Zonnevlammen worden ingedeeld op hun röntgenhelderheid, gemeten door GOES-weersatellieten van NOAA. De klassen lopen op van A, B, C en M naar X, en elke letter staat voor een factor 10 meer röntgenflux."
-      },
-      "pro": {
-        "q": "Welke klasse-indeling geldt voor zonnevlammen en wat meet die indeling?",
-        "options": [
-          "De GOES-klassen A, B, C, M en X op basis van piek-röntgenflux in het 1–8 Å-kanaal, waarbij elke klasse een factor 10 vertegenwoordigt",
-          "De Carrington-schaal op basis van de snelheid van de bijbehorende coronale massa-uitstoot",
-          "De Hale-klassen op basis van de magnetische complexiteit van zonnevlekkengroepen",
-          "De Kp-index op basis van de verstoring van het aardmagnetische veld, per klasse een factor 10"
-        ],
-        "correct": 0,
-        "explain": "De GOES-klasse is gebaseerd op de piekflux van zachte röntgenstraling (1–8 Å): C is 10^-6, M is 10^-5 en X is 10^-4 W/m². Het getal erachter is de vermenigvuldigingsfactor, dus M1 is tien keer zo sterk als C1. De Hale-klassen beschrijven zonnevlekkengroepen en niet de vlammen zelf."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-02T04:35:08.191Z"
+  "bijgewerkt": "2026-12-03T09:09:02.466Z"
 }
