@@ -510,6 +510,51 @@ export function GidsenVerwijzing({ tekst, onClick }: { tekst: string; onClick?: 
   )
 }
 
+/* ══ Gidstip onder een nieuwsartikel ══════════════════════════════════════
+   Eén gids die past bij het onderwerp van het artikel, met een linktekst die
+   zegt wat je er vindt. Zo leidt het nieuwsbezoek uit Google naar de gidsen
+   waar mensen iets willen doen of kopen. */
+export type Gidstip = { href: string; label: string; tekst: string }
+
+const GIDS_METEOREN: Gidstip = {
+  href: '/gidsen/geminiden/',
+  label: 'Geminiden: vallende sterren kijken op 13-14 december',
+  tekst: 'Zelf vallende sterren zien? Hoe laat je kijkt, waar en hoeveel je er ziet, voor heel Nederland.',
+}
+const GIDS_NOORDERLICHT: Gidstip = {
+  href: '/gidsen/noorderlicht/',
+  label: 'Noorderlicht zien in Nederland',
+  tekst: 'Vanaf welke Kp-index je het ziet, waar en wanneer je kijkt, en hoe je het met je telefoon fotografeert.',
+}
+const GIDS_TELESCOOP: Gidstip = {
+  href: '/sterrenkijken/eerste-telescoop/',
+  label: 'Welke telescoop kopen als beginner?',
+  tekst: 'Zelf de maan, planeten en nevels zien? Wat je echt ziet per opening, en welke telescoop bij je past.',
+}
+
+export function kiesGids(tekst: string): Gidstip {
+  const t = tekst.toLowerCase()
+  if (/meteor|vallende ster|geminid|leonid|perse[iï]d|quadrantid|vuurbol/.test(t)) return GIDS_METEOREN
+  if (/noorderlicht|aurora|zonnestorm|zonnevlam|geomagneti|kp-index|poollicht/.test(t)) return GIDS_NOORDERLICHT
+  return GIDS_TELESCOOP
+}
+
+export function GidsTip({ gids, onClick }: { gids: Gidstip; onClick?: () => void }) {
+  return (
+    <div className="pl-plate pl-uitr-ref">
+      <div>
+        <span className="pl-label">Gids</span>
+        <p className="pl-body">{gids.tekst}</p>
+      </div>
+      <Link href={gids.href} className="pl-read" onClick={onClick}>
+        <span>{gids.label}</span>
+        <span className="pl-read__rule" aria-hidden="true" />
+        <Ico.arrow />
+      </Link>
+    </div>
+  )
+}
+
 /* ══ Verwijzing naar de uitrusting ════════════════════════════════════════
    Eén blok, gedeeld door /sterrenkijken en /educatie, dat naar de pagina met
    aanraders wijst. Het blok zelf bevat geen winkellinks. */
