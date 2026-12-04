@@ -1,9 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-03T09:25:34.167Z",
+    "lastUpdated": "2026-12-04T16:24:10.244Z",
     "autoUpdated": [
-      "nrol-53",
-      "ussf-xxx-th-4"
+      "starlink-group-31-3-starship-flight-16"
     ]
   },
   "missions": [
@@ -5997,7 +5996,7 @@
       "status": "gepland",
       "soort": "lancering",
       "launched": "4 dec 2026",
-      "launchPrecision": "Minute",
+      "launchPrecision": "Second",
       "objective": "Lancering van de zestiende reeks satellieten voor een verkenningsconstellatie van NRO.",
       "body": "Low Earth Orbit",
       "highlight": "Lancering gepland: 4 dec 2026",
@@ -6671,6 +6670,44 @@
         "sb-amti"
       ],
       "_lastClaudeUpdate": "2026-12-03T09:25:28.239Z"
+    },
+    {
+      "id": "starlink-group-31-3-starship-flight-16",
+      "_ll2Id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "name": "Starlink Group 31-3 (Starship Flight 16)",
+      "agency": "SpaceX",
+      "agencyColor": "#3dcfdf",
+      "status": "gepland",
+      "soort": "lancering",
+      "launched": "31 dec 2026",
+      "launchPrecision": "Month",
+      "objective": "Lancering van Starlink-satellieten naar Low Earth Orbit met de Starship-raket.",
+      "body": "Low Earth Orbit",
+      "highlight": "Lancering gepland: december 2026",
+      "icon": "🚀",
+      "bgFrom": "#040e14",
+      "bgTo": "#0a2030",
+      "description": "Starlink Group 31-3 is de derde Starship-vlucht die Starlink-satellieten uitplaatst in een lage aardbaan. Het betreft de zestiende testvlucht van het tweestapsvoertuig Starship en de vijfde vlucht van de Starship V3-variant. De lancering staat gepland voor 31 december 2026.",
+      "vehicle": "Starship",
+      "launchSite": "Orbital Launch Pad 2",
+      "duration": "Onbekend",
+      "distanceKm": "Onbekend",
+      "missionUrl": "https://www.spacex.com/",
+      "timeline": [
+        {
+          "date": "december 2026",
+          "event": "Geplande lancering van Starlink Group 31-3 (Starship Flight 16)"
+        }
+      ],
+      "facts": [],
+      "relatedTags": [
+        "spacex",
+        "starship",
+        "starlink",
+        "low earth orbit",
+        "starship v3"
+      ],
+      "_lastClaudeUpdate": "2026-12-04T16:24:05.623Z"
     }
   ]
 }
