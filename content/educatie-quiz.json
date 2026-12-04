@@ -1438,6 +1438,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-12-04",
+      "slug": "apod-2026-december-4-northern-mercury-from-bepicolombo",
+      "titel": "BepiColombo in een baan om Mercurius: selfie toont ijskoude kraters bij de noordpool",
+      "beg": {
+        "q": "Waarom kan het in sommige kraters op Mercurius, de planeet die het dichtst bij de zon staat, extreem koud zijn?",
+        "options": [
+          "De zon schijnt er nooit op Mercurius, want die staat aan de nachtkant.",
+          "De kraters zijn zo diep dat ze door het binnenste van de planeet worden gekoeld.",
+          "Mercurius heeft een dikke ijslaag die alle warmte weerkaatst.",
+          "De kraterwanden houden het zonlicht tegen, dus de bodem blijft altijd in de schaduw."
+        ],
+        "correct": 3,
+        "explain": "Bij de polen staat de zon altijd laag, dus de hoge kraterranden werpen schaduw op de bodem. Zonlicht komt daar nooit binnen, waardoor het er ijskoud blijft, ondanks de nabijheid van de zon."
+      },
+      "ama": {
+        "q": "Welke eigenschap van Mercurius zorgt ervoor dat de zon bij de polen altijd laag boven de horizon blijft, zodat kraterbodems permanent in de schaduw liggen?",
+        "options": [
+          "Ze draait precies één keer rond haar as per omloop om de zon.",
+          "Haar baan rond de zon is bijna een perfecte cirkel.",
+          "Ze heeft een sterk magnetisch veld dat zonlicht afbuigt.",
+          "Haar rotatie-as staat bijna loodrecht op haar baanvlak."
+        ],
+        "correct": 3,
+        "explain": "Mercurius heeft een axiale helling van slechts ongeveer 0,03 graad, dus de zon komt bij de polen nooit hoog boven de horizon. Daardoor blijven de bodems van diepe poolkraters altijd in de schaduw. Ze zijn zo koud genoeg om ijs vast te houden."
+      },
+      "pro": {
+        "q": "Welke combinatie verklaart het best dat de bodems van poolkraters op Mercurius stabiele koudevallen zijn?",
+        "options": [
+          "Een retrograde rotatie laat de polen in de schaduw van de planeet liggen, en een stoflaag reflecteert alle warmte.",
+          "Een obliquiteit van ongeveer 0,03° houdt de zon bij de polen op de horizon, en zonder atmosfeer is er geen warmtetransport.",
+          "Een 1:1 spin-baanresonantie houdt de polen permanent van de zon afgekeerd, en een dikke atmosfeer koelt de bodems.",
+          "Een grote baanexcentriciteit zorgt voor lange nachten bij de polen, en het magnetisch veld schermt het zonlicht af."
+        ],
+        "correct": 1,
+        "explain": "Door de vrijwel verwaarloosbare obliquiteit komt de zon bij hoge breedtegraden nooit boven de kraterrand uit, dus blijft de bodem in permanente schaduw. Omdat Mercurius vrijwel geen atmosfeer heeft, wordt er ook geen warmte aangevoerd. Mercurius zit trouwens in een 3:2-resonantie, geen 1:1."
+      }
+    },
+    {
       "datum": "2026-12-03",
       "slug": "alpenglow-bathes-himalayas-in-gold",
       "titel": "Astronaut fotografeert gouden alpengloed op de Himalaya vanuit het ISS",
@@ -1930,45 +1968,7 @@
         "correct": 2,
         "explain": "De signaalvertraging in één richting is d/c = 1 lichtdag, dus de rondreis duurt 2d/c, ongeveer 48 uur. De reactietijd van de sonde komt daar nog bij, maar de natuurkundige ondergrens is twee dagen. Niets kan sneller dan de lichtsnelheid communiceren."
       }
-    },
-    {
-      "datum": "2026-11-19",
-      "slug": "nasas-voyager-1-is-one-light-day-from-earth",
-      "titel": "Voyager 1 staat nu één lichtdag van de aarde",
-      "beg": {
-        "q": "Voyager 1 staat één lichtdag van de aarde; wat betekent dat voor een commando dat vluchtleiders vandaag versturen?",
-        "options": [
-          "Het komt binnen een uur aan, omdat radiosignalen sneller dan licht gaan",
-          "Het komt pas na een week aan, omdat de sonde zo langzaam is",
-          "Het komt direct aan, maar het antwoord duurt een dag",
-          "Het komt pas na ongeveer een dag aan bij de sonde"
-        ],
-        "correct": 3,
-        "explain": "Radiosignalen reizen met de snelheid van het licht. Bij een afstand van één lichtdag duurt de reis dus een dag. Het antwoord van de sonde heeft daarna nog een dag nodig, dus een heen-en-weer gesprek kost ongeveer twee dagen."
-      },
-      "ama": {
-        "q": "Hoe lang duurt het ongeveer voordat vluchtleiders een reactie van Voyager 1 op een commando ontvangen, nu de sonde één lichtdag ver weg is?",
-        "options": [
-          "Ongeveer 24 uur",
-          "Ongeveer 7 dagen",
-          "Ongeveer 48 uur",
-          "Ongeveer 12 uur"
-        ],
-        "correct": 2,
-        "explain": "Het commando doet een dag over de heenweg en het antwoord een dag over de terugweg, samen ongeveer 48 uur. Dit is de zogeheten round-trip light time, die bij elke verre sonde twee keer de enkele signaalvertraging is."
-      },
-      "pro": {
-        "q": "Welke afstand legt een radiosignaal in vacuüm in één lichtdag af, bij benadering?",
-        "options": [
-          "Ongeveer 2,6 × 10^10 km",
-          "Ongeveer 2,6 × 10^8 km",
-          "Ongeveer 1,6 × 10^9 km",
-          "Ongeveer 1,6 × 10^11 km"
-        ],
-        "correct": 0,
-        "explain": "c ≈ 3,0 × 10^5 km/s en een dag heeft 86.400 s, dus d ≈ 2,6 × 10^10 km, ruim 170 astronomische eenheden. Radiogolven zijn elektromagnetische straling en reizen dus met dezelfde snelheid c als zichtbaar licht."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-03T09:09:02.466Z"
+  "bijgewerkt": "2026-12-04T16:55:39.906Z"
 }
