@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-04T16:24:10.244Z",
+    "lastUpdated": "2026-12-05T16:35:07.916Z",
     "autoUpdated": [
-      "starlink-group-31-3-starship-flight-16"
+      "chorus"
     ]
   },
   "missions": [
@@ -3541,12 +3541,12 @@
       "name": "CHORUS",
       "agency": "SpaceX",
       "agencyColor": "#3dcfdf",
-      "status": "gepland",
+      "status": "voltooid",
       "soort": "lancering",
       "launched": "4 dec 2026",
       "objective": "Lancering van MDA's CHORUS-constellatie met twee radarsatellieten voor aardobservatie vanuit LEO.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 4 dec 2026",
+      "highlight": "Gelanceerd op 4 dec 2026 met Falcon 9",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -3559,7 +3559,7 @@
       "timeline": [
         {
           "date": "4 dec 2026",
-          "event": "Geplande lancering van CHORUS"
+          "event": "Gelanceerd"
         }
       ],
       "facts": [],
@@ -5653,11 +5653,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "6 dec 2026",
+      "launched": "7 dec 2026",
       "launchPrecision": "Minute",
       "objective": "32 OneWeb-satellieten in een polaire baan brengen voor wereldwijde breedbandinternettoegang.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: 6 dec 2026",
+      "highlight": "Lancering gepland: 7 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -5669,7 +5669,7 @@
       "missionUrl": "https://www.oneweb.net/",
       "timeline": [
         {
-          "date": "6 dec 2026",
+          "date": "7 dec 2026",
           "event": "Geplande lancering van OneWeb 21"
         }
       ],
@@ -5995,11 +5995,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "4 dec 2026",
-      "launchPrecision": "Second",
+      "launched": "5 dec 2026",
+      "launchPrecision": "Minute",
       "objective": "Lancering van de zestiende reeks satellieten voor een verkenningsconstellatie van NRO.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 4 dec 2026",
+      "highlight": "Lancering gepland: 5 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -6011,7 +6011,7 @@
       "missionUrl": "https://www.nro.gov/",
       "timeline": [
         {
-          "date": "4 dec 2026",
+          "date": "5 dec 2026",
           "event": "Geplande lancering van NROL-132"
         }
       ],
