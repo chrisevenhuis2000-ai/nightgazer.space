@@ -1438,6 +1438,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-12-05",
+      "slug": "apod-2026-december-5-messengers-first-day",
+      "titel": "MESSENGER bracht Mercurius in één Mercuriusdag vrijwel volledig in kaart",
+      "beg": {
+        "q": "Waarom duurt een dag van middag tot middag op Mercurius veel langer dan op aarde?",
+        "options": [
+          "Mercurius staat zo dicht bij de zon dat de zon er langzamer lijkt te bewegen",
+          "Mercurius heeft een dikke atmosfeer die het daglicht vertraagt",
+          "Mercurius draait heel langzaam om zijn as terwijl hij snel om de zon beweegt",
+          "Mercurius draait juist heel snel om zijn as, waardoor de zon langzaam opkomt"
+        ],
+        "correct": 2,
+        "explain": "Mercurius draait langzaam om zijn as en gaat intussen snel rond de zon. Daardoor duurt het maanden voordat de zon weer op hetzelfde punt aan de hemel staat. Een zonnedag op Mercurius duurt ongeveer 176 aardse dagen."
+      },
+      "ama": {
+        "q": "Hoe lang duurt een zonnedag op Mercurius ongeveer, en waardoor komt dat?",
+        "options": [
+          "Ongeveer 88 aardse dagen, doordat de rotatie precies gelijk is aan de omlooptijd",
+          "Ongeveer 59 aardse dagen, doordat de planeet geen vaste rotatie heeft",
+          "Ongeveer 24 aardse dagen, doordat de zon er sneller beweegt dan op aarde",
+          "Ongeveer 176 aardse dagen, door de combinatie van trage rotatie en snelle omloop om de zon"
+        ],
+        "correct": 3,
+        "explain": "Mercurius draait langzaam om zijn as en loopt snel om de zon, waardoor een zonnedag ongeveer 176 aardse dagen duurt. Dat is twee Mercuriusjaren van elk 88 dagen. De planeet draait in 59 dagen om zijn as (siderische rotatie), dus dat is niet de lengte van een zonnedag."
+      },
+      "pro": {
+        "q": "Mercurius heeft een siderische rotatieperiode van circa 58,6 dagen en een omlooptijd van circa 88 dagen. Wat is de zonnedag volgens 1/P_zon = 1/P_rot − 1/P_orb?",
+        "options": [
+          "Ongeveer 88 dagen",
+          "Ongeveer 176 dagen",
+          "Ongeveer 30 dagen",
+          "Ongeveer 146 dagen"
+        ],
+        "correct": 1,
+        "explain": "1/58,6 − 1/88 ≈ 0,01706 − 0,01136 = 0,00570 per dag, dus P_zon ≈ 175–176 dagen. Dat komt door de 3:2 spin-baanresonantie: de zonnedag is precies twee Mercuriusjaren, passend bij de 176 aardse dagen uit het artikel."
+      }
+    },
+    {
       "datum": "2026-12-04",
       "slug": "apod-2026-december-4-northern-mercury-from-bepicolombo",
       "titel": "BepiColombo in een baan om Mercurius: selfie toont ijskoude kraters bij de noordpool",
@@ -1930,45 +1968,7 @@
         "correct": 1,
         "explain": "De signaaltijd per richting is t = d/c, en bij d = 1 lichtdag is dat 24 uur. Heen en terug is dat dus ongeveer 48 uur. Het interstellaire medium is zo ijl dat de radiogolven er vrijwel met c doorheen reizen, en versterking op aarde verandert de looptijd niet."
       }
-    },
-    {
-      "datum": "2026-11-20",
-      "slug": "apod-2026-november-20-v-g-r",
-      "titel": "Voyager 1 passeert historische grens: één lichtdag van huis",
-      "beg": {
-        "q": "Waarom doet een radiosignaal van de aarde er een hele dag over om Voyager 1 te bereiken?",
-        "options": [
-          "Radiosignalen reizen veel langzamer dan licht",
-          "De sonde is meestal uitgeschakeld en moet eerst wakker worden",
-          "Radiosignalen worden onderweg door de zon tegengehouden",
-          "Radiosignalen reizen razendsnel, maar de sonde staat zo ver weg dat zelfs dat een dag kost"
-        ],
-        "correct": 3,
-        "explain": "Radiogolven reizen met de lichtsnelheid, bijna 300.000 kilometer per seconde. Voyager 1 staat zo'n 26 miljard kilometer weg, en dat is precies één lichtdag. Een vraag en het antwoord erop kosten dus samen twee dagen."
-      },
-      "ama": {
-        "q": "Hoe groot is bij benadering de afstand van één lichtdag, als licht ongeveer 300.000 km/s haalt?",
-        "options": [
-          "Ongeveer 260 miljoen kilometer",
-          "Ongeveer 1 miljard kilometer",
-          "Ongeveer 26 miljard kilometer",
-          "Ongeveer 9.500 miljard kilometer"
-        ],
-        "correct": 2,
-        "explain": "Een etmaal heeft 86.400 seconden, en 300.000 km/s × 86.400 s is ongeveer 26 miljard kilometer. Een lichtjaar is 365 keer zo lang, zo'n 9.500 miljard kilometer. Dat is het getal van het laatste afgevallen antwoord."
-      },
-      "pro": {
-        "q": "Een commando naar Voyager 1 op één lichtdag afstand wordt verzonden; hoeveel tijd zit er minimaal tussen verzenden en ontvangen van het antwoord op aarde?",
-        "options": [
-          "Ongeveer 24 uur, omdat het antwoord door het commando wordt meegetrokken",
-          "Ongeveer 72 uur, doordat verwerking aan boord een extra dag kost",
-          "Ongeveer 48 uur, de heen- en terugreis van het signaal bij elkaar opgeteld",
-          "Ongeveer 12 uur, omdat de gemiddelde afstand de helft is"
-        ],
-        "correct": 2,
-        "explain": "De signaalvertraging in één richting is d/c = 1 lichtdag, dus de rondreis duurt 2d/c, ongeveer 48 uur. De reactietijd van de sonde komt daar nog bij, maar de natuurkundige ondergrens is twee dagen. Niets kan sneller dan de lichtsnelheid communiceren."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-04T16:55:39.906Z"
+  "bijgewerkt": "2026-12-05T16:29:03.532Z"
 }
