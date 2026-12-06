@@ -1438,6 +1438,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-12-06",
+      "slug": "apod-2026-december-6-parker-sounds-of-the-solar-wind",
+      "titel": "Zo klinkt de zonnewind: Parker Solar Probe maakt plasma hoorbaar",
+      "beg": {
+        "q": "Waarom kan NASA de zonnewind toch hoorbaar maken, terwijl geluid zich in de bijna lege ruimte nauwelijks voortplant?",
+        "options": [
+          "Omdat de zonnewind zo hard waait dat hij ook in de lege ruimte hoorbaar is",
+          "Omdat radiogolven van de zon eigenlijk gewoon geluid zijn",
+          "Omdat microfoons op de sonde het geluid van de zon rechtstreeks opvangen",
+          "Omdat NASA metingen van deeltjes en elektrische en magnetische velden omzet in hoorbare geluiden"
+        ],
+        "correct": 3,
+        "explain": "De sonde meet inslagen van deeltjes en schommelingen in elektrische en magnetische velden. Die gegevens worden omgezet naar hoorbare frequenties, een techniek die sonificatie heet."
+      },
+      "ama": {
+        "q": "Wat gebeurt er bij sonificatie van Parker-gegevens met de metingen van de zonnewind?",
+        "options": [
+          "De luchttrillingen rond de sonde worden versterkt met een microfoon",
+          "De radiosignalen van de sonde worden vertraagd tot ze als geluid klinken",
+          "De zonnewind wordt in een laboratorium op aarde nagebootst en opgenomen",
+          "De schommelingen in de metingen worden omgezet naar hoorbare frequenties"
+        ],
+        "correct": 3,
+        "explain": "Parker meet deeltjesinslagen en variaties in elektrische en magnetische velden. Die schommelingen worden naar het hoorbare bereik vertaald, en het oor pikt patronen soms makkelijker op dan het oog in een grafiek."
+      },
+      "pro": {
+        "q": "Waarom is er bij de Parker-opnamen geen sprake van gewone geluidsgolven, maar levert sonificatie wel een geluidsspoor op?",
+        "options": [
+          "De zonnewind is een vacuüm, dus er valt niets te meten en de geluiden zijn gesimuleerd",
+          "De sonde meet drukgolven met microfoons, die daarna worden vertraagd",
+          "De zonnewind bestaat uit neutrale deeltjes die in de sonde trillingen veroorzaken",
+          "De zonnewind is te ijl voor akoestische golven; plasmagolven en veldfluctuaties worden in het hoorbare bereik gebracht"
+        ],
+        "correct": 3,
+        "explain": "De zonnewind is een zeer ijl, geïoniseerd plasma waarin gewone geluidsvoortplanting nauwelijks mogelijk is. Wel zijn er plasma-oscillaties, whistler-golven en dispersieve golven in de velden en deeltjesmetingen, en die kunnen als signaal naar hoorbare frequenties worden omgezet."
+      }
+    },
+    {
       "datum": "2026-12-05",
       "slug": "apod-2026-december-5-messengers-first-day",
       "titel": "MESSENGER bracht Mercurius in één Mercuriusdag vrijwel volledig in kaart",
@@ -1930,45 +1968,7 @@
         "correct": 1,
         "explain": "De signaalreistijd is afstand gedeeld door c; één lichtdag is ongeveer 26 miljard km, en de heen-en-terugreis telt twee keer die tijd. De snelheid van Voyager (circa 17 km/s) is verwaarloosbaar klein ten opzichte van c, dus relativistische effecten spelen geen rol."
       }
-    },
-    {
-      "datum": "2026-11-21",
-      "slug": "nasas-voyager-1-is-one-light-day-from-earth",
-      "titel": "Voyager 1 staat nu één lichtdag van de aarde",
-      "beg": {
-        "q": "Stel dat vluchtleiders vandaag een commando naar Voyager 1 sturen: wanneer komt het antwoord van de sonde dan vroegst op aarde aan?",
-        "options": [
-          "Na ongeveer twee dagen",
-          "Na ongeveer een dag",
-          "Vrijwel meteen, want radiosignalen zijn oneindig snel",
-          "Na ongeveer een uur"
-        ],
-        "correct": 0,
-        "explain": "Het commando doet er een dag over om de sonde te bereiken, en het antwoord doet er daarna weer een dag over om terug te komen. Radiogolven zijn net als licht snel, maar niet oneindig snel: ze reizen met de lichtsnelheid."
-      },
-      "ama": {
-        "q": "Voyager 1 staat één lichtdag van de aarde; hoe groot is die afstand ongeveer?",
-        "options": [
-          "Zo'n 26 miljoen kilometer",
-          "Zo'n 2,6 miljard kilometer",
-          "Zo'n 26 miljard kilometer",
-          "Zo'n 260 miljard kilometer"
-        ],
-        "correct": 2,
-        "explain": "Licht legt ongeveer 300.000 km per seconde af, en een etmaal heeft 86.400 seconden. Dat geeft zo'n 26 miljard kilometer. Ter vergelijking: Neptunus staat gemiddeld op ongeveer 4,5 miljard kilometer van de zon."
-      },
-      "pro": {
-        "q": "Welke tijdsvertraging ontstaat bij het sturen van een commando naar Voyager 1 en het ontvangen van de bevestiging, bij een afstand van één lichtdag?",
-        "options": [
-          "Een enkele reis van 12 uur, omdat de radiogolf wordt versterkt door het Deep Space Network",
-          "Een totale looptijd van ongeveer 48 uur, omdat t = d/c per richting 24 uur bedraagt",
-          "Een enkele reis van 24 uur, omdat het antwoord via de eerdere signaalweg terugkomt",
-          "Een omloop van 48 uur, omdat de signaalsnelheid in het interstellaire medium ongeveer gehalveerd is"
-        ],
-        "correct": 1,
-        "explain": "De signaaltijd per richting is t = d/c, en bij d = 1 lichtdag is dat 24 uur. Heen en terug is dat dus ongeveer 48 uur. Het interstellaire medium is zo ijl dat de radiogolven er vrijwel met c doorheen reizen, en versterking op aarde verandert de looptijd niet."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-05T16:29:03.532Z"
+  "bijgewerkt": "2026-12-06T16:29:18.106Z"
 }
