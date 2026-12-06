@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-05T16:35:07.916Z",
+    "lastUpdated": "2026-12-06T16:35:34.308Z",
     "autoUpdated": [
-      "chorus"
+      "nrol-132"
     ]
   },
   "missions": [
@@ -5993,13 +5993,13 @@
       "name": "NROL-132",
       "agency": "SpaceX",
       "agencyColor": "#3dcfdf",
-      "status": "gepland",
+      "status": "voltooid",
       "soort": "lancering",
       "launched": "5 dec 2026",
       "launchPrecision": "Minute",
       "objective": "Lancering van de zestiende reeks satellieten voor een verkenningsconstellatie van NRO.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 5 dec 2026",
+      "highlight": "Gelanceerd op 5 dec 2026 met Falcon 9",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -6012,7 +6012,7 @@
       "timeline": [
         {
           "date": "5 dec 2026",
-          "event": "Geplande lancering van NROL-132"
+          "event": "Gelanceerd"
         }
       ],
       "facts": [],
