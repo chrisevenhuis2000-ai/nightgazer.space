@@ -33,6 +33,7 @@ export const NAV: { href: string; label: string; key: string }[] = [
   { href: '/sterrenkijken', label: 'Sterrenkijken', key: 'sterrenkijken' },
   { href: '/gidsen',        label: 'Gidsen',        key: 'gidsen' },
   { href: '/spellen',       label: 'Spellen',       key: 'spellen' },
+  { href: '/leren',         label: 'Leren',         key: 'leren' },
   { href: '/missies',       label: 'Missies',       key: 'missies' },
 ]
 
