@@ -28,7 +28,10 @@ const NIVEAUS: { key: Level; label: string; uitleg: string }[] = [
   { key: 'pro', label: 'Pro', uitleg: 'Met de formules erbij, en waar het model vereenvoudigt.' },
 ]
 
-type Beeld = { nasaId: string; titel: string; credit: string; kleur?: boolean }
+/* Beelden: alleen NASA-beeldbank (images.nasa.gov), met de credit uit de
+   metadata. Ze houden hun eigen kleur (.pl-emulsion--kleur): in een les over
+   licht en spectra is de kleur zelf de informatie. */
+type Beeld = { nasaId: string; maat: 'orig' | 'large' | 'medium'; titel: string; uitleg: string; credit: string }
 type Vraag = { v: string; opties: string[]; goed: number; uitleg: string }
 type Hoofdstuk = {
   id: string
@@ -36,11 +39,11 @@ type Hoofdstuk = {
   kort: string
   tekst: Record<Level, string[]>
   hemel: string[]
-  beeld?: Beeld
+  beelden: Beeld[]
   vraag: Vraag
 }
 
-const nasaOrig = (id: string) => `https://images-assets.nasa.gov/image/${id}/${id}~orig.jpg`
+const nasaBeeld = (b: Beeld) => `https://images-assets.nasa.gov/image/${b.nasaId}/${b.nasaId}~${b.maat}.jpg`
 
 const HOOFDSTUKKEN: Hoofdstuk[] = [
   {
@@ -65,6 +68,12 @@ const HOOFDSTUKKEN: Hoofdstuk[] = [
       'De camerachip in je telefoon, in een astrocamera en in de James Webb-telescoop werkt op hetzelfde idee: elk foton dat de chip raakt maakt een elektron los, en de chip telt die elektronen.',
       'Bij een lange belichting van een zwak sterrenstelsel tel je dus letterlijk losse fotonen, die soms miljoenen jaren onderweg waren voordat ze in jouw pixel vielen.',
     ],
+    beelden: [{
+      nasaId: 'GSFC_20171208_Archive_e000368', maat: 'orig',
+      titel: 'De gouden spiegel van de James Webb-telescoop, tijdens de bouw',
+      uitleg: 'Goud weerkaatst infrarood licht bijna volledig. Achter deze spiegel tellen detectoren de fotonen één voor één.',
+      credit: 'NASA · Goddard Space Flight Center',
+    }],
     vraag: {
       v: 'Je zet een heel felle rode lamp op een plaatje natrium. Wat gebeurt er?',
       opties: ['Er komen veel elektronen vrij', 'Er komen langzame elektronen vrij', 'Er komt geen enkel elektron vrij'],
@@ -94,6 +103,12 @@ const HOOFDSTUKKEN: Hoofdstuk[] = [
       'Sterrenkundigen gebruiken dezelfde interferentie heel bewust. Koppel je telescopen op grote afstand van elkaar, dan geven hun samengevoegde golven het detail van één reuzentelescoop zo groot als de afstand ertussen.',
       'Zo maakte de Event Horizon Telescope, met schotels verspreid over de aarde, de eerste foto van een zwart gat.',
     ],
+    beelden: [{
+      nasaId: 'PIA23122', maat: 'orig',
+      titel: 'Sterrenstelsel M87 door de Spitzer-telescoop, met inzet het zwarte gat gezien door de Event Horizon Telescope',
+      uitleg: 'Het kleine beeld van het zwarte gat bestaat alleen doordat radiogolven van schotels over de hele aarde samen interfereren.',
+      credit: 'NASA/JPL-Caltech/IPAC · Event Horizon Telescope Collaboration',
+    }],
     vraag: {
       v: 'Wat gebeurt er met de strepen als je meet door welke spleet elk foton gaat?',
       opties: ['Ze worden scherper', 'Ze verdwijnen', 'Ze schuiven een stukje op'],
@@ -124,12 +139,12 @@ const HOOFDSTUKKEN: Hoofdstuk[] = [
       'Andersom slokt koeler gas in de buitenlaag van een ster juist die kleuren op, en zie je donkere lijnen in het sterlicht. Zo weten we waar sterren van gemaakt zijn, zonder er ooit te komen.',
       'En een heel kleine sprong in waterstof, het omklappen van de draairichting van het elektron, geeft radiostraling van 21 centimeter. Daarmee is de spiraalvorm van onze eigen Melkweg in kaart gebracht.',
     ],
-    beeld: {
-      nasaId: 'PIA04227',
-      titel: 'De Orionnevel: gloeiend waterstofgas rond jonge sterren',
-      credit: 'NASA, ESA, J. Bally (Univ. of Colorado) · Hubble',
-      kleur: true,
-    },
+    beelden: [{
+      nasaId: 'PIA04227', maat: 'orig',
+      titel: 'Een stukje van de Orionnevel door Hubble, met een boeggolf rond de jonge ster LL Orionis',
+      uitleg: 'De kleuren in nevels komen van atomen die een trede terugvallen: waterstof, zuurstof en stikstof elk met hun eigen lijnen.',
+      credit: 'NASA en het Hubble Heritage Team (STScI/AURA)',
+    }],
     vraag: {
       v: 'Waarom heeft elk soort atoom zijn eigen patroon van kleuren?',
       opties: ['Omdat de treden bij elk atoom op andere hoogtes liggen', 'Omdat elk atoom een andere temperatuur heeft', 'Omdat het licht onderweg naar ons verkleurt'],
@@ -159,6 +174,12 @@ const HOOFDSTUKKEN: Hoofdstuk[] = [
       'Dezelfde onzekerheid geldt voor tijd en energie. Hoe korter een atoom ongestoord op een trede blijft, hoe minder scherp de energie van zijn foton vastligt, en hoe breder de spectraallijn.',
       'In de dichte atmosfeer van een ster botsen atomen voortdurend, en worden lijnen breder. In ijle nevels blijven ze smal. Uit de breedte van een lijn lezen sterrenkundigen zo af hoe dicht het gas is.',
     ],
+    beelden: [{
+      nasaId: 'iss057e106407', maat: 'large',
+      titel: 'Het Cold Atom Lab in het ISS, november 2018',
+      uitleg: 'Hier koelt NASA wolkjes atomen af tot een tienmiljardste graad boven het absolute nulpunt. Dan zijn de atomen zo traag dat hun golfkarakter zichtbaar wordt: een kwantumlab in de ruimte.',
+      credit: 'NASA · ISS Expeditie 57',
+    }],
     vraag: {
       v: 'Je perst een elektron in een steeds kleinere ruimte. Wat gebeurt er met zijn snelheid?',
       opties: ['Die wordt onzekerder, en gemiddeld groter', 'Die wordt nul, want het zit vast', 'Die verandert niet'],
@@ -188,11 +209,12 @@ const HOOFDSTUKKEN: Hoofdstuk[] = [
       'In de kern van de zon is het ongeveer 15 miljoen graden. Dat klinkt heet, maar het is lang niet genoeg om twee protonen zo hard op elkaar te laten botsen dat ze hun elektrische afstoting overwinnen. Daarvoor zou het in de orde van tien miljard graden moeten zijn.',
       'De protonen tunnelen door die afstotingsmuur heen. De kans per botsing is minuscuul, maar er zijn zóveel protonen dat de zon al 4,6 miljard jaar schijnt. Zonder tunneleffect: geen zonlicht, en geen jij om ernaar te kijken.',
     ],
-    beeld: {
-      nasaId: 'GSFC_20171208_Archive_e000878',
-      titel: 'De zon in extreem ultraviolet, met een zonnevlam van 4 december 2014',
+    beelden: [{
+      nasaId: 'GSFC_20171208_Archive_e000878', maat: 'orig',
+      titel: 'De zon in extreem ultraviolet, met een zonnevlam op 4 december 2014',
+      uitleg: 'Al dit licht begint diep in de kern, waar protonen door hun afstotingsmuur heen tunnelen en samensmelten tot helium.',
       credit: 'NASA/SDO',
-    },
+    }],
     vraag: {
       v: 'Waarom kan de zon schijnen, terwijl het in haar kern “maar” 15 miljoen graden is?',
       opties: ['Omdat het toch heet genoeg is om de afstoting te overwinnen', 'Omdat protonen door de afstotingsmuur heen tunnelen', 'Omdat de zon nog nagloeit van haar ontstaan'],
@@ -222,6 +244,12 @@ const HOOFDSTUKKEN: Hoofdstuk[] = [
       'Sirius, de helderste ster aan onze nachthemel, heeft een witte dwerg als begeleider: Sirius B, iets zwaarder dan de zon en kleiner dan de aarde. Door het felle licht van Sirius A is hij met een amateurtelescoop lastig te zien, maar 40 Eridani B in het Eridanus staat vrij en is bij goede omstandigheden wel te vinden.',
       'Gaat een sterkern over de grens, dan worden de elektronen in de protonen gedrukt en ontstaat een neutronenster, waar neutronen dezelfde kwantumtruc doen. Wordt ook die te zwaar, dan houdt niets het meer tegen: een zwart gat.',
     ],
+    beelden: [{
+      nasaId: 'southern_ring_nebula', maat: 'large',
+      titel: 'De Zuidelijke Ringnevel door de James Webb-telescoop, in nabij- en midden-infrarood naast elkaar',
+      uitleg: 'Zo eindigt een ster als de zon: hij blaast zijn buitenlagen weg en in het midden blijft een witte dwerg over. In het rechterbeeld, in midden-infrarood, zie je hem als het rode puntje in het hart.',
+      credit: 'NASA, ESA, CSA, STScI',
+    }],
     vraag: {
       v: 'Wat gebeurt er met een witte dwerg als je er massa bij doet?',
       opties: ['Hij wordt groter', 'Hij wordt kleiner', 'Hij blijft even groot'],
@@ -281,20 +309,29 @@ function Hemel({ h }: { h: Hoofdstuk }) {
     <aside className="kw-hemel" aria-label={`Aan de hemel: ${h.titel}`}>
       <p className="pl-label">Aan de hemel</p>
       {h.hemel.map((p, i) => <p key={i} className="pl-body-s">{p}</p>)}
-      {h.beeld && (
-        <figure className="kw-beeld">
-          <a href={`https://images.nasa.gov/details/${h.beeld.nasaId}`} target="_blank" rel="noopener noreferrer">
-            <span className={h.beeld.kleur ? 'pl-emulsion pl-emulsion--kleur kw-beeld__img' : 'pl-emulsion kw-beeld__img'}>
-              <img src={img(nasaOrig(h.beeld.nasaId), 900)} alt={h.beeld.titel} loading="lazy" decoding="async" />
+    </aside>
+  )
+}
+
+function Platen({ beelden }: { beelden: Beeld[] }) {
+  return (
+    <div className="kw-platen">
+      {beelden.map(b => (
+        <figure key={b.nasaId} className="kw-beeld">
+          <a href={`https://images.nasa.gov/details/${b.nasaId}`} target="_blank" rel="noopener noreferrer"
+            aria-label={`${b.titel} (opent NASA-beeldbank)`}>
+            <span className="pl-emulsion pl-emulsion--kleur kw-beeld__img">
+              <img src={img(nasaBeeld(b), 1100)} alt={b.titel} loading="lazy" decoding="async" />
             </span>
           </a>
           <figcaption>
-            <span className="kw-beeld__t">{h.beeld.titel}</span>
-            <span className="kw-beeld__c">{h.beeld.credit}</span>
+            <span className="kw-beeld__t">{b.titel}</span>
+            <span className="kw-beeld__u">{b.uitleg}</span>
+            <span className="kw-beeld__c">{b.credit}</span>
           </figcaption>
         </figure>
-      )}
-    </aside>
+      ))}
+    </div>
   )
 }
 
@@ -310,6 +347,7 @@ function Sectie({ h, i, level }: { h: Hoofdstuk; i: number; level: Level }) {
           <div key={level} className="kw-lees">
             {h.tekst[level].map((p, j) => <p key={j} className="pl-body">{p}</p>)}
           </div>
+          <Platen beelden={h.beelden} />
           <Hemel h={h} />
           <Toets id={h.id} vraag={h.vraag} />
         </div>

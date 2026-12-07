@@ -80,9 +80,10 @@
   .kw-hfst__tekst { display: contents; }
   .kw-lees { order: 1; }
   .kw-hfst__fig { order: 2; }
-  .kw-hemel { order: 3; }
-  .kw-toets { order: 4; }
-  .kw-hfst__grid > * + * , .kw-hemel, .kw-toets { margin-top: 18px; }
+  .kw-platen { order: 3; }
+  .kw-hemel { order: 4; }
+  .kw-toets { order: 5; }
+  .kw-hfst__grid > * + * , .kw-platen, .kw-hemel, .kw-toets { margin-top: 18px; }
   .kw-hfst__fig .kw-fig { margin: 0; }
 }
 
@@ -149,11 +150,16 @@
   opacity: 0.5;
 }
 .kw-hemel .pl-label { color: var(--pl-stamp); }
-.kw-beeld { margin: 6px 0 0; }
+.kw-platen { display: grid; gap: 22px; }
+.kw-beeld { margin: 0; }
 .kw-beeld a { display: block; }
-.kw-beeld__img { display: block; aspect-ratio: 16 / 10; border: 1px solid var(--pl-rule); }
-.kw-beeld figcaption { display: flex; flex-direction: column; gap: 3px; margin-top: 8px; }
-.kw-beeld__t { color: var(--pl-ink-2); font-size: 0.8125rem; line-height: 1.45; }
+.kw-beeld__img { display: block; min-height: 120px; border: 1px solid var(--pl-rule); }
+/* Natuurlijke verhouding: een tweeluik of portretbeeld mag niet bijgesneden worden. */
+.kw-beeld__img img { height: auto; }
+.kw-beeld a:focus-visible .kw-beeld__img { outline: 2px solid var(--pl-act); outline-offset: 3px; }
+.kw-beeld figcaption { display: flex; flex-direction: column; gap: 4px; margin-top: 10px; }
+.kw-beeld__t { color: var(--pl-ink); font-size: 0.875rem; font-weight: 600; line-height: 1.45; }
+.kw-beeld__u { color: var(--pl-ink-2); font-size: 0.875rem; line-height: 1.6; max-width: 62ch; }
 .kw-beeld__c { color: var(--pl-ink-3); font-size: 0.75rem; }
 
 /* ── Toets jezelf ── */
