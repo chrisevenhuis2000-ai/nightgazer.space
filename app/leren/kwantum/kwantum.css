@@ -1,0 +1,195 @@
+/* ══════════════════════════════════════════════════════════════════════════
+   Leertool kwantummechanica — /leren/kwantum
+   Alleen .kw-* klassen; de .pl-* bouwstenen komen ongewijzigd uit plate.css.
+   Kleurwetten uit DESIGN.md: --pl-act alleen voor wat reageert, --pl-mark
+   niet (hier is niets live). Spectrale kleuren alleen in de figuren over
+   licht, waar de kleur zelf de informatie is.
+   ══════════════════════════════════════════════════════════════════════════ */
+
+/* ── Intro ── */
+.kw-intro__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(28px, 4vw, 56px);
+}
+@media (min-width: 960px) {
+  .kw-intro__grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: start; }
+}
+.kw-lead {
+  color: var(--pl-ink);
+  font-size: clamp(1.15rem, 1.7vw, 1.4rem);
+  line-height: 1.45;
+  font-weight: 500;
+  letter-spacing: -0.012em;
+  max-width: 36ch;
+  text-wrap: balance;
+  margin-bottom: 16px;
+}
+.kw-intro__tekst { display: grid; gap: 16px; align-content: start; }
+.kw-intro__tekst .kw-lead { margin: 0; }
+.kw-terug { color: var(--pl-act); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.kw-terug:hover { text-decoration-thickness: 2px; }
+
+/* Inhoud: een geregeld register, geen kaartjes. */
+.kw-inhoud ol { list-style: none; margin: 10px 0 0; padding: 0; border-top: 1px solid var(--pl-rule); }
+.kw-inhoud li { border-bottom: 1px solid var(--pl-rule-soft); }
+.kw-inhoud a {
+  display: grid;
+  grid-template-columns: 2.2ch minmax(0, 1fr);
+  column-gap: 14px;
+  padding: 11px 4px;
+  min-height: var(--pl-tap);
+  transition: background 200ms var(--pl-ease);
+}
+.kw-inhoud a .pl-num { grid-row: span 2; color: var(--pl-ink-3); font-size: 0.8125rem; padding-top: 2px; }
+.kw-inhoud__t { color: var(--pl-ink); font-weight: 600; font-size: 0.98rem; line-height: 1.35; }
+.kw-inhoud__k { color: var(--pl-ink-3); font-size: 0.8125rem; line-height: 1.5; }
+.kw-inhoud a:hover { background: var(--pl-plate-2); }
+.kw-inhoud a:hover .kw-inhoud__t { color: var(--pl-act); }
+
+/* ── Hoofdstuk: tekst links, figuur rechts (op brede schermen plakt hij) ── */
+.kw-hfst { scroll-margin-top: 140px; }
+.kw-hfst__kop {
+  display: grid;
+  gap: 8px;
+  padding-top: 16px;
+  border-top: 1px solid var(--pl-rule);
+  margin-bottom: clamp(16px, 2vw, 24px);
+}
+.kw-hfst__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(8px, 2vw, 20px) clamp(28px, 4vw, 56px);
+}
+.kw-hfst__tekst { display: grid; gap: 22px; align-content: start; }
+.kw-lees { display: grid; gap: 14px; }
+.kw-lees .pl-body { font-size: 1.02rem; line-height: 1.72; }
+@media (prefers-reduced-motion: no-preference) {
+  .kw-lees { animation: kw-in 420ms var(--pl-ease) both; }
+}
+@keyframes kw-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+
+@media (min-width: 1040px) {
+  .kw-hfst__grid { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
+  .kw-hfst__fig { order: 2; }
+  .kw-hfst__fig .kw-fig { position: sticky; top: 140px; margin-top: 0; }
+}
+/* Op de telefoon staat de figuur direct na de lees-tekst, vóór "Aan de hemel". */
+@media (max-width: 1039px) {
+  .kw-hfst__grid { display: flex; flex-direction: column; }
+  .kw-hfst__tekst { display: contents; }
+  .kw-lees { order: 1; }
+  .kw-hfst__fig { order: 2; }
+  .kw-hemel { order: 3; }
+  .kw-toets { order: 4; }
+  .kw-hfst__grid > * + * , .kw-hemel, .kw-toets { margin-top: 18px; }
+  .kw-hfst__fig .kw-fig { margin: 0; }
+}
+
+/* ── Figuurbediening ── */
+.kw-fig .pl-fig__ctrl { gap: 4px 22px; padding-block: 6px 8px; }
+.kw-schuif {
+  flex: 1 1 260px;
+  display: flex; align-items: center; gap: 12px;
+  min-width: 0;
+}
+.kw-schuif label { flex: none; min-width: 8ch; }
+.kw-schuif input[type="range"] { flex: 1 1 auto; min-width: 0; }
+.kw-segrij { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.kw-segrij .pl-seg button:disabled { opacity: 0.35; cursor: not-allowed; }
+.kw-segrij .pl-seg button:disabled:hover { color: var(--pl-ink-3); }
+.kw-fig .pl-fig__stage svg { max-height: 62vh; }
+
+/* SVG-onderdelen */
+.kw-fig .kw-t-laag { text-transform: none; letter-spacing: 0.04em; }
+.kw-lamp       { fill: var(--pl-plate-lift); stroke: var(--pl-rule); }
+.kw-metaal     { fill: var(--pl-plate-lift); stroke: var(--pl-ink-3); stroke-width: 1; }
+.kw-elektron   { fill: var(--pl-stamp); }
+.kw-elektron--door { fill: var(--pl-ink); }
+.kw-drempel    { stroke: var(--pl-ink); stroke-width: 1.2; stroke-dasharray: 3 3; }
+.kw-wijzer     { fill: var(--pl-ink); }
+.kw-bron       { fill: var(--pl-stamp); }
+.kw-wand       { fill: var(--pl-ink-3); }
+.kw-meter      { fill: none; stroke: var(--pl-ink); stroke-width: 1.2; }
+.kw-meter-flits { fill: var(--pl-stamp); opacity: 0.4; }
+.kw-foton      { fill: var(--pl-ink); }
+.kw-golf       { fill: none; stroke: var(--pl-stamp); stroke-width: 1.2; }
+.kw-scherm     { fill: var(--pl-plate); stroke: var(--pl-rule); }
+.kw-inslag     { fill: var(--pl-ink); opacity: 0.85; }
+.kw-staaf      { fill: var(--pl-orbit); }
+.kw-trede      { stroke: var(--pl-rule); stroke-width: 1.4; }
+.kw-trede--aan { stroke: var(--pl-stamp); }
+.kw-trede--los { stroke: var(--pl-ink-3); stroke-dasharray: 2 4; }
+.kw-spectrum-leeg { fill: #05060F; stroke: var(--pl-rule); }
+.kw-spectrum-rand { fill: var(--pl-plate); stroke: var(--pl-rule); }
+.kw-vlak       { fill: var(--pl-orbit); opacity: 0.55; }
+.kw-vlak--v    { fill: var(--pl-stamp); opacity: 0.45; }
+.kw-maat       { stroke: var(--pl-ink); stroke-width: 2; }
+.kw-muur       { fill: var(--pl-plate-lift); stroke: var(--pl-ink-3); }
+.kw-niveau     { stroke: var(--pl-stamp); stroke-dasharray: 4 4; }
+.kw-aarde      { fill: none; stroke: var(--pl-ink-3); stroke-dasharray: 3 4; }
+.kw-dwerg      { fill: var(--pl-ink); }
+.kw-grens      { stroke: var(--pl-warn); stroke-dasharray: 4 4; }
+.kw-echt       { fill: none; stroke: var(--pl-ink); stroke-width: 1.2; }
+
+/* ── Aan de hemel ── */
+.kw-hemel {
+  display: grid;
+  gap: 10px;
+  padding: 18px 18px 20px;
+  background: var(--pl-plate);
+  border: 1px solid var(--pl-rule);
+  position: relative;
+}
+.kw-hemel::before {
+  content: '';
+  position: absolute; top: 7px; left: 7px;
+  width: 11px; height: 11px;
+  border: 1px solid var(--pl-stamp); border-right: 0; border-bottom: 0;
+  opacity: 0.5;
+}
+.kw-hemel .pl-label { color: var(--pl-stamp); }
+.kw-beeld { margin: 6px 0 0; }
+.kw-beeld a { display: block; }
+.kw-beeld__img { display: block; aspect-ratio: 16 / 10; border: 1px solid var(--pl-rule); }
+.kw-beeld figcaption { display: flex; flex-direction: column; gap: 3px; margin-top: 8px; }
+.kw-beeld__t { color: var(--pl-ink-2); font-size: 0.8125rem; line-height: 1.45; }
+.kw-beeld__c { color: var(--pl-ink-3); font-size: 0.75rem; }
+
+/* ── Toets jezelf ── */
+.kw-toets { display: grid; gap: 10px; }
+.kw-toets__v { color: var(--pl-ink); font-weight: 600; font-size: 1rem; line-height: 1.45; max-width: 60ch; }
+.kw-toets__opties { display: grid; gap: 6px; }
+.kw-optie {
+  display: flex; align-items: center;
+  min-height: var(--pl-tap);
+  padding: 9px 14px;
+  background: none;
+  border: 1px solid var(--pl-rule);
+  color: var(--pl-ink-2);
+  font: inherit; font-size: 0.9375rem; line-height: 1.4;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 180ms var(--pl-ease), background 180ms var(--pl-ease), color 180ms var(--pl-ease);
+}
+.kw-optie:hover { border-color: var(--pl-act); color: var(--pl-act); }
+.kw-optie[data-uit="goed"] { border-color: var(--pl-good); color: var(--pl-ink); background: color-mix(in srgb, var(--pl-good) 10%, transparent); }
+.kw-optie[data-uit="fout"] { border-color: var(--pl-warn); color: var(--pl-ink); background: color-mix(in srgb, var(--pl-warn) 9%, transparent); }
+.kw-toets__uitleg { color: var(--pl-ink-2); font-size: 0.9375rem; line-height: 1.6; min-height: 1.6em; max-width: 62ch; }
+.kw-toets__uitleg strong[data-uit="goed"] { color: var(--pl-good); }
+.kw-toets__uitleg strong[data-uit="fout"] { color: var(--pl-warn); }
+
+/* ── Verder & bronnen ── */
+.kw-verder { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--pl-rule-soft); }
+.kw-verder li { border-bottom: 1px solid var(--pl-rule-soft); }
+.kw-verder a {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px;
+  padding: 14px 4px;
+  color: var(--pl-ink); font-weight: 600;
+}
+.kw-verder a span { color: var(--pl-ink-3); font-weight: 400; font-size: 0.9rem; }
+.kw-verder a:hover { color: var(--pl-act); background: var(--pl-plate-2); }
+.kw-bronnen { display: grid; gap: 10px; margin: 0; }
+.kw-bronnen > div { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; }
+@media (min-width: 720px) { .kw-bronnen > div { grid-template-columns: 22ch minmax(0, 1fr); gap: 16px; } }
+.kw-bronnen dd { margin: 0; }
