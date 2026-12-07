@@ -41,6 +41,8 @@ export interface GalerijBeeld {
   beeld:  string
   /** Kleine versie voor het raster. */
   klein:  string
+  /** Optioneel groter bestand, laadt pas bij inzoomen. */
+  zoom?:  string
   alt:    string
   tekst:  string
   bron:   string
