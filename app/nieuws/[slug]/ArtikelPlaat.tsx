@@ -19,6 +19,7 @@ import { Fragment, useState, useEffect, useCallback, useRef, useMemo } from 'rea
 import Link from 'next/link'
 import { Steun } from '../../components/Steun'
 import { Galerij } from './Galerij'
+import { BeeldSpeler } from '@/app/components/BeeldSpeler'
 import { SiteFooter } from '@/app/components/SiteFooter'
 import { LEVELS, type ReadingLevel } from '@/types'
 import { type ArticleData, type Enrichment, type Kerncijfer, PROXY, IMG, parseMarkdown } from '@/lib/article-data'
@@ -336,6 +337,7 @@ export default function ArtikelPlaat({ slug, initial = null }: {
     return () => { alive = false }
   }, [article])
 
+  const [groot, setGroot] = useState(false)
   const imageUrl = article?.imageUrl || nasaImage?.url || ''
   const imageCredit = article?.imageCredit || nasaImage?.credit || ''
   const mission = useMemo(() => {
@@ -457,9 +459,18 @@ export default function ArtikelPlaat({ slug, initial = null }: {
 
                 {imageUrl && (
                   <figure className={`pl-read-fig${structured ? ' pl-read-fig--wide' : ''}`}>
-                    <div className="pl-emulsion">
+                    <button type="button" className="pl-emulsion pl-zoombaar" onClick={() => setGroot(true)} aria-label="Bekijk het beeld groot en zoom in">
                       <img src={IMG(imageUrl, 1200)} alt={article.imageAlt && article.imageAlt !== article.title ? article.imageAlt : ''} />
-                    </div>
+                      <span className="pl-zoombaar__tip" aria-hidden="true">⤢ Vergroot</span>
+                    </button>
+                    {groot && (
+                      <BeeldSpeler
+                        beelden={[{ src: IMG(imageUrl, 1600), zoom: IMG(imageUrl), alt: article.imageAlt || article.title, credit: imageCredit }]}
+                        index={0}
+                        onIndex={() => {}}
+                        onSluit={() => setGroot(false)}
+                      />
+                    )}
                     {imageCredit && <figcaption>{slug.startsWith('apod-') ? <>Foto · {imageCredit} · via NASA APOD</> : <>Beeld · {imageCredit}</>}</figcaption>}
                   </figure>
                 )}
