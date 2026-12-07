@@ -243,3 +243,30 @@
   .st-tabel__rij { grid-template-columns: minmax(0, 1fr); gap: 10px; }
   .st-machten { grid-template-columns: minmax(0, 1fr) 48px; }
 }
+
+/* ── Echte foto's (NASA/ESA), in kleur; de plaatrand blijft ── */
+.st .st-foto { margin-top: 26px; }
+.st-foto__beeld {
+  display: block; position: relative; overflow: hidden;
+  border: 1px solid var(--pl-rule);
+  background: var(--pl-plate-2);
+}
+.st-foto__beeld img {
+  display: block; width: 100%; height: 100%; object-fit: cover;
+  filter: brightness(0.94) saturate(0.95);
+  transition: filter 500ms var(--pl-ease), transform 900ms var(--pl-ease);
+}
+.st-foto__beeld:hover img { filter: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .st-foto__beeld:hover img { transform: scale(1.025); }
+}
+.st-foto figcaption { margin-top: 10px; font-size: 0.8125rem; line-height: 1.55; color: var(--pl-ink-2); text-wrap: pretty; max-width: 62ch; }
+.st-foto__credit { color: var(--pl-ink-3); }
+.st .st-foto--klein { margin-top: 0; }
+.st-foto--klein .st-foto__beeld { aspect-ratio: 4 / 3 !important; }
+
+.st-hemel li { grid-template-columns: 220px minmax(0, 1fr); gap: 22px; align-items: start; }
+.st-hemel li > div { display: grid; gap: 8px; }
+@media (max-width: 560px) {
+  .st-hemel li { grid-template-columns: minmax(0, 1fr); }
+}

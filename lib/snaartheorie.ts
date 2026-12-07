@@ -216,3 +216,53 @@ export const BRUGGEN: Brug[] = [
   { a: 'HE',  b: '11D', naam: 'Hořava-Witten', tekst: 'Elf dimensies tussen twee wanden: dat is heterotisch E₈×E₈ bij sterke koppeling.' },
   { a: 'IIB', b: 'I',   naam: 'Oriëntifold', tekst: 'Type I ontstaat uit IIB door snaren zonder vaste richting toe te laten, met “spiegels” erbij.' },
 ]
+
+/* ══ 7. Echte foto's bij de platen ════════════════════════════════════════
+   Alle id's, varianten en makers komen uit de metadata van images-api.nasa.gov
+   (opgevraagd 2026-12-07). Vrij te gebruiken met bronvermelding. */
+
+export type Foto = {
+  nasaId: string
+  variant: 'medium' | 'orig'
+  /** Breedte / hoogte van het origineel, tegen verspringen tijdens laden. */
+  ratio: number
+  titel: string
+  credit: string
+  alt: string
+}
+
+export const FOTOS = {
+  webb: {
+    nasaId: 'webb_first_deep_field', variant: 'medium', ratio: 4 / 3,
+    titel: 'Webbs eerste diepe veld: de zwaartekracht van cluster SMACS 0723 buigt het licht van stelsels erachter tot bogen',
+    credit: 'NASA, ESA, CSA, STScI · James Webb, 2022',
+    alt: 'Duizenden sterrenstelsels; rond een heldere cluster in het midden zijn sommige uitgerekt tot dunne bogen.',
+  },
+  zand: {
+    nasaId: 'PIA20171', variant: 'orig', ratio: 640 / 476,
+    titel: 'Zandkorrels op een duin op Mars, van heel dichtbij. Het beeld is 3,6 cm breed; een korrel is zo\u2019n millimeter',
+    credit: 'NASA/JPL-Caltech/MSSS · Curiosity (MAHLI), 2015',
+    alt: 'Close-up van grijsbruine zandkorrels, met hier en daar een lichtere korrel.',
+  },
+  m87: {
+    nasaId: 'PIA23122', variant: 'medium', ratio: 640 / 359,
+    titel: 'Sterrenstelsel M87 door Spitzer, met in het kader de eerste foto van een zwart gat (Event Horizon Telescope, 2019)',
+    credit: 'NASA/JPL-Caltech/IPAC/Event Horizon Telescope Collaboration',
+    alt: 'Een wazig, rond sterrenstelsel; een uitvergroot kader toont een oranje ring rond een donker midden.',
+  },
+  planck: {
+    nasaId: 'PIA16873', variant: 'medium', ratio: 2,
+    titel: 'Het oudste licht van het heelal, uitgezonden toen het 370.000 jaar oud was, in kaart gebracht door Planck',
+    credit: 'ESA en de Planck Collaboration · 2013',
+    alt: 'Een ovale hemelkaart vol fijne blauwe en oranje vlekjes.',
+  },
+  krab: {
+    nasaId: 'GSFC_20171208_Archive_e000273', variant: 'orig', ratio: 640 / 625,
+    titel: 'Het hart van de Krabnevel, met een pulsar die 30 keer per seconde ronddraait. Nog snellere pulsars gebruiken sterrenkundigen als klokken om zwaartekrachtgolven op te sporen',
+    credit: 'NASA/ESA · Hubble',
+    alt: 'Blauwige gloed met oranje draden van gas rond een heldere ster in het midden.',
+  },
+} satisfies Record<string, Foto>
+
+export const fotoUrl = (f: Foto) => `https://images-assets.nasa.gov/image/${f.nasaId}/${f.nasaId}~${f.variant}.jpg`
+export const fotoPagina = (f: Foto) => `https://images.nasa.gov/details/${f.nasaId}`

@@ -12,9 +12,29 @@
 import type { ReactNode } from 'react'
 import Link from 'next/link'
 import { SiteFooter } from '../../components/SiteFooter'
-import { archivo, FOOTER_COLS, PlateHead, editionLabel } from '@/app/_plate/shared'
+import { archivo, FOOTER_COLS, PlateHead, editionLabel, img } from '@/app/_plate/shared'
+import { FOTOS, fotoUrl, fotoPagina, type Foto as FotoT } from '@/lib/snaartheorie'
 import { KopSnaar, Kaart, Machten, Snaar, Botsing, Tuinslang, CalabiYau, Web } from './figuren'
 import './snaartheorie.css'
+
+function Foto({ f, klein }: { f: FotoT; klein?: boolean }) {
+  const url = fotoUrl(f)
+  return (
+    <figure className={`st-foto${klein ? ' st-foto--klein' : ''}`}>
+      <a href={fotoPagina(f)} className="st-foto__beeld" style={{ aspectRatio: String(f.ratio) }} target="_blank" rel="noopener noreferrer" aria-label={`${f.alt} Bekijk het origineel bij NASA.`}>
+        <img
+          src={img(url, klein ? 480 : 900)}
+          srcSet={klein ? `${img(url, 320)} 320w, ${img(url, 640)} 640w` : `${img(url, 640)} 640w, ${img(url, 1200)} 1200w`}
+          sizes={klein ? '(max-width: 560px) 100vw, 220px' : '(max-width: 1000px) 100vw, 560px'}
+          alt={f.alt}
+          loading="lazy"
+          decoding="async"
+        />
+      </a>
+      <figcaption><span>{f.titel}.</span> <span className="st-foto__credit">{f.credit}</span></figcaption>
+    </figure>
+  )
+}
 
 const ROUTE = [
   { id: 'waarom',      t: 'Waarom zoeken we dit?' },
@@ -26,7 +46,7 @@ const ROUTE = [
   { id: 'hemel',       t: 'Wat heeft dit met de sterren te maken?' },
 ]
 
-function Plaat({ nr, id, titel, children, figuur, dieper, vraag, antwoord }: {
+function Plaat({ nr, id, titel, children, figuur, dieper, vraag, antwoord, foto }: {
   nr: number
   id: string
   titel: string
@@ -35,6 +55,7 @@ function Plaat({ nr, id, titel, children, figuur, dieper, vraag, antwoord }: {
   dieper?: ReactNode
   vraag?: string
   antwoord?: ReactNode
+  foto?: FotoT
 }) {
   return (
     <section className="pl-wrap st-plaat" id={id} aria-labelledby={`${id}-t`}>
@@ -42,6 +63,7 @@ function Plaat({ nr, id, titel, children, figuur, dieper, vraag, antwoord }: {
         <p className="pl-label st-plaat__nr">Plaat {nr} van {ROUTE.length}</p>
         <h2 id={`${id}-t`} className="pl-h2">{titel}</h2>
         <div className="st-proza">{children}</div>
+        {foto && <Foto f={foto} />}
         {dieper && (
           <details className="st-uitklap">
             <summary><span className="pl-label">Dieper</span><span className="st-uitklap__s">Formules, namen en jaartallen</span></summary>
@@ -127,7 +149,7 @@ export default function Snaartheorie() {
           </ol>
         </nav>
 
-        <Plaat nr={1} id="waarom" titel="Waarom zoeken natuurkundigen dit?" figuur={<Kaart />}
+        <Plaat nr={1} id="waarom" titel="Waarom zoeken natuurkundigen dit?" figuur={<Kaart />} foto={FOTOS.webb}
           dieper={<>
             <p>De kwantumgrens op de kaart is de gereduceerde comptongolflengte, <i>ħ/mc</i>: kleiner kun je iets met massa <i>m</i> niet vastpinnen zonder dat er nieuwe deeltjes ontstaan. De zwart-gat-grens is de schwarzschildstraal, <i>2Gm/c²</i>.</p>
             <p>Ze kruisen bij ongeveer de Planckmassa (2,2 × 10⁻⁸ kg, zo zwaar als een heel klein zandkorreltje) en de Plancklengte (1,6 × 10⁻³⁵ m). Max Planck rekende deze eenheden al in 1899 uit, uit niets dan <i>G</i>, <i>ħ</i> en <i>c</i>.</p>
@@ -137,11 +159,11 @@ export default function Snaartheorie() {
           antwoord={<p>Omdat bijna alles ver van allebei de lijnen ligt. Een mens, de aarde en de zon zitten midden in het veilige gebied, waar je de ene of de andere theorie gebruikt en nooit allebei tegelijk. Alleen in het hart van een zwart gat en in de eerste fractie van een seconde na de oerknal kom je bij het kruispunt.</p>}
         >
           <p>De natuurkunde staat op twee pijlers. De <b>algemene relativiteitstheorie</b> van Einstein beschrijft het grote: zwaartekracht, sterren, zwarte gaten en het uitdijende heelal. De <b>kwantummechanica</b> beschrijft het kleine: atomen, licht en elementaire deeltjes.</p>
-          <p>Allebei zijn ze honderden keren getest en allebei kloppen ze. Maar ze spreken een andere taal. Op de kaart bij deze plaat zie je waar dat wringt: er is één hoek waar iets tegelijk heel klein en heel zwaar is. Daar heb je beide theorieën nodig, en daar geven hun formules onzin.</p>
+          <p>Allebei zijn ze honderden keren getest en allebei kloppen ze. Maar ze spreken een andere taal. Op de foto hieronder zie je de relativiteit aan het werk: zware clusters buigen licht. Op de kaart bij deze plaat zie je waar het wringt: er is één hoek waar iets tegelijk heel klein en heel zwaar is. Daar heb je beide theorieën nodig, en daar geven hun formules onzin.</p>
           <p>Natuurkundigen zoeken daarom een theorie van <b>kwantumzwaartekracht</b>. Snaartheorie is de bekendste kandidaat, maar niet de enige.</p>
         </Plaat>
 
-        <Plaat nr={2} id="klein" titel="Hoe klein is klein?" figuur={<Machten />}
+        <Plaat nr={2} id="klein" titel="Hoe klein is klein?" figuur={<Machten />} foto={FOTOS.zand}
           dieper={<>
             <p>Hoe kleiner je wilt kijken, hoe meer energie je nodig hebt: de golflengte van je &ldquo;sonde&rdquo; moet kleiner zijn dan wat je bekijkt. De LHC botst protonen met 13,6 TeV en tast daarmee afstanden van ongeveer 10⁻¹⁹ m af.</p>
             <p>Om de Plancklengte te bereiken heb je ongeveer 10¹⁹ GeV nodig, een biljard (10¹⁵) keer meer. Een versneller die dat kan, zou volgens ruwe schattingen zo groot moeten zijn als een melkwegstelsel.</p>
@@ -149,7 +171,7 @@ export default function Snaartheorie() {
           vraag="Als we snaren nooit direct kunnen zien, hoe zou je ze dan toch kunnen testen?"
           antwoord={<p>Via sporen die ze achterlaten op grotere schaal. Bijvoorbeeld in het oudste licht van het heelal (de kosmische achtergrondstraling), in zwaartekrachtgolven, of door nieuwe deeltjes die de theorie voorspelt en die wel binnen bereik liggen. Tot nu toe heeft geen van die zoektochten iets opgeleverd dat alleen snaartheorie verklaart.</p>}
         >
-          <p>Snaren zouden onvoorstelbaar klein zijn. Zoom in de figuur in, stap voor stap van een meter naar beneden. Elke stap is tien keer kleiner.</p>
+          <p>Snaren zouden onvoorstelbaar klein zijn. Begin bij de zandkorrels op de foto hieronder, en zoom dan in de figuur verder in, stap voor stap. Elke stap is tien keer kleiner.</p>
           <p>Tot ongeveer 10⁻¹⁹ meter hebben we echt gekeken, met de grootste deeltjesversneller ter wereld. Daaronder is het onbekend gebied. De snaren zitten, als ze bestaan, nog zestien stappen dieper.</p>
           <p>Een vergelijking: blaas een proton op tot hij zo breed is als Nederland. Dan is de Plancklengte nog steeds maar zo groot als een paar protonen.</p>
         </Plaat>
@@ -220,16 +242,25 @@ export default function Snaartheorie() {
           </div>
           <ul className="st-hemel">
             <li>
+              <Foto f={FOTOS.m87} klein />
+              <div>
               <h3 className="pl-h3">Zwarte gaten</h3>
               <p className="pl-body-s">Een zwart gat heeft een temperatuur en een entropie (Hawking en Bekenstein, jaren zeventig). Maar waar zit die entropie in? In 1996 telden Strominger en Vafa met snaartheorie de toestanden van een speciaal soort zwart gat en kwamen precies op het goede getal uit. Dat is een van de sterkste resultaten van de theorie, al geldt het nog niet voor de zwarte gaten die we in de Melkweg zien.</p>
+              </div>
             </li>
             <li>
+              <Foto f={FOTOS.planck} klein />
+              <div>
               <h3 className="pl-h3">De oerknal</h3>
               <p className="pl-body-s">In de allereerste fractie van een seconde was het heelal zo heet en dicht dat kwantumzwaartekracht ertoe deed. Sporen daarvan kunnen bewaard zijn in de kosmische achtergrondstraling. Satellieten als Planck hebben die tot in detail gemeten; een duidelijk snaarspoor zat er niet in.</p>
+              </div>
             </li>
             <li>
+              <Foto f={FOTOS.krab} klein />
+              <div>
               <h3 className="pl-h3">Kosmische snaren</h3>
               <p className="pl-body-s">Sommige modellen voorspellen snaren die zijn uitgerekt tot lichtjaren lang. Ze zouden zwaartekrachtgolven uitzenden. Pulsarwaarnemers (NANOGrav en anderen) zagen in 2023 een achtergrond van zulke golven. De meest waarschijnlijke bron is een groot aantal paren superzware zwarte gaten; kosmische snaren zijn een van de minder waarschijnlijke alternatieven.</p>
+              </div>
             </li>
           </ul>
           <p className="pl-body-s st-verder">
