@@ -6,12 +6,6 @@ on:
     # het hele uur (GitHub vertraagt geplande runs op :00).
     - cron: '37 5 * * *'
   workflow_dispatch:
-  # TIJDELIJK: draait op de PR-branch zodat de eerste echte dataset er is
-  # (de bouwomgeving van Claude kan NASA/JPL niet bereiken). Wordt vóór de
-  # merge verwijderd.
-  push:
-    branches: [claude/project-thread-yy81mx]
-    paths: [scripts/update-asteroiden.mjs, .github/workflows/update-asteroiden.yml]
 
 jobs:
   asteroiden:
@@ -39,7 +33,7 @@ jobs:
           git pull --rebase -q && git push
 
       - name: Trigger site rebuild
-        if: env.DEPLOY_HOOK_URL != '' && github.event_name != 'push'
+        if: env.DEPLOY_HOOK_URL != ''
         env:
           DEPLOY_HOOK_URL: ${{ secrets.DEPLOY_HOOK_URL }}
         run: curl -s -X POST "$DEPLOY_HOOK_URL"
