@@ -40,7 +40,7 @@ export const LEERTOOLS: Leertool[] = [
     zin: 'Welke planetoïden scheren de komende weken langs de aarde, hoe groot zijn ze en hoe dichtbij komen ze?',
     leer: 'Maanafstanden, banen rond de zon, de Torinoschaal',
     soort: 'data',
-    klaar: false,
+    klaar: true,
   },
 
   {

@@ -1,0 +1,40 @@
+name: ☄️ Asteroïden bijwerken
+
+on:
+  schedule:
+    # Dagelijks 05:37 UTC. Naderingen en Sentry veranderen per dag; niet op
+    # het hele uur (GitHub vertraagt geplande runs op :00).
+    - cron: '37 5 * * *'
+  workflow_dispatch:
+
+jobs:
+  asteroiden:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+
+      - name: Asteroïdendata ophalen bij NASA/JPL
+        run: node scripts/update-asteroiden.mjs
+
+      - name: Commit bijgewerkte asteroïdendata
+        run: |
+          git config --local user.email "bot@cosmosnl.nl"
+          git config --local user.name "CosmosNL Bot"
+          git add public/data/asteroiden.json
+          git diff --staged --quiet || git commit -m "☄️ Auto-update: asteroïden $(date '+%Y-%m-%d')"
+          git pull --rebase -q && git push
+
+      - name: Trigger site rebuild
+        if: env.DEPLOY_HOOK_URL != ''
+        env:
+          DEPLOY_HOOK_URL: ${{ secrets.DEPLOY_HOOK_URL }}
+        run: curl -s -X POST "$DEPLOY_HOOK_URL"
+        continue-on-error: true
