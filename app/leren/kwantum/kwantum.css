@@ -155,7 +155,7 @@
 .kw-beeld a { display: block; }
 .kw-beeld__img { display: block; min-height: 120px; border: 1px solid var(--pl-rule); }
 /* Natuurlijke verhouding: een tweeluik of portretbeeld mag niet bijgesneden worden. */
-.kw-beeld__img img { height: auto; }
+.kw-beeld__img img { height: auto; max-height: min(62vh, 520px); object-fit: cover; }
 .kw-beeld a:focus-visible .kw-beeld__img { outline: 2px solid var(--pl-act); outline-offset: 3px; }
 .kw-beeld figcaption { display: flex; flex-direction: column; gap: 4px; margin-top: 10px; }
 .kw-beeld__t { color: var(--pl-ink); font-size: 0.875rem; font-weight: 600; line-height: 1.45; }
