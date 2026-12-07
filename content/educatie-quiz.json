@@ -1215,264 +1215,266 @@
       ]
     },
     "ruimtevaart": {
-      "week": "2026-W49",
+      "week": "2026-W50",
       "vragen": [
         {
-          "id": "2026-W49-ruimtevaart-1",
+          "id": "2026-W50-ruimtevaart-1",
           "beg": {
-            "q": "Hoe kan een raket in de lege ruimte vooruit komen, terwijl er niets is om tegenaan te duwen?",
+            "q": "Waarom blijft het ISS rond de Aarde draaien in plaats van naar beneden te storten?",
             "options": [
-              "Door tegen de lucht te duwen die de raket meeneemt",
-              "Door gas met hoge snelheid naar achteren te spuiten",
-              "Door de zon tegen de raket te laten duwen",
-              "Door de zwaartekracht van de Aarde te gebruiken"
-            ],
-            "correct": 1,
-            "explain": "Volgens actie en reactie geeft de raket het uitgestoten gas een duw naar achteren, en het gas duwt de raket naar voren. Daar is geen lucht voor nodig, daarom werken raketten in het luchtledige zelfs beter."
-          },
-          "ama": {
-            "q": "Wat gebeurt er volgens de raketformule Δv = v_e × ln(m₀/m_f) met Δv als de massaverhouding m₀/m_f wordt gekwadrateerd, bij gelijke v_e?",
-            "options": [
-              "Δv wordt de wortel van de oude waarde",
-              "Δv blijft gelijk",
-              "Δv wordt vier keer zo groot",
-              "Δv wordt twee keer zo groot"
-            ],
-            "correct": 3,
-            "explain": "Omdat ln(x²) = 2·ln(x), verdubbelt Δv. Meer snelheidsverandering vraagt dus steeds meer brandstof: de massaverhouding groeit exponentieel met de gewenste Δv."
-          },
-          "pro": {
-            "q": "Wat is het kenmerkende compromis van ionenaandrijving ten opzichte van chemische raketmotoren?",
-            "options": [
-              "Lage specifieke impuls maar zeer grote stuwkracht",
-              "Hoge specifieke impuls maar zeer kleine stuwkracht",
-              "Hoge specifieke impuls en zeer grote stuwkracht",
-              "Lage specifieke impuls en zeer kleine stuwkracht"
-            ],
-            "correct": 1,
-            "explain": "Ionenmotoren halen een Isp van enkele duizenden seconden, tegenover ongeveer 450 s voor de beste chemische motoren. De stuwkracht is echter minuscuul, waardoor lange spiraalbanen nodig zijn en ze niet vanaf het aardoppervlak kunnen lanceren."
-          }
-        },
-        {
-          "id": "2026-W49-ruimtevaart-2",
-          "beg": {
-            "q": "Waarom zweven astronauten in het ISS?",
-            "options": [
-              "Ze vallen samen met het ISS continu rond de Aarde",
               "Er is op die hoogte geen zwaartekracht meer",
-              "De lucht in het ISS duwt ze omhoog",
-              "Het ISS heeft een magneet die ze optilt"
+              "Het valt constant, maar beweegt zo snel zijwaarts dat de Aarde onder het station wegbuigt",
+              "De raketmotoren van het ISS staan altijd aan",
+              "Het station wordt door de Maan omhooggetrokken"
             ],
-            "correct": 0,
-            "explain": "Astronauten en station zijn voortdurend in vrije val rond de Aarde, dus ze voelen geen steun van de vloer. De zwaartekracht is op 400 km hoogte nog bijna net zo sterk als op de grond."
+            "correct": 1,
+            "explain": "Het ISS valt voortdurend richting de Aarde, maar door zijn enorme zijwaartse snelheid mist het de Aarde steeds. Op 400 km hoogte is de zwaartekracht nog ongeveer 90% van die op de grond."
           },
           "ama": {
-            "q": "Hoe sterk is de zwaartekracht op de ISS-hoogte (400 km) ongeveer vergeleken met die aan het aardoppervlak?",
+            "q": "Welke snelheid heeft een satelliet in een lage cirkelvormige baan om de Aarde ongeveer?",
             "options": [
-              "Ongeveer 10%",
-              "Ongeveer 89%",
-              "Precies 0%",
-              "Ongeveer 50%"
-            ],
-            "correct": 1,
-            "explain": "Met g ∝ 1/r² geldt (6371/6771)² ≈ 0,89. Gewichtloosheid komt dus niet door een gebrek aan zwaartekracht, maar door vrije val."
-          },
-          "pro": {
-            "q": "Welk afschermmateriaal is tegen galactische kosmische straling doorgaans effectiever per massa-eenheid: waterstofrijk materiaal zoals polyetheen of zwaar metaal zoals lood?",
-            "options": [
-              "Beide zijn precies even effectief",
-              "Waterstofrijk materiaal, omdat het minder secundaire deeltjes produceert",
-              "Lood, omdat het de hoogste dichtheid heeft",
-              "Geen van beide, want straling met hoge energie is niet af te schermen"
-            ],
-            "correct": 1,
-            "explain": "Zware kernen vormen bij botsing met hoogenergetische deeltjes veel secundaire straling, zoals neutronen. Lichte kernen als waterstof breken de deeltjes af met minder bijproducten. Daarom wordt waterstofrijk materiaal gebruikt in stralingsafscherming voor langdurige missies."
-          }
-        },
-        {
-          "id": "2026-W49-ruimtevaart-3",
-          "beg": {
-            "q": "Hoeveel mensen hebben tot nu toe op de Maan gelopen?",
-            "options": [
-              "6",
-              "24",
-              "12",
-              "2"
+              "Ongeveer 11,2 km/s",
+              "Ongeveer 30 km/s",
+              "Ongeveer 7,9 km/s",
+              "Ongeveer 3,0 km/s"
             ],
             "correct": 2,
-            "explain": "Twaalf astronauten liepen tussen 1969 en 1972 op de Maan tijdens zes Apollo-landingen. Alle twaalf waren Amerikanen."
-          },
-          "ama": {
-            "q": "In welk jaar vond de laatste bemande maanlanding plaats, met Apollo 17?",
-            "options": [
-              "1975",
-              "1972",
-              "1969",
-              "1981"
-            ],
-            "correct": 1,
-            "explain": "Apollo 17 landde in december 1972 op de Maan. Sindsdien is niemand meer op de Maan geweest, tot het Artemis-programma dat een terugkeer beoogt."
+            "explain": "De eerste kosmische snelheid is v = √(GM/r) ≈ 7,9 km/s. De waarde 11,2 km/s is de ontsnappingssnelheid, die een factor √2 groter is."
           },
           "pro": {
-            "q": "Welk voordeel gaf de gekozen methode Lunar Orbit Rendezvous voor de Apollo-missies?",
+            "q": "Wat is de ontsnappingssnelheid vanaf een cirkelbaan in verhouding tot de cirkelsnelheid op dezelfde afstand r van het centrale lichaam?",
             "options": [
-              "Het hele ruimteschip hoefde niet op de Maan te landen, waardoor veel massa werd bespaard",
-              "Het kostte minder tijd om de Maan te bereiken dan een directe vlucht",
-              "Er was geen maanomloopbaan meer nodig",
-              "Er was geen tweede ruimtecapsule nodig"
-            ],
-            "correct": 0,
-            "explain": "Alleen de lichte maanlander daalde af en keerde terug, terwijl de commandomodule in een baan om de Maan bleef. Volgens de raketformule scheelt het dalen en weer opstijgen met minder massa enorm veel brandstof."
-          }
-        },
-        {
-          "id": "2026-W49-ruimtevaart-4",
-          "beg": {
-            "q": "Waarom is rechtstreeks praten met astronauten op Mars niet mogelijk zoals met het ISS?",
-            "options": [
-              "Radiosignalen werken niet in de ruimte",
-              "Er zijn te weinig satellieten om de Aarde",
-              "Mars heeft een magnetisch veld dat radiosignalen blokkeert",
-              "Radiosignalen doen er minuten over om aan te komen"
+              "v_esc = v_c / √2",
+              "v_esc = v_c²",
+              "v_esc = 2 · v_c",
+              "v_esc = √2 · v_c"
             ],
             "correct": 3,
-            "explain": "Radiosignalen reizen met de lichtsnelheid, maar de afstand tot Mars is zo groot dat een signaal minuten onderweg is. Een gesprek met heen-en-weer antwoorden is dus onmogelijk."
-          },
-          "ama": {
-            "q": "Hoe lang doet een radiosignaal er ongeveer over om enkele richting tussen de Aarde en Mars te reizen?",
-            "options": [
-              "Ongeveer 3 tot 22 minuten",
-              "Ongeveer 3 tot 5 uur",
-              "Ongeveer 1 tot 2 seconden",
-              "Ongeveer 3 tot 4 dagen"
-            ],
-            "correct": 0,
-            "explain": "Bij de kleinste afstand (~55 miljoen km) is dat ongeveer 3 minuten en bij de grootste afstand zo'n 22 minuten. De vertraging maakt zelfstandig handelen van bemanningen en rovers noodzakelijk."
-          },
-          "pro": {
-            "q": "Waarom zijn er ongeveer elke 26 maanden gunstige lanceervensters voor Hohmann-transfers naar Mars?",
-            "options": [
-              "Dit is de synodische periode van Aarde en Mars, waarna ze weer dezelfde onderlinge stand hebben",
-              "De Maan staat dan precies tussen Aarde en Mars",
-              "Mars heeft elke 26 maanden zijn perihelium",
-              "De zonnecyclus bepaalt het beste lanceermoment"
-            ],
-            "correct": 0,
-            "explain": "De synodische periode volgt uit 1/P = 1/P_aarde − 1/P_mars en is ongeveer 780 dagen. Alleen dan staan de planeten zo ten opzichte van elkaar dat de zuinige transferbaan aankomt waar Mars zich bevindt."
+            "explain": "Met v_c = √(GM/r) en v_esc = √(2GM/r) volgt v_esc = √2 · v_c. Dit volgt uit energiebehoud: bij ontsnapping is de totale energie nul."
           }
         },
         {
-          "id": "2026-W49-ruimtevaart-5",
+          "id": "2026-W50-ruimtevaart-2",
           "beg": {
-            "q": "Wat is een 'zwaartekrachtslinger' in de ruimtevaart?",
+            "q": "Waarom gebruiken raketten brandstof in meerdere trappen die worden afgeworpen?",
             "options": [
-              "Een katapult waarmee raketten worden gelanceerd",
-              "Een ruimtesonde die langs een planeet vliegt om extra snelheid te winnen",
-              "Een manier om voorwerpen te laten vallen op de Maan",
-              "Een kabel tussen twee satellieten"
-            ],
-            "correct": 1,
-            "explain": "De sonde vliegt dicht langs een planeet en neemt een deel van diens bewegingsenergie over. Zo bespaart ze brandstof, zoals bij de Voyager-sondes."
-          },
-          "ama": {
-            "q": "Welke ruimtemissies gebruikten in de jaren 70 en 80 planetaire flybys om langs meerdere buitenplaneten te reizen?",
-            "options": [
-              "Mariner 1 en 2",
-              "Voyager 1 en 2",
-              "Apollo 11 en 12",
-              "Sputnik 1 en 2"
-            ],
-            "correct": 1,
-            "explain": "Voyager 2 bezocht met zwaartekrachtshulp Jupiter, Saturnus, Uranus en Neptunus. Zo'n rondreis was mogelijk omdat de planeten in de jaren 70 gunstig stonden."
-          },
-          "pro": {
-            "q": "Wat blijft er bij een zwaartekrachtshulp behouden in het referentiestelsel van de planeet?",
-            "options": [
-              "De grootte van de hyperbolische excessnelheid |v_∞|",
-              "De heliocentrische snelheid",
-              "De richting van de snelheid van de sonde",
-              "De totale impuls van de sonde"
-            ],
-            "correct": 0,
-            "explain": "Voor de planeet is de ontmoeting een elastische verstrooiing: |v_∞| blijft gelijk, alleen de richting verandert. In het heliocentrische stelsel verandert daardoor wel de snelheid van de sonde, ten koste van een minuscule snelheidsverandering van de planeet."
-          }
-        },
-        {
-          "id": "2026-W49-ruimtevaart-6",
-          "beg": {
-            "q": "Waarom maakt het opnieuw gebruiken van raketten ruimtevaart goedkoper?",
-            "options": [
-              "Je hoeft niet voor elke lancering een nieuwe, dure raket te bouwen",
-              "Raketten worden lichter naarmate ze vaker vliegen",
-              "Je hoeft geen lanceerplatform te gebruiken",
-              "Herbruikbare raketten hebben geen brandstof nodig"
-            ],
-            "correct": 0,
-            "explain": "Een raket is het duurste deel van een lancering. Als hij terugkeert en opnieuw vliegt, worden de bouwkosten over veel vluchten verdeeld. Brandstof is relatief goedkoop."
-          },
-          "ama": {
-            "q": "Welk bedrijf liet in 2015 voor het eerst de eerste trap van een orbitale raket verticaal landen?",
-            "options": [
-              "Roscosmos",
-              "SpaceX",
-              "Blue Origin",
-              "Boeing"
-            ],
-            "correct": 1,
-            "explain": "SpaceX landde in december 2015 een Falcon 9-eerste trap. Blue Origin had eerder dat jaar al een suborbitale New Shepard geland, maar dat is geen orbitale raket."
-          },
-          "pro": {
-            "q": "Waarom is het terugbrengen van de eerste trap van een orbitale raket doorgaans eenvoudiger dan dat van de tweede trap?",
-            "options": [
-              "De eerste trap is zwaarder en daardoor stabieler",
-              "De tweede trap bevat geen brandstof meer",
-              "De eerste trap blijft in een baan om de Aarde",
-              "De eerste trap heeft bij scheiding een veel lagere snelheid, dus minder verhitting en minder Δv nodig"
-            ],
-            "correct": 3,
-            "explain": "De tweede trap bereikt de orbitale snelheid van ongeveer 7,8 km/s en moet daarvan veel afremmen en hitte doorstaan. De eerste trap scheidt veel eerder en langzamer, waardoor terugkeer en landing haalbaar zijn."
-          }
-        },
-        {
-          "id": "2026-W49-ruimtevaart-7",
-          "beg": {
-            "q": "Waarom staat de James Webb-telescoop ver van de Aarde in plaats van in een baan er dichtbij?",
-            "options": [
-              "Daar is het warmer, wat goed is voor de lenzen",
-              "Zo is de telescoop dichter bij sterren",
-              "Zo blijven Zon, Aarde en Maan allemaal aan dezelfde kant, zodat de telescoop koud en donker blijft",
-              "Daar is er geen zwaartekracht, dus hij kan stilstaan"
+              "Lege trappen zouden anders ontploffen",
+              "In de ruimte mogen tanks niet blijven zitten",
+              "Lege tanks zijn dode massa; door ze af te werpen hoeft de raket minder gewicht te versnellen",
+              "Het ziet er veiliger uit voor het publiek"
             ],
             "correct": 2,
-            "explain": "Webb kijkt in infrarood en moet extreem koud zijn. Een zonnescherm blokkeert op L2 de warmte van Zon, Aarde en Maan tegelijk."
+            "explain": "Lege tanks en motoren zorgen voor onnodig gewicht. Door ze af te werpen kan de rest van de raket met dezelfde brandstof sneller worden."
           },
           "ama": {
-            "q": "Hoe ver van de Aarde ligt het Lagrangepunt L2 waar de James Webb-telescoop staat ongeveer?",
+            "q": "Wat zegt de raketformule van Tsiolkovsky over de snelheidswinst Δv van een raket?",
             "options": [
-              "Ongeveer 384.000 km",
-              "Ongeveer 1,5 miljoen km",
-              "Ongeveer 400 km",
-              "Ongeveer 36.000 km"
+              "Δv is evenredig met de uitlaatsnelheid en de natuurlijke logaritme van de massaverhouding",
+              "Δv groeit lineair met de hoeveelheid brandstof",
+              "Δv is onafhankelijk van de uitlaatsnelheid",
+              "Δv is evenredig met de massa van de raket"
             ],
-            "correct": 1,
-            "explain": "L2 ligt ongeveer 1,5 miljoen km van de Aarde, aan de nachtzijde ten opzichte van de Zon. Dat is zo'n vier keer de afstand tot de Maan."
+            "correct": 0,
+            "explain": "De formule is Δv = v_e · ln(m₀/m_f). Doordat de logaritme langzaam groeit, levert extra brandstof steeds minder extra snelheid op."
           },
           "pro": {
-            "q": "Waarom heeft JWST in zijn halobaan rond L2 periodieke correcties nodig?",
+            "q": "Een ionenmotor heeft een specifieke impuls van 3.000 s en een chemische motor ongeveer 450 s. Wat betekent dit voor het brandstofverbruik bij gelijke Δv?",
             "options": [
-              "L2 is een stabiel evenwichtspunt waar de telescoop vastzit",
-              "J2-perturbaties van de Aarde zijn daar sterk",
-              "Het zonnewind drukt de telescoop weg van de Aarde",
-              "L2 is een instabiel evenwichtspunt, dus kleine afwijkingen groeien aan"
+              "De ionenmotor heeft veel minder drijfgas nodig, maar levert een veel lagere stuwkracht",
+              "Beide gebruiken evenveel drijfgas",
+              "De ionenmotor werkt alleen in de atmosfeer",
+              "De ionenmotor heeft meer drijfgas nodig, maar levert hogere stuwkracht"
+            ],
+            "correct": 0,
+            "explain": "Een hogere Isp betekent een hogere uitlaatsnelheid (v_e = Isp·g₀) en dus veel minder drijfgas volgens Tsiolkovsky. De stuwkracht is echter klein, dus de manoeuvres duren maanden."
+          }
+        },
+        {
+          "id": "2026-W50-ruimtevaart-3",
+          "beg": {
+            "q": "Hoe lang duurt het ongeveer voor het ISS om één keer rond de Aarde te vliegen?",
+            "options": [
+              "Ongeveer 24 uur",
+              "Ongeveer anderhalf uur",
+              "Ongeveer een week",
+              "Ongeveer 10 minuten"
+            ],
+            "correct": 1,
+            "explain": "Het ISS doet er ongeveer 92 minuten over. Astronauten zien daardoor ongeveer 16 zonsopgangen en zonsondergangen per dag."
+          },
+          "ama": {
+            "q": "Hoe verandert de omlooptijd van een satelliet als de baanhoogte toeneemt?",
+            "options": [
+              "De omlooptijd wordt korter",
+              "De omlooptijd blijft gelijk",
+              "De omlooptijd wordt eerst korter en dan langer",
+              "De omlooptijd wordt langer"
             ],
             "correct": 3,
-            "explain": "De collineaire Lagrangepunten L1, L2 en L3 zijn instabiel, dus zonder station-keeping drijft het ruimtevaartuig weg. Slechts kleine, zuinige manoeuvres zijn nodig om de halobaan te behouden."
+            "explain": "Volgens de derde wet van Kepler geldt T² ∝ a³. Een hogere baan is dus groter en wordt ook langzamer doorlopen, zodat de omlooptijd stijgt."
+          },
+          "pro": {
+            "q": "Welke perturbatie veroorzaakt door de afplatting van de Aarde zorgt voor nodaalprecessie van lage banen en vereist correcties van satellieten?",
+            "options": [
+              "De J2-term van het zwaartekrachtveld",
+              "De Hill-sfeer van de Maan",
+              "Getijdenwrijving in de ionosfeer",
+              "Zonnewind-druk op de aardkern"
+            ],
+            "correct": 0,
+            "explain": "De J2-term beschrijft de equatoriale uitstulping van de Aarde. Deze laat het baanvlak draaien, wat benut wordt bij zonsynchrone banen."
+          }
+        },
+        {
+          "id": "2026-W50-ruimtevaart-4",
+          "beg": {
+            "q": "Wat gebeurt er met het lichaam van astronauten als ze maandenlang in gewichtloosheid leven?",
+            "options": [
+              "Spieren en botten worden zwakker als ze niet trainen",
+              "Ze worden sterker door het zweven",
+              "Ze worden permanent kleiner",
+              "Hun hart stopt met kloppen"
+            ],
+            "correct": 0,
+            "explain": "Zonder het dragen van het eigen gewicht verliezen botten en spieren massa. Daarom trainen astronauten dagelijks ongeveer twee uur."
+          },
+          "ama": {
+            "q": "Welk gezondheidsrisico geldt voor astronauten buiten het beschermende magnetisch veld van de Aarde, zoals op weg naar Mars?",
+            "options": [
+              "Te veel zuurstof in de lucht",
+              "Te hoge luchtdruk",
+              "Hogere blootstelling aan kosmische straling",
+              "Door te sterke zwaartekracht"
+            ],
+            "correct": 2,
+            "explain": "De magnetosfeer van de Aarde schermt veel geladen deeltjes af. Het ISS ligt er nog grotendeels binnen, maar een reis naar Mars niet."
+          },
+          "pro": {
+            "q": "Welk effect van langdurige microzwaartekracht is bij ISS-astronauten gedocumenteerd?",
+            "options": [
+              "Verschuiving van lichaamsvloeistoffen naar het hoofd met oogveranderingen (SANS)",
+              "Verdubbeling van de spiermassa",
+              "Volledig herstel van botdichtheid tijdens de missie",
+              "Groei van het longvolume met 50%"
+            ],
+            "correct": 0,
+            "explain": "Het Spaceflight Associated Neuro-ocular Syndrome hangt samen met een verschuiving van vloeistoffen naar het hoofd. Het kan het zicht beïnvloeden en is een belangrijk aandachtspunt bij lange missies."
+          }
+        },
+        {
+          "id": "2026-W50-ruimtevaart-5",
+          "beg": {
+            "q": "Hoe lang duurde de reis van Apollo 11 naar de Maan ongeveer?",
+            "options": [
+              "Ongeveer drie weken",
+              "Ongeveer drie maanden",
+              "Ongeveer drie dagen",
+              "Ongeveer drie uur"
+            ],
+            "correct": 2,
+            "explain": "Apollo 11 deed er ongeveer 3 dagen, 3 uur en 49 minuten over om in een baan om de Maan te komen. Dat is veel korter dan een reis naar Mars."
+          },
+          "ama": {
+            "q": "Hoe heette het onderdeel van Apollo 11 waarmee Armstrong en Aldrin op de Maan landden?",
+            "options": [
+              "Columbia",
+              "Eagle",
+              "Challenger",
+              "Saturnus V"
+            ],
+            "correct": 1,
+            "explain": "De maanlander heette Eagle en het commandomodule Columbia bleef in een baan met Michael Collins aan boord. Saturnus V was de raket."
+          },
+          "pro": {
+            "q": "Welke methode gebruikten de Apollo-missies voor de vlucht naar de Maan, met een Maanbaanrendez-vous?",
+            "options": [
+              "Lunar Orbit Rendezvous met een aparte maanlander",
+              "Aardbaan-rendez-vous met een tankstation",
+              "Directe landing van het volledige ruimtevaartuig",
+              "Landing met een enorme parachute op de Maan"
+            ],
+            "correct": 0,
+            "explain": "Bij Lunar Orbit Rendezvous daalde alleen een lichte lander af, terwijl het commandomodule in een baan bleef. Dit bespaarde veel massa en brandstof en werd daarom gekozen."
+          }
+        },
+        {
+          "id": "2026-W50-ruimtevaart-6",
+          "beg": {
+            "q": "Waarom kunnen we niet zomaar op elk moment naar Mars vliegen?",
+            "options": [
+              "Aarde en Mars staan maar eens in de ruim twee jaar gunstig ten opzichte van elkaar",
+              "Raketten werken alleen in de zomer",
+              "De zwaartekracht van de Zon is dan te zwak",
+              "Mars is soms uit het zicht verdwenen"
+            ],
+            "correct": 0,
+            "explain": "Voor een zuinige reis moet Mars op het juiste moment op de juiste plek staan. Zulke lanceervensters komen ongeveer elke 26 maanden voor."
+          },
+          "ama": {
+            "q": "Hoe lang duurt een reis naar Mars met huidige chemische raketten ongeveer?",
+            "options": [
+              "Ongeveer 3 dagen",
+              "Ongeveer 2 weken",
+              "Ongeveer 5 jaar",
+              "Ongeveer 6 tot 9 maanden"
+            ],
+            "correct": 3,
+            "explain": "Met zuinige transferbanen duurt een reis ongeveer een half jaar tot negen maanden. De minimale afstand tot Mars is ongeveer 55 miljoen km, maar de reisbaan is veel langer."
+          },
+          "pro": {
+            "q": "Welke transferbaan wordt gewoonlijk voor Marsmissies gekozen om Δv te minimaliseren?",
+            "options": [
+              "Een rechte lijn naar Mars",
+              "Een retrograde baan rond de Zon",
+              "Een baan eerst naar Jupiter",
+              "Een Hohmann-achtige transfer in een lanceervenster van ongeveer 26 maanden"
+            ],
+            "correct": 3,
+            "explain": "De Hohmann-transfer is energetisch het zuinigst en vereist een bepaalde fasehoek tussen Aarde en Mars. De synodische periode van ongeveer 26 maanden bepaalt de lanceervensters."
           }
         }
       ]
     }
   },
   "dagvragen": [
+    {
+      "datum": "2026-12-07",
+      "slug": "satellites-in-the-thermosphere",
+      "titel": "NASA-visualisatie toont hoe de superzonnestorm van mei 2024 aan satellieten trok",
+      "beg": {
+        "q": "Waarom zakken satellieten in een lage baan sneller naar beneden wanneer een zonnestorm de aarde treft?",
+        "options": [
+          "De zwaartekracht van de aarde wordt tijdens een zonnestorm sterker",
+          "De opgezwollen bovenste atmosfeer geeft meer luchtweerstand, waardoor de satellieten afremmen",
+          "De satellieten raken door de storm zonder stroom en vallen uit de lucht",
+          "De zonnewind duwt de satellieten recht naar de aarde toe"
+        ],
+        "correct": 1,
+        "explain": "Een zonnestorm verwarmt de bovenste atmosfeerlaag, de thermosfeer, waardoor die opzwelt. Op satellietafstand is de lucht dan dichter, dus er is meer weerstand en de satelliet remt af. Met stuwraketjes kunnen operators dat meestal corrigeren."
+      },
+      "ama": {
+        "q": "Wat gebeurt er met de thermosfeer tijdens een zware geomagnetische storm, en wat is het gevolg voor satellieten in een lage baan?",
+        "options": [
+          "Ze koelt af en krimpt, waardoor satellieten minder weerstand ondervinden en hoger komen",
+          "Ze warmt op en zet uit, maar alleen satellieten in een hoge baan (HEO) merken dat",
+          "Ze blijft gelijk, maar de magnetosfeer remt de satellieten af",
+          "Ze warmt op en zet uit, waardoor de luchtdichtheid op satelliethoogte toeneemt en satellieten afremmen"
+        ],
+        "correct": 3,
+        "explain": "Energie van de zon verwarmt de thermosfeer, die daardoor uitzet. Op de hoogte van lage-baansatellieten (LEO) neemt de dichtheid dan toe, dus ook de luchtweerstand. Satellieten in middelhoge en hoge banen liggen ver boven de thermosfeer en merken hier niets van."
+      },
+      "pro": {
+        "q": "Welke grootheid bepaalt bij een satelliet in een lage baan direct hoeveel de luchtweerstand toeneemt als de thermosfeer opzwelt?",
+        "options": [
+          "De sterkte van het aardmagnetisch veld, want de weerstandskracht is evenredig met B²",
+          "De elektronendichtheid van de ionosfeer, want de weerstandskracht is evenredig met de plasmafrequentie",
+          "De neutrale gasdichtheid ρ op de baanhoogte, want de weerstandskracht is evenredig met ρv²",
+          "De temperatuur van de magnetosfeer, want de weerstandskracht is evenredig met T"
+        ],
+        "correct": 2,
+        "explain": "De weerstandskracht is F = ½·C_D·ρ·A·v², dus evenredig met de neutrale gasdichtheid ρ. Als de thermosfeer opzwelt, neemt ρ op een vaste hoogte toe en dus ook de afremming. Daarom richt onderzoek zich op het beter voorspellen van de neutrale gasdichtheid."
+      }
+    },
     {
       "datum": "2026-12-06",
       "slug": "apod-2026-december-6-parker-sounds-of-the-solar-wind",
@@ -1966,45 +1968,7 @@
         "correct": 0,
         "explain": "Een RTG zet warmte van natuurlijk radioactief verval om in slechts enkele honderden watt, zoals bij Voyager en Curiosity. Een splijtingsreactor met kettingreactie levert tientallen keren meer vermogen, ook zonder zonlicht. Omzetting van warmte naar stroom blijft altijd ver onder 100 procent rendement."
       }
-    },
-    {
-      "datum": "2026-11-22",
-      "slug": "nasas-voyager-1-is-one-light-day-from-earth",
-      "titel": "Voyager 1 staat nu één lichtdag van de aarde",
-      "beg": {
-        "q": "Voyager 1 staat één lichtdag van de aarde; wat betekent dat voor een commando dat vluchtleiders naar de sonde sturen?",
-        "options": [
-          "Het commando komt na ongeveer een uur aan, omdat radiogolven langzamer gaan dan licht",
-          "Het commando komt pas na een jaar aan",
-          "Het commando komt pas na ongeveer een dag bij de sonde aan",
-          "Het commando komt binnen een paar seconden aan, omdat radiosignalen oneindig snel zijn"
-        ],
-        "correct": 2,
-        "explain": "Een radiosignaal reist met de lichtsnelheid en doet er op één lichtdag afstand dus precies een dag over. Het antwoord van de sonde heeft daarna nog eens een dag nodig, dus een vraag en antwoord duren samen ongeveer twee dagen."
-      },
-      "ama": {
-        "q": "Hoe lang duurt het ongeveer voordat vluchtleiders een reactie van Voyager 1 ontvangen op een commando, nu de sonde één lichtdag van de aarde staat?",
-        "options": [
-          "Ongeveer 48 uur",
-          "Ongeveer 2 uur",
-          "Ongeveer 12 uur",
-          "Ongeveer 24 uur"
-        ],
-        "correct": 0,
-        "explain": "Het commando doet er 24 uur over om de sonde te bereiken en het antwoord weer 24 uur terug, dus ongeveer 48 uur in totaal. Radiogolven zijn elektromagnetische straling en reizen dus met de lichtsnelheid, net als zichtbaar licht."
-      },
-      "pro": {
-        "q": "Waarom is de totale vertraging tussen het verzenden van een commando naar Voyager 1 en het ontvangen van het antwoord ongeveer twee keer één lichtdag?",
-        "options": [
-          "De sonde heeft de signalen eerst een etmaal nodig om te verwerken vanwege haar trage processor",
-          "Radiosignalen planten zich in vacuüm voort met c, en het commando en het antwoord leggen elk de afstand van ongeveer 26 miljard km af",
-          "Radiogolven worden in de interstellaire ruimte door het plasma tot de helft van c afgeremd, waardoor de reistijd verdubbelt",
-          "Door de relativistische snelheid van de sonde verdubbelt de tijdsdilatatie de signaalreistijd"
-        ],
-        "correct": 1,
-        "explain": "De signaalreistijd is afstand gedeeld door c; één lichtdag is ongeveer 26 miljard km, en de heen-en-terugreis telt twee keer die tijd. De snelheid van Voyager (circa 17 km/s) is verwaarloosbaar klein ten opzichte van c, dus relativistische effecten spelen geen rol."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-07T20:53:39.360Z"
+  "bijgewerkt": "2026-12-07T21:17:11.519Z"
 }
