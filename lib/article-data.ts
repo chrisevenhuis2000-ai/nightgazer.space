@@ -30,6 +30,21 @@ export interface ArticleData {
   kernpunten:  string[]
   kerncijfers: Kerncijfer[]
   citaat:      Citaat | null
+  /** Optionele fotogalerij (frontmatter `galerij`, JSON op één regel). */
+  galerij:     GalerijBeeld[]
+}
+
+export interface GalerijBeeld {
+  id:     string
+  titel:  string
+  /** Groot beeld (of .mp4 als `video`), pad vanaf / of NASA-URL. */
+  beeld:  string
+  /** Kleine versie voor het raster. */
+  klein:  string
+  alt:    string
+  tekst:  string
+  bron:   string
+  video?: boolean
 }
 
 export type Block =
@@ -61,7 +76,8 @@ export const CAT_COLORS: Record<string, string> = {
 }
 
 export const PROXY = 'https://cosmosnl-proxy.chrisevenhuis2000.workers.dev'
-export const IMG   = (url: string, w?: number, _h?: number) =>
+/* Eigen beelden (pad vanaf /) staan al op de site en gaan niet via de proxy. */
+export const IMG   = (url: string, w?: number, _h?: number) => url.startsWith('/') ? url :
   `${PROXY}/image-proxy?url=${encodeURIComponent(url)}${w ? `&w=${w}` : ''}`
 
 /* Kernpunten, kerncijfers en citaat staan als JSON op één frontmatterregel:
@@ -148,6 +164,10 @@ export function parseMarkdown(raw: string, slug: string): ArticleData {
     tipUrl:      /^https?:\/\//.test(fm.tipUrl || '') ? fm.tipUrl : '',
     imageAlt:    fm.imageAlt    || '',
     kernpunten:  json<unknown[]>(fm.kernpunten, []).filter((x): x is string => typeof x === 'string' && !!x.trim()).slice(0, 4),
+    galerij:     json<unknown[]>(fm.galerij, []).filter((g): g is GalerijBeeld => {
+      const x = g as Partial<GalerijBeeld>
+      return !!x && typeof x.beeld === 'string' && typeof x.titel === 'string' && typeof x.klein === 'string'
+    }).map(g => ({ ...g, alt: g.alt || g.titel, tekst: g.tekst || '', bron: /^https?:\/\//.test(g.bron || '') ? g.bron : '', id: g.id || g.titel })),
     kerncijfers: json<Partial<Kerncijfer>[]>(fm.kerncijfers, [])
       .filter(k => k && typeof k.waarde === 'string' && typeof k.label === 'string')
       .map(k => ({ waarde: k.waarde!, label: k.label!, eenheid: typeof k.eenheid === 'string' ? k.eenheid : '' }))

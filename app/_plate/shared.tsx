@@ -17,6 +17,7 @@ import {
 import { Ico } from './Instruments'
 import { Bewaar } from './Bewaar'
 import { useScrollLock } from '../components/useScrollLock'
+import { PromoBalk } from '../components/PromoBalk'
 import './plate.css'
 
 /* Uit de repo, niet van Google bij elke build: zie app/layout.tsx. */
@@ -86,6 +87,8 @@ export function plateNo(total: number, i: number) {
 }
 
 export function img(url: string, w: number) {
+  // Eigen beelden (pad vanaf /) staan al op de site; niet via de proxy.
+  if (url.startsWith('/')) return url
   return `${PROXY}/image-proxy?url=${encodeURIComponent(url)}&w=${w}`
 }
 
@@ -120,6 +123,7 @@ export function PlateHead({ total, edition, current, totalLabel = 'artikelen' }:
 
   return (
     <>
+      <PromoBalk />
       <header className="pl-head">
         <div className="pl-head__in">
           <Link href="/" className="pl-head__logo" aria-label="NightGazer — naar de homepage">

@@ -18,6 +18,7 @@
 import { Fragment, useState, useEffect, useCallback, useRef, useMemo } from 'react'
 import Link from 'next/link'
 import { Steun } from '../../components/Steun'
+import { Galerij } from './Galerij'
 import { SiteFooter } from '@/app/components/SiteFooter'
 import { LEVELS, type ReadingLevel } from '@/types'
 import { type ArticleData, type Enrichment, type Kerncijfer, PROXY, IMG, parseMarkdown } from '@/lib/article-data'
@@ -49,6 +50,7 @@ const TREFWOORD_MISSIE: [RegExp, string][] = [
   [/starship/i, 'starship'], [/artemis/i, 'artemis'], [/\bwebb\b|jwst/i, 'jwst'],
   [/perseverance/i, 'perseverance'], [/curiosity/i, 'curiosity'], [/voyager/i, 'voyager1'],
   [/europa clipper/i, 'europa-clipper'], [/\bjuice\b/i, 'juice'], [/\bsmile\b/i, 'smile'],
+  [/\broman(-telescoop| space telescope)\b|nancy grace roman/i, 'nancy-grace-roman-space-telescope'],
 ]
 
 /* ── NASA-beeld voor platen zonder eigen beeld ─────────────────────────────
@@ -373,7 +375,9 @@ export default function ArtikelPlaat({ slug, initial = null }: {
     const cijfers = hs.length ? hs[0] : Math.min(2, b.length)
     let citaat = hs.length > 2 ? hs[1] : hs.length > 1 ? hs[hs.length - 1] : Math.min(4, b.length)
     if (citaat === cijfers) citaat = b.length
-    return { cijfers, citaat }
+    // De fotogalerij vóór de eerste tussenkop: na de inleiding, voor de duiding.
+    const galerij = hs.length ? hs[0] : b.length
+    return { cijfers, citaat, galerij }
   }, [article])
 
   const developing = useMemo(() => states.filter(s => s === 'latent').length, [states])
@@ -479,6 +483,7 @@ export default function ArtikelPlaat({ slug, initial = null }: {
                 <div className="pl-prose">
                   {article.blocks.map((b, n) => (
                     <Fragment key={b.t === 'h' ? b.id : `${level}-${b.i}`}>
+                      {n === slots.galerij && article.galerij.length > 0 && <Galerij beelden={article.galerij} credit={imageCredit} />}
                       {n === slots.cijfers && article.kerncijfers.length > 0 && <Cijfers items={article.kerncijfers} />}
                       {n === slots.citaat && article.citaat && <Citaat {...article.citaat} />}
                       {b.t === 'h'
@@ -487,6 +492,7 @@ export default function ArtikelPlaat({ slug, initial = null }: {
                     </Fragment>
                   ))}
                   {slots.citaat >= article.blocks.length && article.citaat && <Citaat {...article.citaat} />}
+                  {slots.galerij >= article.blocks.length && article.galerij.length > 0 && <Galerij beelden={article.galerij} credit={imageCredit} />}
                 </div>
 
                 {failed > 0 && developing === 0 && (
