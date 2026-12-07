@@ -24,6 +24,8 @@ import Risico from './Risico'
 import Vuurbollen from './Vuurbollen'
 import Rekenlab from './Rekenlab'
 import { datumKort, datumLang, grootte, grootteTekst, ldTekst, maanafstand, naamKort, tijdKort } from './opmaak'
+import { BEELD } from './beelden'
+import Foto from './Foto'
 import './asteroiden.css'
 
 function Aftellen({ tot }: { tot: string }) {
@@ -121,11 +123,14 @@ export default function Asteroiden() {
             </div>
             <Link href="/leren/" className="pl-btn">Alle leertools</Link>
           </div>
+          <div className="as-kopraam">
           <p className="pl-hf__lede as-lede">
             Bijna elke dag schiet er een planetoïde tussen de aarde en de maan door. Meestal een rotsje zo groot als een bus,
             dat pas een paar dagen eerder is ontdekt. Hier zie je wie er deze weken langskomt, hoe groot ze zijn, hoe hun baan
             om de zon loopt, en waarom sterrenkundigen er rustig onder blijven.
           </p>
+          <Foto b={BEELD.populatie} className="as-kopfoto" verhouding="16 / 9" />
+          </div>
 
           <div className="as-instr" aria-label="Nu">
             <div className="as-instr__cel">
@@ -219,6 +224,28 @@ export default function Asteroiden() {
           )}
         </section>
 
+
+        {/* ── Hoe zien we ze? ─────────────────────────────────────────── */}
+        <section className="pl-wrap" aria-labelledby="as-zien-t">
+          <div className="pl-band">
+            <div className="pl-band__t">
+              <h2 id="as-zien-t" className="pl-h2">Hoe zien we ze?</h2>
+              <span className="pl-label">Sonde, radar of een stipje</span>
+            </div>
+          </div>
+          <p className="pl-body as-sectie-lede">
+            Bijna alle planetoïden uit de tracker hebben nog nooit iemand een foto opgeleverd. Telescopen zien ze als een
+            bewegend stipje tussen de sterren. Komt er een dichtbij, dan kan een radarschotel er echo&apos;s van opvangen. Alleen de
+            rotsen waar een sonde naartoe vloog, kennen we echt van dichtbij.
+          </p>
+          <div className="as-galerij">
+            <Foto b={BEELD.eros} verhouding="4 / 3" />
+            <Foto b={BEELD.idaMathilde} verhouding="4 / 3" />
+            <Foto b={BEELD.apophis} verhouding="4 / 3" />
+            <Foto b={BEELD.bennu} verhouding="4 / 3" />
+          </div>
+        </section>
+
         {/* ── Grote bezoekers ─────────────────────────────────────────── */}
         {data && data.groot.length > 0 && (
           <section className="pl-wrap" aria-labelledby="as-groot-t">
@@ -275,6 +302,18 @@ export default function Asteroiden() {
               met elke nieuwe waarneming vallen de meeste kansen terug naar nul.
             </p>
             <Risico lijst={data.sentry} />
+            <div className="as-verdediging">
+              <Foto b={BEELD.dart} verhouding="16 / 9" />
+              <div>
+                <span className="pl-label">En als er toch één komt?</span>
+                <h3 className="pl-h3 as-verdediging__t">Dan duwen we hem opzij</h3>
+                <p className="pl-body">
+                  In 2022 vloog NASA’s DART-sonde met 22.000 km per uur tegen Dimorphos, een maantje van 160 meter rond
+                  planetoïde Didymos. Daarna deed Dimorphos 33 minuten korter over een rondje. Het bewijs dat een flinke tik,
+                  jaren van tevoren, genoeg is om een rots langs de aarde te laten gaan. Daarom is vroeg ontdekken het belangrijkste.
+                </p>
+              </div>
+            </div>
           </section>
         )}
 
@@ -287,7 +326,7 @@ export default function Asteroiden() {
                 <span className="pl-label">De laatste {data.vuurbollen.length} gemeten inslagen in de dampkring</span>
               </div>
             </div>
-            <Vuurbollen lijst={data.vuurbollen} />
+            <Vuurbollen lijst={data.vuurbollen} foto={<Foto b={BEELD.beringzee} verhouding="4 / 3" />} />
           </section>
         )}
 
@@ -299,10 +338,14 @@ export default function Asteroiden() {
               <span className="pl-label">Grootte, snelheid en soort steen</span>
             </div>
           </div>
+          <div className="as-kopraam as-kopraam--lab">
           <p className="pl-body as-sectie-lede">
             Een planetoïde is gevaarlijk door zijn snelheid, niet door zijn gewicht. Een steen van tien meter heeft bij 19 km/s meer
-            energie dan een kernbom. Schuif en kijk hoe snel de getallen oplopen.
+            energie dan een kernbom. Schuif en kijk hoe snel de getallen oplopen. Begin bijvoorbeeld bij 50 meter ijzer:
+            zo ontstond Meteor Crater.
           </p>
+          <Foto b={BEELD.krater} verhouding="16 / 10" />
+          </div>
           <Rekenlab />
         </section>
 

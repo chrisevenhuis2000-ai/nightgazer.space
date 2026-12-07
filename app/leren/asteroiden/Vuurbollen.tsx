@@ -3,7 +3,7 @@
 // Vuurbollen: kleine planetoïden die in de dampkring opbranden of ontploffen,
 // zoals overheidssensoren ze meten (CNEOS Fireball Data).
 
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, type ReactNode } from 'react'
 import 'leaflet/dist/leaflet.css'
 import type { Vuurbol } from './types'
 import { datumKort, getal } from './opmaak'
@@ -14,7 +14,7 @@ export function ktTekst(kt: number): string {
   return `${getal(kt * 1000, 0)} ton`
 }
 
-export default function Vuurbollen({ lijst }: { lijst: Vuurbol[] }) {
+export default function Vuurbollen({ lijst, foto }: { lijst: Vuurbol[]; foto?: ReactNode }) {
   const divRef = useRef<HTMLDivElement>(null)
   const mapRef = useRef<{ remove: () => void } | null>(null)
   const metPlek = lijst.filter(v => v.lat !== null && v.lon !== null)
@@ -69,6 +69,7 @@ export default function Vuurbollen({ lijst }: { lijst: Vuurbol[] }) {
           </p>
         )}
         <p className="pl-body-s as-dim">Grotere stip = meer energie. Tik op een stip voor de details.</p>
+        {foto}
       </div>
     </div>
   )

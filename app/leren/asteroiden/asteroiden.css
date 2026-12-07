@@ -384,3 +384,37 @@
   .as-tabel--risico td:nth-child(2) { white-space: nowrap; font-size: 0.8125rem; }
 }
 .as-tabel--risico td.as-r { white-space: nowrap; }
+
+/* ── Beelden ──────────────────────────────────────────────────────────── */
+.as-foto { margin: 0; display: grid; gap: 10px; align-content: start; }
+.as-foto__beeld { width: 100%; border: 1px solid var(--pl-rule); }
+.as-foto__beeld--passend { background: #05060d; }
+.as-foto__beeld--passend > img { object-fit: contain; }
+.as-foto__bij { display: grid; gap: 4px; }
+.as-foto__bij .pl-body-s { font-size: 0.875rem; line-height: 1.5; }
+.as-foto__credit { font-size: 0.75rem; color: var(--pl-ink-3); }
+.as-kopraam { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 32px; align-items: start; margin-bottom: 26px; }
+.pl .as-kopraam .as-lede, .pl .as-kopraam .as-sectie-lede { margin: 0; }
+.as-kopraam--lab { margin-bottom: 22px; }
+.as-galerij { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.as-pas__foto { margin-bottom: 16px; }
+.as-verdediging { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 28px; align-items: center; margin-top: 36px; padding-top: 28px; border-top: 1px solid var(--pl-rule-soft); }
+.as-verdediging__t { margin: 10px 0 10px; }
+.as-breedfoto { margin-bottom: 22px; }
+.as-breedfoto .as-foto__beeld > img { object-position: center 45%; }
+.as-schaal { margin: 4px 0 6px; display: grid; gap: 6px; }
+.as-schaal svg { width: 100%; max-height: 190px; }
+.as-schaal__grond { stroke: var(--pl-rule); stroke-width: 1; }
+.as-schaal__ref { fill: var(--pl-plate-lift); stroke: var(--pl-ink-3); stroke-width: 0.8; }
+.as-schaal__rots { fill: color-mix(in srgb, var(--pl-stamp) 70%, var(--pl-plate)); stroke: var(--pl-stamp); stroke-width: 0.8; }
+.as-schaal__max { fill: none; stroke: var(--pl-stamp); stroke-width: 0.8; stroke-dasharray: 3 2.5; opacity: 0.7; }
+.as-schaal__lbl { fill: var(--pl-ink-3); font-size: 10.5px; font-family: var(--font-archivo), system-ui, sans-serif; }
+.as-schaal__lbl--rots { fill: var(--pl-stamp); }
+@media (max-width: 1080px) {
+  .as-galerij { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .as-kopraam, .as-verdediging { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+}
+@media (max-width: 640px) {
+  .as-galerij { grid-template-columns: minmax(0, 1fr); }
+  .as-breedfoto .as-foto__beeld { aspect-ratio: 16 / 9 !important; }
+}

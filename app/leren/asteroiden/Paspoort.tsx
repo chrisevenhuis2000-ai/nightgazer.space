@@ -5,6 +5,9 @@
 
 import { AE_KM, faseHoek, jd, periode, planeetPositie, positie, schijnbareMagnitude } from '@/lib/banen'
 import type { Nadering, Object_ } from './types'
+import { BEELD_VAN } from './beelden'
+import Foto from './Foto'
+import Schaal from './Schaal'
 import {
   KLASSEN, datumLang, getal, grootte, grootteMidden, grootteTekst, kmTekst, ldTekst, naamKort, tijdKort, vergelijking, zichtbaarheid,
 } from './opmaak'
@@ -40,7 +43,9 @@ export default function Paspoort({ o, n, uitleg }: { o: Object_; n: Nadering | n
         <span className="pl-num as-dim">{o.naam}</span>
       </header>
 
+      {BEELD_VAN[o.des] && <Foto b={BEELD_VAN[o.des]} className="as-pas__foto" />}
       {uitleg && <p className="pl-body as-pas__uitleg">{uitleg}</p>}
+      {g && <Schaal min={g.min} max={g.max} />}
 
       <dl className="as-pas__velden">
         {n && (
