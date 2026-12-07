@@ -6382,58 +6382,99 @@ a:hover .pl-emulsion--kleur > img { filter: none; transform: none; }
 
 .pl-licht {
   position: fixed; inset: 0; z-index: 1200;
-  background: rgba(6, 7, 16, .97);
-  display: grid; grid-template-rows: auto 1fr; padding: 10px clamp(10px, 3vw, 28px) 16px;
+  background: #05060E;
+  display: grid; grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 10px; padding: 10px clamp(10px, 2.4vw, 24px) 12px;
+  color: var(--pl-ink);
 }
 @media (prefers-reduced-motion: no-preference) {
   .pl-licht { animation: pl-licht-in 220ms var(--pl-ease) both; }
-  .pl-licht__media img { transition: transform 180ms var(--pl-ease-o); }
-  .pl-licht__media[data-sleep="1"] img { transition: none; }
-  .pl-licht__fig figcaption, .pl-licht__hint { transition: opacity 200ms var(--pl-ease); }
+  .pl-licht__kaart, .pl-licht__hint { transition: opacity 220ms var(--pl-ease); }
 }
 @keyframes pl-licht-in { from { opacity: 0; } to { opacity: 1; } }
-.pl-licht__balk { display: flex; justify-content: space-between; align-items: center; gap: 12px; color: var(--pl-ink-2); min-height: var(--pl-tap); }
-.pl-licht__knoppen { display: flex; align-items: center; gap: 8px; }
-.pl-licht__zoom { min-width: 4.2ch; text-align: center; font-size: 13px; color: var(--pl-ink-2); }
+
+.pl-licht__balk { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: var(--pl-tap); }
+.pl-licht__kop { display: flex; align-items: baseline; gap: 14px; min-width: 0; }
+.pl-licht__kop .pl-num { color: var(--pl-stamp); font-size: 13px; flex: none; }
+.pl-licht__kop strong { font-size: 17px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pl-licht__knoppen { display: flex; align-items: center; gap: 8px; flex: none; }
 .pl-licht__knop, .pl-licht__pijl {
   min-width: var(--pl-tap); min-height: var(--pl-tap); cursor: pointer;
   background: var(--pl-plate); color: var(--pl-ink);
-  border: 1px solid var(--pl-rule); border-radius: 50%; font-size: 20px; line-height: 1;
+  border: 1px solid var(--pl-rule); border-radius: 50%; font-size: 18px; line-height: 1;
 }
-.pl-licht__knop--tekst { border-radius: 22px; padding: 0 14px; font-size: 13px; letter-spacing: .06em; }
+.pl-licht__knop[aria-pressed="true"] { border-color: var(--pl-act); color: var(--pl-act); }
+.pl-licht__knop--tekst { border-radius: 22px; padding: 0 16px; font-size: 13px; letter-spacing: .06em; }
 .pl-licht__knop:disabled { opacity: .35; cursor: default; }
 .pl-licht__knop:not(:disabled):hover, .pl-licht__pijl:hover { border-color: var(--pl-act); }
-.pl-licht__knop:focus-visible, .pl-licht__pijl:focus-visible { outline: 2px solid var(--pl-act); outline-offset: 2px; }
-.pl-licht__fig { margin: 0; min-height: 0; display: grid; grid-template-rows: 1fr auto auto; gap: 12px; max-width: 1400px; width: 100%; justify-self: center; }
-.pl-licht__media {
-  position: relative; min-height: 0; overflow: hidden;
-  touch-action: none; user-select: none; -webkit-user-select: none; cursor: zoom-in;
+.pl-licht__knop:focus-visible, .pl-licht__pijl:focus-visible,
+.pl-licht__strip button:focus-visible { outline: 2px solid var(--pl-act); outline-offset: 2px; }
+
+/* Midden: beeld met (op brede schermen) uitleg ernaast. */
+.pl-licht__midden { min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.pl-licht__midden[data-info="1"] { grid-template-columns: minmax(0, 1fr) minmax(260px, 340px); }
+.pl-licht__media { position: relative; min-height: 0; border-radius: 6px; overflow: hidden; background: #000; }
+.pl-licht__osdvak, .pl-licht__video { position: absolute; inset: 0; }
+.pl-licht__osdvak[hidden] { display: none; }
+.pl-licht__osd { position: absolute; inset: 0; cursor: zoom-in; touch-action: none; }
+.pl-licht__kaartvak { width: 100%; height: 100%; }
+.pl-licht__laden[hidden] { display: none; }
+.pl-licht__osd[data-zoom="1"] { cursor: grab; }
+.pl-licht__osd[data-zoom="1"]:active { cursor: grabbing; }
+.pl-licht__osd:focus-visible { outline: 2px solid var(--pl-act); outline-offset: -2px; }
+.pl-licht__media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.pl-licht__laden { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); color: var(--pl-ink-2); }
+.pl-licht__kaart {
+  position: absolute; right: 12px; bottom: 12px; width: 168px; height: 112px;
+  border: 1px solid var(--pl-rule); border-radius: 4px; background: rgba(5, 6, 14, .85);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, .5);
+  opacity: 0; pointer-events: none;
 }
-.pl-licht__media[data-zoom="1"] { cursor: grab; }
-.pl-licht__media[data-zoom="1"][data-sleep="1"] { cursor: grabbing; }
-.pl-licht__media img, .pl-licht__media video {
-  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block;
-  transform-origin: 50% 50%; will-change: transform;
+.pl-licht__kaart[data-aan="1"] { opacity: 1; pointer-events: auto; }
+.pl-licht__kaart .displayregion { border: 2px solid var(--pl-act) !important; }
+
+.pl-licht__info {
+  min-height: 0; overflow-y: auto; padding: 4px 4px 4px 0;
+  color: var(--pl-ink-2); font-size: 15px; line-height: 1.6;
 }
-.pl-licht__media video { touch-action: auto; cursor: auto; }
-.pl-licht__fig figcaption {
-  display: grid; gap: 6px; max-width: 72ch; justify-self: center;
-  color: var(--pl-ink-2); font-size: 15px; line-height: 1.55;
-}
-.pl-licht__fig figcaption strong { color: var(--pl-ink); font-size: 17px; }
-.pl-licht__fig [data-weg="1"] { opacity: 0; pointer-events: none; }
-.pl-licht__hint { margin: 0; justify-self: center; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--pl-ink-3); }
+.pl-licht__info p { margin: 0 0 12px; }
 .pl-licht__bron { font-size: 13px; color: var(--pl-ink-3); }
 .pl-licht__bron a { color: var(--pl-act); text-decoration: underline; text-underline-offset: 3px; }
-.pl-licht__pijl { position: absolute; top: 45%; font-size: 26px; }
-.pl-licht__pijl--l { left: clamp(6px, 2vw, 20px); }
-.pl-licht__pijl--r { right: clamp(6px, 2vw, 20px); }
-@media (hover: none) { .pl-licht__media { cursor: auto; } }
-@media (max-width: 640px) {
-  .pl-licht__pijl { top: auto; bottom: 14px; }
-  .pl-licht { padding-bottom: 70px; }
-  .pl-licht__fig figcaption { font-size: 14px; max-height: 30vh; overflow-y: auto; }
+
+/* Onder: zoombalk en filmstrip. */
+.pl-licht__onder { display: grid; justify-items: center; gap: 8px; min-width: 0; }
+.pl-licht__zoombalk {
+  display: flex; align-items: center; gap: 10px; padding: 6px 8px;
+  background: var(--pl-plate); border: 1px solid var(--pl-rule); border-radius: 30px;
+}
+.pl-licht__zoombalk .pl-licht__knop { min-width: 38px; min-height: 38px; background: var(--pl-plate-2); }
+.pl-licht__zoombalk input[type="range"] { width: clamp(110px, 22vw, 240px); accent-color: var(--pl-act); }
+.pl-licht__zoom { min-width: 4.6ch; text-align: right; font-size: 13px; color: var(--pl-ink-2); }
+.pl-licht__hint { margin: 0; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--pl-ink-3); }
+.pl-licht__strip {
+  list-style: none; margin: 0; padding: 2px; display: flex; gap: 8px;
+  max-width: 100%; overflow-x: auto; scrollbar-width: thin;
+}
+.pl-licht__strip button {
+  display: block; width: 72px; height: 46px; padding: 0; cursor: pointer;
+  border: 1px solid var(--pl-rule); border-radius: 4px; overflow: hidden; background: #000; opacity: .55;
+}
+.pl-licht__strip button[aria-current="true"] { opacity: 1; border-color: var(--pl-act); box-shadow: 0 0 0 1px var(--pl-act); }
+.pl-licht__strip button:hover { opacity: 1; }
+.pl-licht__strip img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+.pl-licht__pijl { position: absolute; top: 46%; font-size: 26px; z-index: 2; }
+.pl-licht__pijl--l { left: clamp(14px, 2.4vw, 32px); }
+.pl-licht__pijl--r { right: clamp(14px, 2.4vw, 32px); }
+.pl-licht__midden[data-info="1"] ~ .pl-licht__pijl--r { right: calc(clamp(260px, 24vw, 340px) + 52px); }
+
+@media (max-width: 860px) {
+  .pl-licht__midden[data-info="1"] { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; }
+  .pl-licht__info { max-height: 24vh; font-size: 14px; }
+  .pl-licht__pijl { display: none; }
+  .pl-licht__kaart { width: 120px; height: 80px; right: 8px; bottom: 8px; }
   .pl-licht__zoom { display: none; }
+  .pl-licht__kop strong { font-size: 15px; }
 }
 
 /* Een beeld dat in de BeeldSpeler opent (artikelkop). */

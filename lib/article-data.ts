@@ -41,8 +41,8 @@ export interface GalerijBeeld {
   beeld:  string
   /** Kleine versie voor het raster. */
   klein:  string
-  /** Optioneel groter bestand, laadt pas bij inzoomen. */
-  zoom?:  string
+  /** Optioneel: Deep Zoom-tegels (.dzi) voor scherp inzoomen in de BeeldSpeler. */
+  dzi?:   string
   alt:    string
   tekst:  string
   bron:   string

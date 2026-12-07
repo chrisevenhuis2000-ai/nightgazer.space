@@ -1,25 +1,28 @@
 'use client'
 
 /* BeeldSpeler — de vaste beeldspeler (lichtbak) van NightGazer.
-   Eén component voor elk beeld dat je groot wilt kunnen bekijken: een
-   artikelbeeld, een galerij, later ook missie- of gidsbeelden.
 
-   Inzoomen: scrollwiel/trackpad, knijpen (twee vingers), dubbelklik of
-   dubbeltik, de knoppen − en +, of de toetsen + − 0. Ingezoomd sleep je het
-   beeld rond. Niet ingezoomd: vegen of ← → bladert, Esc sluit.
-   Heeft een beeld een `zoom`-versie (groter bestand), dan laadt die pas
-   als je inzoomt, zodat de eerste weergave snel blijft. */
+   Draait op OpenSeadragon, dezelfde techniek die NASA/STScI gebruiken voor
+   hun zoombare beelden. Heeft een beeld een `dzi` (Deep Zoom-tegels, zie
+   public/beeld/roman/dz/), dan zoom je tot op de volle resolutie van het
+   origineel en laden alleen de tegels die je ziet. Zonder `dzi` opent het
+   gewone beeld in dezelfde speler.
 
-import { useCallback, useEffect, useRef, useState } from 'react'
+   Bediening: klik of tik = inzoomen op dat punt (Shift-klik = uit),
+   scrollen/knijpen, slepen, zoomschuif onderaan, minikaart rechtsonder,
+   filmstrip om te bladeren, ← → en Esc. De bibliotheek laadt pas als
+   iemand de speler opent. */
+
+import { useCallback, useEffect, useId, useRef, useState } from 'react'
 import { useScrollLock } from './useScrollLock'
 
 export interface SpelerBeeld {
-  /** Weergavebeeld (of .mp4 als `video`). */
+  /** Gewoon beeld (of .mp4 als `video`). */
   src: string
-  /** Optioneel groter bestand voor inzoomen. */
-  zoom?: string
-  /** Stilstaand beeld voor een video. */
-  poster?: string
+  /** Deep Zoom-beschrijving (.dzi) voor scherp inzoomen. */
+  dzi?: string
+  /** Klein beeld voor de filmstrip en als poster van een video. */
+  klein?: string
   alt: string
   titel?: string
   tekst?: string
@@ -29,11 +32,8 @@ export interface SpelerBeeld {
   video?: boolean
 }
 
-const MIN = 1
-const MAX = 4
-const STAP = 1.6
-
-type Punt = { x: number; y: number }
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+type OSDViewer = any
 
 export function BeeldSpeler({ beelden, index, onIndex, onSluit }: {
   beelden: SpelerBeeld[]
@@ -44,146 +44,118 @@ export function BeeldSpeler({ beelden, index, onIndex, onSluit }: {
   useScrollLock(true)
   const b = beelden[index]
   const meer = beelden.length > 1
+  const kaartId = `pl-kaart-${useId().replace(/[^a-z0-9]/gi, '')}`
 
   const vlak = useRef<HTMLDivElement>(null)
+  const viewer = useRef<OSDViewer>(null)
   const sluitKnop = useRef<HTMLButtonElement>(null)
-  const [s, setS] = useState(1)
-  const [t, setT] = useState<Punt>({ x: 0, y: 0 })
-  const [slepen, setSlepen] = useState(false)
-  const [scherp, setScherp] = useState(false) // zoom-versie geladen
-  const stand = useRef({ s: 1, t: { x: 0, y: 0 } })
-  stand.current = { s, t }
+  const [zoom, setZoom] = useState(1)       // t.o.v. heel beeld
+  const [maxZoom, setMaxZoom] = useState(4)
+  const [laden, setLaden] = useState(true)
+  const [info, setInfo] = useState(true)
 
-  // Nieuw beeld: terug naar heel.
-  useEffect(() => { setS(1); setT({ x: 0, y: 0 }); setScherp(false) }, [index])
+  const volgende = useCallback((d: number) => {
+    if (meer) onIndex((index + d + beelden.length) % beelden.length)
+  }, [meer, index, beelden.length, onIndex])
+  // De OSD-handlers worden één keer gezet; via deze ref zien ze altijd de actuele functie.
+  const volgendeRef = useRef(volgende)
+  volgendeRef.current = volgende
 
-  // Het grotere bestand pas laden bij inzoomen, en pas tonen als het binnen is.
+  // Speler één keer opbouwen; de bibliotheek laadt pas bij openen.
   useEffect(() => {
-    if (s <= 1.3 || scherp || !b?.zoom || b.video) return
-    const img = new Image()
-    img.onload = () => setScherp(true)
-    img.src = b.zoom
-    return () => { img.onload = null }
-  }, [s, scherp, b])
+    let weg = false
+    import('openseadragon').then(({ default: OSD }) => {
+      if (weg || !vlak.current) return
+      const v = OSD({
+        element: vlak.current,
+        prefixUrl: '',
+        showNavigationControl: false,
+        showNavigator: true,
+        navigatorId: kaartId,
+        navigatorAutoFade: false,
+        drawer: 'canvas',
+        crossOriginPolicy: false,
+        visibilityRatio: 1,
+        constrainDuringPan: true,
+        minZoomImageRatio: 1,
+        maxZoomPixelRatio: 2,
+        zoomPerClick: 2.2,
+        zoomPerScroll: 1.25,
+        animationTime: 0.45,
+        springStiffness: 9,
+        gestureSettingsMouse: { clickToZoom: true, dblClickToZoom: false, flickEnabled: true },
+        gestureSettingsTouch: { clickToZoom: true, dblClickToZoom: false, pinchToZoom: true, flickEnabled: true },
+        gestureSettingsPen: { clickToZoom: true },
+      })
+      const meet = () => {
+        const vp = v.viewport
+        if (!vp) return
+        const thuis = vp.getHomeZoom()
+        setZoom(vp.getZoom(true) / thuis)
+        setMaxZoom(Math.max(1.5, vp.getMaxZoom() / thuis))
+      }
+      v.addHandler('animation', meet)
+      v.addHandler('animation-finish', meet)
+      v.addHandler('open', () => { setLaden(false); meet() })
+      v.addHandler('open-failed', () => setLaden(false))
 
-  /** Begrens zodat het beeld het vlak niet uit kan schuiven. */
-  const klem = useCallback((ns: number, nt: Punt): [number, Punt] => {
-    const el = vlak.current
-    const z = Math.min(MAX, Math.max(MIN, ns))
-    if (!el || z === 1) return [z, { x: 0, y: 0 }]
-    const mx = (z - 1) * el.clientWidth / 2
-    const my = (z - 1) * el.clientHeight / 2
-    return [z, { x: Math.max(-mx, Math.min(mx, nt.x)), y: Math.max(-my, Math.min(my, nt.y)) }]
+      // Vegen op heel beeld = bladeren.
+      let dx = 0
+      v.addHandler('canvas-press', () => { dx = 0 })
+      v.addHandler('canvas-drag', (e: { delta: { x: number } }) => { dx += e.delta.x })
+      v.addHandler('canvas-release', () => {
+        const vp = v.viewport
+        if (vp && vp.getZoom() / vp.getHomeZoom() < 1.02 && Math.abs(dx) > 70) volgendeRef.current(dx < 0 ? 1 : -1)
+        dx = 0
+      })
+      viewer.current = v
+      openBeeld(v, beelden[index])
+    })
+    return () => { weg = true; viewer.current?.destroy(); viewer.current = null }
+    // Eén keer per openen; bladeren gaat via het effect hieronder.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
-  /** Zoom rond punt p (schermcoördinaten); zonder p rond het midden. */
-  const zoomNaar = useCallback((ns: number, p?: Punt) => {
-    const el = vlak.current
-    const { s: os, t: ot } = stand.current
-    let c = { x: 0, y: 0 }
-    if (el && p) {
-      const r = el.getBoundingClientRect()
-      c = { x: p.x - r.left - r.width / 2, y: p.y - r.top - r.height / 2 }
-    }
-    const z = Math.min(MAX, Math.max(MIN, ns))
-    const f = z / os
-    const [ks, kt] = klem(z, { x: c.x - (c.x - ot.x) * f, y: c.y - (c.y - ot.y) * f })
-    setS(ks); setT(kt)
-  }, [klem])
+  // Bladeren: ander beeld in dezelfde speler.
+  const eerste = useRef(true)
+  useEffect(() => {
+    if (eerste.current) { eerste.current = false; return }
+    setZoom(1)
+    if (viewer.current && !b?.video) { setLaden(true); openBeeld(viewer.current, b) }
+  }, [b])
 
-  const volgende = useCallback((d: number) => { if (meer) onIndex((index + d + beelden.length) % beelden.length) }, [meer, index, beelden.length, onIndex])
+  // Op smalle schermen start de uitleg dicht: het beeld gaat voor.
+  useEffect(() => { if (window.matchMedia('(max-width: 860px)').matches) setInfo(false) }, [])
 
-  // Toetsen. Focus bij openen op Sluiten.
+  // Huidig beeld in de filmstrip in zicht houden.
+  const strip = useRef<HTMLOListElement>(null)
+  useEffect(() => {
+    strip.current?.children[index]?.scrollIntoView({ block: 'nearest', inline: 'center' })
+  }, [index])
+
+  // Toetsen: Esc sluit, ← → bladert (ingezoomd schuiven de pijltjes het beeld).
   useEffect(() => { sluitKnop.current?.focus() }, [])
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onSluit()
-      else if (e.key === '+' || e.key === '=') zoomNaar(stand.current.s * STAP)
-      else if (e.key === '-' || e.key === '_') zoomNaar(stand.current.s / STAP)
-      else if (e.key === '0') zoomNaar(1)
-      else if (stand.current.s > 1) return
+      else if (zoom > 1.02 && !b?.video) return
       else if (e.key === 'ArrowRight') volgende(1)
       else if (e.key === 'ArrowLeft') volgende(-1)
     }
     document.addEventListener('keydown', onKey)
     return () => document.removeEventListener('keydown', onKey)
-  }, [onSluit, zoomNaar, volgende])
+  }, [onSluit, volgende, zoom, b?.video])
 
-  // Scrollwiel / trackpad-knijp (ctrlKey). Niet-passief, anders scrolt de pagina.
-  useEffect(() => {
-    const el = vlak.current
-    if (!el || b?.video) return
-    const onWheel = (e: WheelEvent) => {
-      e.preventDefault()
-      const k = e.ctrlKey ? 0.01 : 0.002
-      zoomNaar(stand.current.s * Math.exp(-e.deltaY * k), { x: e.clientX, y: e.clientY })
-    }
-    el.addEventListener('wheel', onWheel, { passive: false })
-    return () => el.removeEventListener('wheel', onWheel)
-  }, [zoomNaar, b?.video])
-
-  // Aanwijzers: één = slepen (ingezoomd) of vegen (heel), twee = knijpen.
-  const wijzers = useRef(new Map<number, Punt>())
-  const gebaar = useRef<{ start: Punt; t: Punt; s: number; afstand: number; midden: Punt } | null>(null)
-  const laatsteTik = useRef(0)
-
-  const opnieuw = () => {
-    const ps = [...wijzers.current.values()]
-    const midden = ps.length === 2 ? { x: (ps[0].x + ps[1].x) / 2, y: (ps[0].y + ps[1].y) / 2 } : ps[0]
-    const afstand = ps.length === 2 ? Math.hypot(ps[0].x - ps[1].x, ps[0].y - ps[1].y) : 0
-    gebaar.current = midden ? { start: midden, t: stand.current.t, s: stand.current.s, afstand, midden } : null
+  const zoomNaar = (z: number) => {
+    const vp = viewer.current?.viewport
+    if (!vp) return
+    vp.zoomTo(vp.getHomeZoom() * Math.min(maxZoom, Math.max(1, z)))
   }
-
-  const onDown = (e: React.PointerEvent) => {
-    if (b?.video || (e.pointerType === 'mouse' && e.button !== 0)) return
-    e.currentTarget.setPointerCapture(e.pointerId)
-    wijzers.current.set(e.pointerId, { x: e.clientX, y: e.clientY })
-    opnieuw()
-    setSlepen(true)
-  }
-
-  const onMove = (e: React.PointerEvent) => {
-    if (!wijzers.current.has(e.pointerId) || !gebaar.current) return
-    wijzers.current.set(e.pointerId, { x: e.clientX, y: e.clientY })
-    const g = gebaar.current
-    const ps = [...wijzers.current.values()]
-    if (ps.length === 2 && g.afstand) {
-      const afstand = Math.hypot(ps[0].x - ps[1].x, ps[0].y - ps[1].y)
-      const midden = { x: (ps[0].x + ps[1].x) / 2, y: (ps[0].y + ps[1].y) / 2 }
-      stand.current = { s: g.s, t: g.t }
-      zoomNaar(g.s * afstand / g.afstand, midden)
-    } else if (ps.length === 1 && stand.current.s > 1) {
-      const [ks, kt] = klem(stand.current.s, { x: g.t.x + ps[0].x - g.start.x, y: g.t.y + ps[0].y - g.start.y })
-      setS(ks); setT(kt)
-    }
-  }
-
-  const onUp = (e: React.PointerEvent) => {
-    if (!wijzers.current.has(e.pointerId)) return
-    const g = gebaar.current
-    const eenVinger = wijzers.current.size === 1
-    wijzers.current.delete(e.pointerId)
-    if (wijzers.current.size) { opnieuw(); return }
-    setSlepen(false)
-    gebaar.current = null
-    if (!g || !eenVinger) return
-    const dx = e.clientX - g.start.x
-    const dy = e.clientY - g.start.y
-    const tik = Math.abs(dx) < 8 && Math.abs(dy) < 8
-    if (tik) {
-      const nu = Date.now()
-      if (nu - laatsteTik.current < 320) {
-        laatsteTik.current = 0
-        zoomNaar(stand.current.s > 1 ? 1 : 2.5, { x: e.clientX, y: e.clientY })
-      } else laatsteTik.current = nu
-    } else if (stand.current.s === 1 && Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) {
-      volgende(dx < 0 ? 1 : -1)
-    }
-  }
+  // Schuif: logaritmisch, zodat elk stukje schuif even veel zoom geeft.
+  const schuif = Math.round(100 * Math.log(zoom) / Math.log(maxZoom))
 
   if (!b) return null
-  const ingezoomd = s > 1
-  const src = scherp && b.zoom ? b.zoom : b.src
+  const ingezoomd = zoom > 1.02
 
   return (
     <div
@@ -193,54 +165,80 @@ export function BeeldSpeler({ beelden, index, onIndex, onSluit }: {
       aria-label={`${b.titel || b.alt}${meer ? `, beeld ${index + 1} van ${beelden.length}` : ''}`}
     >
       <div className="pl-licht__balk">
-        <span className="pl-num">{meer ? `${index + 1} / ${beelden.length}` : ''}</span>
+        <div className="pl-licht__kop">
+          {meer && <span className="pl-num">{index + 1} / {beelden.length}</span>}
+          {b.titel && <strong>{b.titel}</strong>}
+        </div>
         <div className="pl-licht__knoppen">
-          {!b.video && (
-            <>
-              <button type="button" className="pl-licht__knop" onClick={() => zoomNaar(s / STAP)} disabled={!ingezoomd} aria-label="Uitzoomen">−</button>
-              <span className="pl-num pl-licht__zoom" aria-live="polite">{Math.round(s * 100)}%</span>
-              <button type="button" className="pl-licht__knop" onClick={() => zoomNaar(s * STAP)} disabled={s >= MAX} aria-label="Inzoomen">+</button>
-              <button type="button" className="pl-licht__knop pl-licht__knop--tekst" onClick={() => zoomNaar(1)} disabled={!ingezoomd} aria-label="Heel beeld">Heel</button>
-            </>
+          {(b.tekst || b.credit) && (
+            <button type="button" className="pl-licht__knop" aria-pressed={info} onClick={() => setInfo(i => !i)} aria-label={info ? 'Uitleg verbergen' : 'Uitleg tonen'}>i</button>
           )}
           <button ref={sluitKnop} type="button" className="pl-licht__knop" onClick={onSluit} aria-label="Sluiten">✕</button>
         </div>
       </div>
 
-      <figure className="pl-licht__fig">
-        <div
-          ref={vlak}
-          className="pl-licht__media"
-          data-zoom={ingezoomd ? '1' : '0'}
-          data-sleep={slepen ? '1' : '0'}
-          onPointerDown={onDown}
-          onPointerMove={onMove}
-          onPointerUp={onUp}
-          onPointerCancel={onUp}
-        >
-          {b.video
-            ? <video key={b.src} src={b.src} poster={b.poster} autoPlay muted loop playsInline controls aria-label={b.alt} />
-            : <img
-                key={b.src}
-                src={src}
-                alt={b.alt}
-                draggable={false}
-                style={{ transform: `translate3d(${t.x}px, ${t.y}px, 0) scale(${s})` }}
-              />}
+      <div className="pl-licht__midden" data-info={info && (b.tekst || b.credit) ? '1' : '0'}>
+        <div className="pl-licht__media">
+          {/* Vaste volgorde van kinderen: OpenSeadragon past de DOM in de
+              speler- en kaartvakken zelf aan, React mag daar niets tussen
+              voegen of verplaatsen. */}
+          <div className="pl-licht__video">
+            {b.video && <video key={b.src} src={b.src} poster={b.klein} autoPlay muted loop playsInline controls aria-label={b.alt} />}
+          </div>
+          <div className="pl-licht__osdvak" hidden={!!b.video}>
+            <div
+              ref={vlak}
+              className="pl-licht__osd"
+              role="img"
+              aria-label={`${b.alt}. Klik om in te zoomen.`}
+              data-zoom={ingezoomd ? '1' : '0'}
+            />
+          </div>
+          <span className="pl-licht__laden pl-label" hidden={!!b.video || !laden}>Beeld laden…</span>
+          <div className="pl-licht__kaart" data-aan={ingezoomd && !b.video ? '1' : '0'} aria-hidden="true">
+            <div id={kaartId} className="pl-licht__kaartvak" />
+          </div>
         </div>
-        {(b.titel || b.tekst || b.credit) && (
-          <figcaption data-weg={ingezoomd ? '1' : '0'}>
-            {b.titel && <strong>{b.titel}</strong>}
-            {b.tekst && <span>{b.tekst}</span>}
-            <span className="pl-licht__bron">
+
+        {(b.tekst || b.credit) && (
+          <aside className="pl-licht__info" hidden={!info}>
+            {b.tekst && <p>{b.tekst}</p>}
+            <p className="pl-licht__bron">
               {b.credit && <>Beeld · {b.credit}</>}
               {b.bron && <> · <a href={b.bron} target="_blank" rel="noopener noreferrer">{b.bronLabel || 'Bron'}</a></>}
-              {!b.video && <> · <a href={b.zoom || b.src} target="_blank" rel="noopener">Open los beeld</a></>}
-            </span>
-          </figcaption>
+            </p>
+          </aside>
         )}
-        {!b.video && <p className="pl-licht__hint" data-weg={ingezoomd ? '1' : '0'}>Knijp, scroll of dubbeltik om in te zoomen</p>}
-      </figure>
+      </div>
+
+      <div className="pl-licht__onder">
+        {!b.video && (
+          <div className="pl-licht__zoombalk" role="group" aria-label="Zoom">
+            <button type="button" className="pl-licht__knop" onClick={() => zoomNaar(zoom / 2)} disabled={!ingezoomd} aria-label="Uitzoomen">−</button>
+            <input
+              type="range" min={0} max={100} step={1} value={Math.max(0, Math.min(100, schuif))}
+              onChange={e => zoomNaar(Math.exp(Number(e.target.value) / 100 * Math.log(maxZoom)))}
+              aria-label="Zoomniveau" aria-valuetext={`${Math.round(zoom * 100)} procent`}
+            />
+            <button type="button" className="pl-licht__knop" onClick={() => zoomNaar(zoom * 2)} disabled={zoom >= maxZoom - 0.01} aria-label="Inzoomen">+</button>
+            <span className="pl-num pl-licht__zoom" aria-hidden="true">{Math.round(zoom * 100)}%</span>
+            <button type="button" className="pl-licht__knop pl-licht__knop--tekst" onClick={() => viewer.current?.viewport.goHome()} disabled={!ingezoomd}>Heel</button>
+          </div>
+        )}
+        {!b.video && !ingezoomd && <p className="pl-licht__hint">Klik of tik op het beeld om in te zoomen</p>}
+
+        {meer && (
+          <ol ref={strip} className="pl-licht__strip" aria-label="Alle beelden">
+            {beelden.map((x, i) => (
+              <li key={x.src}>
+                <button type="button" aria-current={i === index ? 'true' : undefined} onClick={() => onIndex(i)} aria-label={x.titel || x.alt}>
+                  <img src={x.klein || x.src} alt="" loading="lazy" />
+                </button>
+              </li>
+            ))}
+          </ol>
+        )}
+      </div>
 
       {meer && !ingezoomd && (
         <>
@@ -250,4 +248,10 @@ export function BeeldSpeler({ beelden, index, onIndex, onSluit }: {
       )}
     </div>
   )
+}
+
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+function openBeeld(v: any, b?: SpelerBeeld) {
+  if (!b || b.video) return
+  v.open(b.dzi ? b.dzi : { type: 'image', url: b.src, buildPyramid: false })
 }
