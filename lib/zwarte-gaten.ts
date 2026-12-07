@@ -290,9 +290,11 @@ export type Beeld = {
   pagina: string
   /** Verhouding breedte/hoogte van het beeld zelf. */
   ratio: number
+  /** Niet elk NASA-beeld heeft een ~medium-versie; dan het origineel. */
+  maat?: 'medium' | 'orig'
 }
-const asset = (id: string) => `https://images-assets.nasa.gov/image/${id}/${id}~medium.jpg`
-export const beeldUrl = (b: Beeld) => asset(b.id)
+const asset = (id: string, maat = 'medium') => `https://images-assets.nasa.gov/image/${id}/${id}~${maat}.jpg`
+export const beeldUrl = (b: Beeld) => asset(b.id, b.maat)
 
 export const BEELDEN: Record<string, Beeld> = {
   straalstroom: {
@@ -302,7 +304,7 @@ export const BEELDEN: Record<string, Beeld> = {
     credit: 'NASA/JPL-Caltech', pagina: 'https://photojournal.jpl.nasa.gov/catalog/PIA22085',
   },
   lens: {
-    id: 'GSFC_20171208_Archive_e000791', soort: 'Waarneming', ratio: 640 / 631,
+    id: 'GSFC_20171208_Archive_e000791', soort: 'Waarneming', ratio: 640 / 631, maat: 'orig',
     alt: 'Hubble-foto van een groep sterrenstelsels met twee heldere stelsels en gebogen lichtbogen die samen een lachend gezicht vormen.',
     bij: 'Zwaartekracht als lens, echt gefotografeerd. De bogen in deze “lachende” cluster SDSS J1038+4849 zijn verre sterrenstelsels waarvan het licht om de cluster heen buigt.',
     credit: 'ESA/Hubble & NASA', pagina: 'https://images.nasa.gov/details/GSFC_20171208_Archive_e000791',
@@ -326,7 +328,7 @@ export const BEELDEN: Record<string, Beeld> = {
     credit: 'NASA/JPL-Caltech', pagina: 'https://photojournal.jpl.nasa.gov/catalog/PIA19334',
   },
   ligo: {
-    id: 'PIA24129', soort: 'Waarneming', ratio: 1200 / 400,
+    id: 'PIA24129', soort: 'Waarneming', ratio: 1200 / 400, maat: 'orig',
     alt: 'Drie satellietbeelden van zwaartekrachtgolfdetectoren met twee lange armen in een rechte hoek.',
     bij: 'De detectoren vanuit de ruimte: LIGO bij Livingston en Hanford (VS) en Virgo bij Pisa. Elke arm is kilometers lang; een golf rekt hem minder op dan de breedte van een proton.',
     credit: 'NASA/METI/AIST/Japan Space Systems, ASTER Science Team', pagina: 'https://photojournal.jpl.nasa.gov/catalog/PIA24129',
