@@ -125,7 +125,7 @@ const wacht = ms => new Promise(r => setTimeout(r, ms))
 
 async function haal(pad, poging = 0) {
   const res = await fetch(API + pad, { headers: { 'User-Agent': 'nightgazer-asteroiden/1.0' } })
-  if (res.status === 503 && poging < 3) { await wacht(2000 * (poging + 1)); return haal(pad, poging + 1) }
+  if ([403, 429, 503].includes(res.status) && poging < 3) { await wacht(5000 * (poging + 1)); return haal(pad, poging + 1) }
   if (!res.ok) throw new Error(`${pad}: HTTP ${res.status}`)
   return res.json()
 }
@@ -141,23 +141,9 @@ export async function bouw(haalJson, nu = new Date()) {
   const cad = rijen(await haalJson(`/cad.api?dist-max=0.05&date-min=${dag(nu, -7)}&date-max=${dag(nu, 42)}&sort=date&diameter=true&fullname=true&neo=true`))
   const naderingen = cad.map(nadering).filter(n => n.tijd && n.au !== null)
 
-  // 2. De grote bezoekers van de komende tien jaar (H ≤ 22, dus vanaf ~140 m) binnen 0,05 AE.
-  const groot = rijen(await haalJson(`/cad.api?dist-max=0.05&h-max=22&date-min=${dag(nu, 0)}&date-max=${dag(nu, 3653)}&sort=date&diameter=true&fullname=true&neo=true`))
-    .map(nadering).filter(n => n.tijd)
-
-  // 3. Baan en kenmerken per object (één SBDB-vraag per uniek object).
-  const nodig = new Map()
-  for (const n of [...naderingen, ...groot]) nodig.set(n.des, null)
-  for (const b of BEKEND) nodig.set(b.sstr, null)
-  const objecten = {}
-  for (const des of nodig.keys()) {
-    try {
-      const o = sbdbObject(await haalJson(`/sbdb.api?sstr=${encodeURIComponent(des)}&phys-par=true`))
-      if (o) objecten[des] = o
-    } catch (e) {
-      console.warn(`SBDB ${des}: ${e.message}`)
-    }
-  }
+  // 2. De grote bezoekers van de komende tien jaar (H ≤ 22, dus vanaf ~140 m) binnen 0,02 AE (≈ 7,8 maanafstanden).
+  const groot = rijen(await haalJson(`/cad.api?dist-max=0.02&h-max=22&date-min=${dag(nu, 0)}&date-max=${dag(nu, 3653)}&sort=date&diameter=true&fullname=true&neo=true`))
+    .map(nadering).filter(n => n.tijd).slice(0, 40)
 
   // 4. Sentry: de objecten met de hoogste (nog altijd kleine) kans, gesorteerd op Palermo-schaal.
   let sentry = []
@@ -171,6 +157,20 @@ export async function bouw(haalJson, nu = new Date()) {
   try {
     vuurbollen = rijen(await haalJson('/fireball.api?limit=30')).map(vuurbol).filter(v => v.tijd)
   } catch (e) { console.warn(`Vuurbollen: ${e.message}`) }
+
+  // 3. Baan en kenmerken per object (één SBDB-vraag per uniek object).
+  const nodig = new Map()
+  for (const n of [...naderingen, ...groot]) nodig.set(n.des, null)
+  for (const b of BEKEND) nodig.set(b.sstr, null)
+  const objecten = {}
+  for (const des of nodig.keys()) {
+    try {
+      const o = sbdbObject(await haalJson(`/sbdb.api?sstr=${encodeURIComponent(des)}&phys-par=true&full-prec=true`))
+      if (o) objecten[des] = o
+    } catch (e) {
+      console.warn(`SBDB ${des}: ${e.message}`)
+    }
+  }
 
   return {
     bijgewerkt: nu.toISOString(),
@@ -189,7 +189,7 @@ export async function bouw(haalJson, nu = new Date()) {
 const isMain = import.meta.url === `file://${process.argv[1]}`
 if (isMain) {
   const nu = process.env.ASTEROIDEN_NU ? new Date(process.env.ASTEROIDEN_NU) : new Date()
-  const data = await bouw(async pad => { await wacht(250); return haal(pad) }, nu)
+  const data = await bouw(async pad => { await wacht(400); return haal(pad) }, nu)
   if (data.naderingen.length === 0 && Object.keys(data.objecten).length === 0) {
     console.error('Geen data ontvangen; bestaand bestand blijft staan.')
     process.exit(1)
