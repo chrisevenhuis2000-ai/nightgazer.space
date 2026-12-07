@@ -98,6 +98,21 @@ export const METHODE_NAAM: Record<string, string> = {
   'Disk Kinematics': 'Beweging in de stofschijf',
 }
 
+/** Voor in een zin: "ontdekt met de ...". */
+export const METHODE_ZIN: Record<string, string> = {
+  'Transit': 'overgangsmethode',
+  'Radial Velocity': 'wiebelmethode',
+  'Microlensing': 'zwaartekrachtlensmethode',
+  'Imaging': 'directe fotografie',
+  'Transit Timing Variations': 'methode van verschoven overgangen',
+  'Eclipse Timing Variations': 'methode van verschoven verduisteringen',
+  'Orbital Brightness Modulation': 'helderheidsgolf in de baan',
+  'Pulsar Timing': 'tikken van een pulsar',
+  'Pulsation Timing Variations': 'ritme van een pulserende ster',
+  'Astrometry': 'astrometrie (de ster verschuift aan de hemel)',
+  'Disk Kinematics': 'beweging van gas in de stofschijf',
+}
+
 export function methodeSleutel(m: string): MethodeSleutel {
   if (m === 'Transit') return 'transit'
   if (m === 'Radial Velocity') return 'wiebel'
@@ -144,13 +159,17 @@ export function lichtkracht(p: Planeet): number | null {
   return p.sterStraal ** 2 * (p.sterTemp / 5772) ** 4
 }
 
-/** Grove bewoonbare zone in AE: waar vloeibaar water kán, uit de lichtkracht.
- *  Binnenrand bij 1,1 x de instraling van de aarde, buitenrand bij 0,36 x. */
+/** Ruime bewoonbare zone in AE: waar vloeibaar water misschien kán, uit de
+ *  lichtkracht. Binnenrand bij 1,5 x de instraling van de aarde, buitenrand
+ *  bij 0,28 x (de 'optimistische' zone die ook in de vakliteratuur gangbaar is). */
 export function bewoonbareZone(p: Planeet): [number, number] | null {
   const L = lichtkracht(p)
   if (L == null || !(L > 0)) return null
-  return [Math.sqrt(L / 1.1), Math.sqrt(L / 0.36)]
+  return [Math.sqrt(L / ZONE_BINNEN), Math.sqrt(L / ZONE_BUITEN)]
 }
+
+export const ZONE_BINNEN = 1.5
+export const ZONE_BUITEN = 0.28
 
 export function instraling(p: Planeet): number | null {
   if (p.instraling != null) return p.instraling
@@ -161,10 +180,10 @@ export function instraling(p: Planeet): number | null {
 
 /** Een rotsachtige planeet in de bewoonbare zone: de "lijkt op de aarde"-zeef.
  *  Straal 0,5 tot 1,6 aardstraal (of massa tot 3 als de straal onbekend is),
- *  instraling tussen 0,36 en 1,1 keer die van de aarde. */
+ *  instraling binnen de ruime bewoonbare zone (0,28 tot 1,5 keer de aarde). */
 export function lijktOpAarde(p: Planeet): boolean {
   const s = instraling(p)
-  if (s == null || s < 0.36 || s > 1.1) return false
+  if (s == null || s < ZONE_BUITEN || s > ZONE_BINNEN) return false
   if (p.straal != null) return p.straal >= 0.5 && p.straal <= 1.6
   if (p.massa != null) return p.massa <= 3
   return false
@@ -312,3 +331,60 @@ export const THUIS = [
   { naam: 'Saturnus', periode: 10759, straal: 9.45, a: 9.58 },
   { naam: 'Neptunus', periode: 60190, straal: 3.88, a: 30.07 },
 ]
+
+/* ── Sterrenbeeld uit de naam van de ster ─────────────────────────────────
+   Veel heldere sterren met planeten heten naar hun sterrenbeeld: "ups And",
+   "51 Peg", "tau Boo". De laatste drie letters zijn dan de officiële IAU-
+   afkorting. Bij catalogusnamen (HD 209458, Kepler-22) lukt dat niet. */
+
+export const STERRENBEELD: Record<string, string> = {
+  And: 'Andromeda', Ant: 'Luchtpomp', Aps: 'Paradijsvogel', Aqr: 'Waterman', Aql: 'Arend', Ara: 'Altaar',
+  Ari: 'Ram', Aur: 'Voerman', Boo: 'Ossenhoeder', Cae: 'Graveerstift', Cam: 'Giraffe', Cnc: 'Kreeft',
+  CVn: 'Jachthonden', CMa: 'Grote Hond', CMi: 'Kleine Hond', Cap: 'Steenbok', Car: 'Kiel', Cas: 'Cassiopeia',
+  Cen: 'Centaur', Cep: 'Cepheus', Cet: 'Walvis', Cha: 'Kameleon', Cir: 'Passer', Col: 'Duif',
+  Com: 'Hoofdhaar', CrA: 'Zuiderkroon', CrB: 'Noorderkroon', Crv: 'Raaf', Crt: 'Beker', Cru: 'Zuiderkruis',
+  Cyg: 'Zwaan', Del: 'Dolfijn', Dor: 'Goudvis', Dra: 'Draak', Equ: 'Veulen', Eri: 'Eridanus',
+  For: 'Oven', Gem: 'Tweelingen', Gru: 'Kraanvogel', Her: 'Hercules', Hor: 'Slingeruurwerk', Hya: 'Waterslang',
+  Hyi: 'Kleine Waterslang', Ind: 'Indiaan', Lac: 'Hagedis', Leo: 'Leeuw', LMi: 'Kleine Leeuw', Lep: 'Haas',
+  Lib: 'Weegschaal', Lup: 'Wolf', Lyn: 'Lynx', Lyr: 'Lier', Men: 'Tafelberg', Mic: 'Microscoop',
+  Mon: 'Eenhoorn', Mus: 'Vlieg', Nor: 'Winkelhaak', Oct: 'Octant', Oph: 'Slangendrager', Ori: 'Orion',
+  Pav: 'Pauw', Peg: 'Pegasus', Per: 'Perseus', Phe: 'Feniks', Pic: 'Schilder', Psc: 'Vissen',
+  PsA: 'Zuidervis', Pup: 'Achtersteven', Pyx: 'Kompas', Ret: 'Net', Sge: 'Pijl', Sgr: 'Schutter',
+  Sco: 'Schorpioen', Scl: 'Beeldhouwer', Sct: 'Schild', Ser: 'Slang', Sex: 'Sextant', Tau: 'Stier',
+  Tel: 'Telescoop', Tri: 'Driehoek', TrA: 'Zuiderdriehoek', Tuc: 'Toekan', UMa: 'Grote Beer', UMi: 'Kleine Beer',
+  Vel: 'Zeilen', Vir: 'Maagd', Vol: 'Vliegende Vis', Vul: 'Vosje',
+}
+
+const GRIEKS: Record<string, string> = {
+  alf: 'Alfa', bet: 'Bèta', gam: 'Gamma', del: 'Delta', eps: 'Epsilon', zet: 'Zèta', eta: 'Èta',
+  tet: 'Thèta', iot: 'Jota', kap: 'Kappa', lam: 'Lambda', mu: 'My', nu: 'Ny', ksi: 'Xi', omi: 'Omikron',
+  pi: 'Pi', rho: 'Rho', sig: 'Sigma', tau: 'Tau', ups: 'Ypsilon', phi: 'Phi', chi: 'Chi', psi: 'Psi', ome: 'Omega',
+}
+
+/** Eigennamen (IAU) van heldere sterren met planeten, voor wie ze aan de hemel zoekt. */
+export const EIGENNAAM: Record<string, { naam: string; beeld: string }> = {
+  'alf Tau': { naam: 'Aldebaran', beeld: 'Stier' },
+  'HD 62509': { naam: 'Pollux', beeld: 'Tweelingen' },
+  'gam1 Leo': { naam: 'Algieba', beeld: 'Leeuw' },
+  'alf Ari': { naam: 'Hamal', beeld: 'Ram' },
+  'bet UMi': { naam: 'Kochab', beeld: 'Kleine Beer' },
+  'HD 6860': { naam: 'Mirach', beeld: 'Andromeda' },
+  'gam Cep': { naam: 'Errai', beeld: 'Cepheus' },
+  'iot Dra': { naam: 'Edasich', beeld: 'Draak' },
+  'eps Tau': { naam: 'Ain', beeld: 'Stier' },
+  'bet Cnc': { naam: 'Tarf', beeld: 'Kreeft' },
+  'eps Eri': { naam: 'Ran', beeld: 'Eridanus' },
+  'ups And': { naam: 'Titawin', beeld: 'Andromeda' },
+  '51 Peg': { naam: 'Helvetios', beeld: 'Pegasus' },
+}
+
+/** Sterrenbeeld en een leesbare naam, of null bij een catalogusnaam. */
+export function sterInBeeld(ster: string): { beeld: string; naam: string } | null {
+  if (EIGENNAAM[ster]) return EIGENNAAM[ster]
+  const m = ster.match(/^(\S+)(?:\s+(\d))?\s+([A-Z][A-Za-z]{2})(?:\s+[A-C])?$/)
+  if (!m || !STERRENBEELD[m[3]]) return null
+  const [, voor] = m
+  const grieks = GRIEKS[voor.replace(/\d+$/, '')]
+  const naam = grieks ? `${grieks}${m[2] ? ` ${m[2]}` : ''} ${m[3]}` : ster
+  return { beeld: STERRENBEELD[m[3]], naam }
+}

@@ -6,12 +6,6 @@ on:
     # dus wekelijks is genoeg. Niet op het hele uur (GitHub vertraagt :00).
     - cron: '23 6 * * 1'
   workflow_dispatch:
-  # TIJDELIJK: draait één keer op de PR-branch zodat de eerste dataset er is
-  # (de bouwomgeving van Claude kan NASA niet bereiken). Wordt verwijderd
-  # vóór de merge.
-  push:
-    branches: [claude/project-thread-90vcpb]
-    paths: [scripts/update-exoplaneten.mjs, .github/workflows/update-exoplaneten.yml]
 
 jobs:
   exoplaneten:
@@ -39,7 +33,7 @@ jobs:
           git push
 
       - name: Trigger site rebuild
-        if: env.DEPLOY_HOOK_URL != '' && github.event_name != 'push'
+        if: env.DEPLOY_HOOK_URL != ''
         env:
           DEPLOY_HOOK_URL: ${{ secrets.DEPLOY_HOOK_URL }}
         run: curl -s -X POST "$DEPLOY_HOOK_URL"
