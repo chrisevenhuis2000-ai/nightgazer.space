@@ -316,7 +316,7 @@ export const BEELDEN: Record<string, Beeld> = {
   m87: {
     id: 'PIA23122', soort: 'Waarneming', ratio: 1280 / 719,
     alt: 'Infraroodfoto van het elliptische sterrenstelsel M87 met een vage straalstroom naar rechts.',
-    bij: 'M87 door de Spitzer-telescoop: het stelsel waar M87* in woont. Naar rechts zie je een spoor van de straalstroom die het zwarte gat duizenden lichtjaren ver wegschiet.',
+    bij: 'M87 door de Spitzer-telescoop: het stelsel waar M87* in woont. De uitvergroting toont schokgolven in het gas, gemaakt door de straalstromen die het zwarte gat duizenden lichtjaren ver wegschiet.',
     credit: 'NASA/JPL-Caltech/IPAC', pagina: 'https://photojournal.jpl.nasa.gov/catalog/PIA23122',
   },
   centrum: {
