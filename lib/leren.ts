@@ -55,8 +55,8 @@ export const LEERTOOLS: Leertool[] = [
   {
     pad: 'wormgaten',
     titel: 'Wormgaten',
-    zin: 'Een kortere weg door ruimte en tijd: wat zegt de natuurkunde erover?',
-    leer: 'Kromming van ruimtetijd, Einstein-Rosenbruggen',
+    zin: 'Vlieg door een doorgerekend wormgat en ontdek wat de natuurkunde er echt over zegt.',
+    leer: 'Kromming van ruimte, exotische materie, tijdreizen',
     soort: 'uitleg',
     klaar: false,
   },
