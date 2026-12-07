@@ -6351,3 +6351,92 @@ a:hover .pl-emulsion--kleur > img { filter: none; transform: none; }
 @media (max-width: 900px) {
   .pl-meldw { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* ══ Fotogalerij in artikelen (frontmatter `galerij`) ═════════════════════ */
+.pl-galerij { margin: 34px 0 10px; }
+.pl-galerij__hint { color: var(--pl-ink-2); margin: 6px 0 16px; }
+.pl-galerij__raster {
+  list-style: none; padding: 0; margin: 0;
+  display: grid; gap: 12px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr));
+}
+.pl-galerij__tegel {
+  display: grid; width: 100%; padding: 0; text-align: left; cursor: pointer;
+  background: var(--pl-plate-2); color: var(--pl-ink);
+  border: 1px solid var(--pl-rule); border-radius: 6px; overflow: hidden;
+  transition: border-color .2s var(--pl-ease), transform .2s var(--pl-ease);
+}
+.pl-galerij__tegel:hover { border-color: var(--pl-act); transform: translateY(-2px); }
+.pl-galerij__tegel:focus-visible { outline: 2px solid var(--pl-act); outline-offset: 2px; }
+.pl-galerij__beeld { position: relative; display: block; aspect-ratio: 16 / 10; background: #000; }
+.pl-galerij__beeld img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pl-galerij__speel {
+  position: absolute; right: 8px; bottom: 8px; width: 30px; height: 30px;
+  display: grid; place-items: center; font-size: 12px;
+  background: rgba(14, 16, 34, .8); border: 1px solid var(--pl-rule); border-radius: 50%;
+}
+.pl-galerij__onder { display: flex; gap: 10px; align-items: baseline; padding: 10px 12px 12px; }
+.pl-galerij__nr { color: var(--pl-stamp); font-size: 12px; }
+.pl-galerij__titel { font-size: 15px; line-height: 1.3; }
+.pl-galerij__credit { margin-top: 10px; font-size: 13px; color: var(--pl-ink-3); }
+
+.pl-licht {
+  position: fixed; inset: 0; z-index: 1200;
+  background: rgba(6, 7, 16, .96);
+  display: grid; grid-template-rows: auto 1fr; padding: 10px clamp(10px, 3vw, 28px) 16px;
+}
+.pl-licht__balk { display: flex; justify-content: space-between; align-items: center; color: var(--pl-ink-2); min-height: var(--pl-tap); }
+.pl-licht__knop, .pl-licht__pijl {
+  min-width: var(--pl-tap); min-height: var(--pl-tap); cursor: pointer;
+  background: var(--pl-plate); color: var(--pl-ink);
+  border: 1px solid var(--pl-rule); border-radius: 50%; font-size: 20px; line-height: 1;
+}
+.pl-licht__knop:focus-visible, .pl-licht__pijl:focus-visible { outline: 2px solid var(--pl-act); outline-offset: 2px; }
+.pl-licht__fig { margin: 0; min-height: 0; display: grid; grid-template-rows: 1fr auto; gap: 14px; max-width: 1400px; width: 100%; justify-self: center; }
+.pl-licht__media { position: relative; min-height: 0; overflow: hidden; }
+.pl-licht__media img, .pl-licht__media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block; }
+.pl-licht__fig figcaption {
+  display: grid; gap: 6px; max-width: 72ch; justify-self: center;
+  color: var(--pl-ink-2); font-size: 15px; line-height: 1.55;
+}
+.pl-licht__fig figcaption strong { color: var(--pl-ink); font-size: 17px; }
+.pl-licht__bron { font-size: 13px; color: var(--pl-ink-3); }
+.pl-licht__bron a { color: var(--pl-act); text-decoration: underline; text-underline-offset: 3px; }
+.pl-licht__pijl { position: absolute; top: 45%; font-size: 26px; }
+.pl-licht__pijl--l { left: clamp(6px, 2vw, 20px); }
+.pl-licht__pijl--r { right: clamp(6px, 2vw, 20px); }
+@media (max-width: 640px) {
+  .pl-licht__pijl { top: auto; bottom: 14px; }
+  .pl-licht { padding-bottom: 70px; }
+  .pl-licht__fig figcaption { font-size: 14px; max-height: 34vh; overflow-y: auto; }
+}
+
+/* ══ Tijdelijke promobalk boven de kop (PromoBalk.tsx) ════════════════════ */
+.pl-promo {
+  display: block; color: var(--pl-ink);
+  background: linear-gradient(90deg, var(--pl-orbit), #0F3A6A 60%, var(--pl-plate));
+  border-bottom: 1px solid var(--pl-rule);
+}
+.pl-promo__in {
+  max-width: var(--pl-max); margin: 0 auto; padding: 9px var(--pl-gut);
+  display: flex; gap: 10px; align-items: center; font-size: 14px; line-height: 1.35;
+}
+.pl-promo__lab {
+  flex: none; font-size: 11px; letter-spacing: .08em; text-transform: uppercase;
+  padding: 3px 8px; border-radius: 3px; background: rgba(238, 242, 251, .14); color: var(--pl-stamp);
+}
+.pl-promo__tekst { flex: 1; min-width: 0; color: inherit; text-decoration: none; }
+.pl-promo__tekst:focus-visible { outline: 2px solid var(--pl-act); outline-offset: 2px; }
+.pl-promo__x {
+  flex: none; width: 32px; height: 32px; margin: -4px -6px -4px 0; cursor: pointer;
+  background: none; border: 0; color: var(--pl-ink-2); font-size: 14px; border-radius: 50%;
+}
+.pl-promo__x:hover { color: var(--pl-ink); background: rgba(238, 242, 251, .1); }
+.pl-promo__x:focus-visible { outline: 2px solid var(--pl-act); }
+.pl-promo__tekst strong { font-weight: 600; }
+.pl-promo__pijl { flex: none; color: var(--pl-act); font-weight: 600; white-space: nowrap; text-decoration: none; }
+.pl-promo__in:hover .pl-promo__pijl { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 640px) {
+  .pl-promo__in { font-size: 13px; }
+  .pl-promo__extra { display: none; }
+}
