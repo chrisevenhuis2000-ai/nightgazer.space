@@ -49,7 +49,7 @@ export const LEERTOOLS: Leertool[] = [
     zin: 'Wat gebeurt er als je een zwart gat nadert, en waarom zie je het toch?',
     leer: 'Waarnemingshorizon, tijdrek, accretieschijven',
     soort: 'uitleg',
-    klaar: false,
+    klaar: true,
   },
 
   {
@@ -58,7 +58,7 @@ export const LEERTOOLS: Leertool[] = [
     zin: 'Vlieg door een doorgerekend wormgat en ontdek wat de natuurkunde er echt over zegt.',
     leer: 'Kromming van ruimte, exotische materie, tijdreizen',
     soort: 'uitleg',
-    klaar: false,
+    klaar: true,
   },
 
   {
@@ -67,7 +67,7 @@ export const LEERTOOLS: Leertool[] = [
     zin: 'Waarom de kleinste dingen zich vreemd gedragen.',
     leer: 'Golven en deeltjes, onzekerheid, kwantumsprongen',
     soort: 'uitleg',
-    klaar: false,
+    klaar: true,
   },
 
   {
@@ -76,7 +76,7 @@ export const LEERTOOLS: Leertool[] = [
     zin: 'Wat als alles bestaat uit trillende snaartjes?',
     leer: 'Extra dimensies, trillingen, de zoektocht naar één theorie',
     soort: 'uitleg',
-    klaar: false,
+    klaar: true,
   },
 ]
 
