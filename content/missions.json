@@ -1,8 +1,10 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-06T16:35:34.308Z",
+    "lastUpdated": "2026-12-07T21:00:03.533Z",
     "autoUpdated": [
-      "nrol-132"
+      "oneweb-21",
+      "ussf-xxx-r-8",
+      "starlink-group-30-1-starship-flight-17"
     ]
   },
   "missions": [
@@ -3293,7 +3295,7 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "missie",
-      "launched": "6 jan 2027",
+      "launched": "31 jan 2027",
       "objective": "Demonstratievlucht van de Astrobotic Griffin-lander met de FLIP-rover van Astrolab naar de maan.",
       "body": "Maan",
       "highlight": "Gepland voor 6 januari 2027",
@@ -3308,7 +3310,7 @@
       "missionUrl": "https://voyagertechnologies.com/",
       "timeline": [
         {
-          "date": "6 jan 2027",
+          "date": "januari 2027",
           "event": "Geplande lancering van Griffin Mission One"
         }
       ],
@@ -3329,7 +3331,7 @@
         "flip"
       ],
       "_lastClaudeUpdate": "2026-11-28T16:23:36.130Z",
-      "launchPrecision": "Day"
+      "launchPrecision": "Month"
     },
     {
       "id": "curveball",
@@ -3807,10 +3809,10 @@
       "agencyColor": "#c080ff",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "11 dec 2026",
       "objective": "Lancering van BlackSky Gen-3-aardobservatiesatellieten naar een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: Q4 2026",
+      "highlight": "Lancering gepland: 11 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
@@ -3819,10 +3821,10 @@
       "launchSite": "Unknown Pad",
       "duration": "Onbekend",
       "distanceKm": "Onbekend",
-      "missionUrl": "",
+      "missionUrl": "https://www.blacksky.com/",
       "timeline": [
         {
-          "date": "Q4 2026",
+          "date": "11 dec 2026",
           "event": "Geplande lancering van BlackSky Gen-3 6"
         }
       ],
@@ -3840,7 +3842,7 @@
         "low earth orbit"
       ],
       "_lastClaudeUpdate": "2026-10-03T12:50:55.772Z",
-      "launchPrecision": "Quarter 4"
+      "launchPrecision": "Hour"
     },
     {
       "id": "blacksky-gen-3-7",
@@ -5501,11 +5503,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
-      "launchPrecision": "Month",
+      "launched": "18 dec 2026",
+      "launchPrecision": "Minute",
       "objective": "Lancering van 27 Starlink-satellieten naar een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: december 2026",
+      "highlight": "Lancering gepland: 18 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -5517,7 +5519,7 @@
       "missionUrl": "https://www.spacex.com/",
       "timeline": [
         {
-          "date": "december 2026",
+          "date": "18 dec 2026",
           "event": "Geplande lancering van Starlink Group 15-21"
         }
       ],
@@ -5651,13 +5653,13 @@
       "name": "OneWeb 21",
       "agency": "SpaceX",
       "agencyColor": "#3dcfdf",
-      "status": "gepland",
+      "status": "voltooid",
       "soort": "lancering",
       "launched": "7 dec 2026",
       "launchPrecision": "Minute",
       "objective": "32 OneWeb-satellieten in een polaire baan brengen voor wereldwijde breedbandinternettoegang.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: 7 dec 2026",
+      "highlight": "Gelanceerd op 7 dec 2026 met Falcon 9",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -5670,7 +5672,7 @@
       "timeline": [
         {
           "date": "7 dec 2026",
-          "event": "Geplande lancering van OneWeb 21"
+          "event": "Gelanceerd"
         }
       ],
       "facts": [],
@@ -6708,6 +6710,82 @@
         "starship v3"
       ],
       "_lastClaudeUpdate": "2026-12-04T16:24:05.623Z"
+    },
+    {
+      "id": "ussf-xxx-r-8",
+      "_ll2Id": "05ffd064-8ad7-417e-a36c-905f046c602f",
+      "name": "USSF-xxx (\"R-8\")",
+      "agency": "SpaceX",
+      "agencyColor": "#3dcfdf",
+      "status": "gepland",
+      "soort": "lancering",
+      "launched": "16 dec 2026",
+      "launchPrecision": "Minute",
+      "objective": "Lancering van een batch geclassificeerde Starshield-satellieten voor het SDN Backbone-programma.",
+      "body": "Low Earth Orbit",
+      "highlight": "Lancering gepland: 16 dec 2026",
+      "icon": "🚀",
+      "bgFrom": "#040e14",
+      "bgTo": "#0a2030",
+      "description": "USSF-xxx, intern aangeduid als 'R-8', is een geclassificeerde missie van SpaceX voor de United States Space Force. Aan boord bevindt zich een batch Starshield-satellieten bestemd voor het Space Data Network Backbone (SDN Backbone), een proliferated LEO-constellatie die functioneert als geïntegreerd communicatienetwerk voor hoge doorvoer en lage latentie. Het SDN Backbone werkt samen met de Transport Layer van het Space Development Agency en moet gezamenlijk een uniforme, open architectuur vormen voor datatransport.",
+      "vehicle": "Falcon 9",
+      "launchSite": "Space Launch Complex 4E",
+      "duration": "Onbekend",
+      "distanceKm": "Onbekend",
+      "missionUrl": "https://www.spaceforce.mil/",
+      "timeline": [
+        {
+          "date": "16 dec 2026",
+          "event": "Geplande lancering van USSF-xxx (\"R-8\")"
+        }
+      ],
+      "facts": [],
+      "relatedTags": [
+        "spacex",
+        "falcon 9",
+        "ussf",
+        "starshield",
+        "low earth orbit"
+      ],
+      "_lastClaudeUpdate": "2026-12-07T20:59:52.793Z"
+    },
+    {
+      "id": "starlink-group-30-1-starship-flight-17",
+      "_ll2Id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
+      "name": "Starlink Group 30-1 (Starship Flight 17)",
+      "agency": "SpaceX",
+      "agencyColor": "#3dcfdf",
+      "status": "gepland",
+      "soort": "lancering",
+      "launched": "31 mrt 2027",
+      "launchPrecision": "Quarter 1",
+      "objective": "Lancering van Starlink-satellieten (Group 30-1) naar een lage aardbaan met Starship.",
+      "body": "Low Earth Orbit",
+      "highlight": "Lancering gepland: Q1 2027",
+      "icon": "🚀",
+      "bgFrom": "#040e14",
+      "bgTo": "#0a2030",
+      "description": "Starship Flight 17 is de zeventiende testvlucht van het tweestaps-Starship-lanceervoertuig en de zesde vlucht van Starship V3. Het is tevens de vierde Starship-vlucht waarbij Starlink-satellieten worden uitgestoten. De missie staat gepland als de eerste Starship-lancering ooit vanuit Cape Canaveral, Florida.",
+      "vehicle": "Starship",
+      "launchSite": "Launch Complex 39A Starship Pad",
+      "duration": "Onbekend",
+      "distanceKm": "Onbekend",
+      "missionUrl": "https://www.spacex.com/",
+      "timeline": [
+        {
+          "date": "Q1 2027",
+          "event": "Geplande lancering van Starlink Group 30-1 (Starship Flight 17)"
+        }
+      ],
+      "facts": [],
+      "relatedTags": [
+        "spacex",
+        "starship",
+        "starlink",
+        "low earth orbit",
+        "cape canaveral"
+      ],
+      "_lastClaudeUpdate": "2026-12-07T20:59:58.492Z"
     }
   ]
 }
