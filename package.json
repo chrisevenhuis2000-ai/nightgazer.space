@@ -33,6 +33,9 @@
     "test:hemelweer": "node scripts/test-hemelweer.mjs",
     "test:zandbak": "node scripts/test-zandbak.mjs",
     "test:heldere-avond": "node scripts/test-heldere-avond.mjs",
+    "test:exoplaneten": "node scripts/test-exoplaneten.mjs",
+    "update-exoplaneten": "node scripts/update-exoplaneten.mjs",
+    "test:asteroiden": "node scripts/test-asteroiden.mjs",
     "test:zwarte-gaten": "node scripts/test-zwarte-gaten.mjs"
   },
   "dependencies": {
