@@ -35,6 +35,7 @@ const pages = [
   { loc: '/leren',                         changefreq: 'weekly',  priority: '0.6' },
   { loc: '/leren/exoplaneten',             changefreq: 'weekly',  priority: '0.7' },
   { loc: '/leren/wormgaten',              changefreq: 'monthly', priority: '0.6' },
+  { loc: '/leren/zwarte-gaten',            changefreq: 'monthly', priority: '0.7' },
   { loc: '/educatie',      changefreq: 'monthly', priority: '0.6' },
   { loc: '/leren/asteroiden',              changefreq: 'daily',   priority: '0.7' },
   { loc: '/leren/snaartheorie',            changefreq: 'monthly', priority: '0.6' },
