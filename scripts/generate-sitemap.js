@@ -37,6 +37,7 @@ const pages = [
   { loc: '/educatie',      changefreq: 'monthly', priority: '0.6' },
   { loc: '/leren/asteroiden',              changefreq: 'daily',   priority: '0.7' },
   { loc: '/leren/snaartheorie',            changefreq: 'monthly', priority: '0.6' },
+  { loc: '/leren/kwantum',  changefreq: 'monthly', priority: '0.6' },
   { loc: '/over',          changefreq: 'yearly',  priority: '0.3' },
   { loc: '/contact',       changefreq: 'yearly',  priority: '0.3' },
   { loc: '/privacy',       changefreq: 'yearly',  priority: '0.2' },
