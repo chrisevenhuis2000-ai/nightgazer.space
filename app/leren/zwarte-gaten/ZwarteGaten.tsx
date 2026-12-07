@@ -15,7 +15,7 @@ import { useEffect, useRef, useState, type ReactNode } from 'react'
 import Link from 'next/link'
 import { SiteFooter } from '../../components/SiteFooter'
 import { archivo, FOOTER_COLS, PlateHead, editionLabel } from '@/app/_plate/shared'
-import { BOTSINGEN, nl } from '@/lib/zwarte-gaten'
+import { BEELDEN, BOTSINGEN, beeldUrl, nl, type Beeld } from '@/lib/zwarte-gaten'
 import type { Article } from '@/types'
 import {
   Portret, Samenpersen, ZonWeg, Trechter, Lichtbuiging, Tijdrek, Spaghetti,
@@ -34,7 +34,24 @@ const STATIONS = [
   { id: 'hawking', kop: 'Verdampen zwarte gaten?' },
 ]
 
-function Station({ nr, id, kop, children, figuur, zeker, open }: {
+/* Een beeld uit de NASA Image Library, met eerlijk etiket: waarneming of tekening. */
+function Plaatje({ b, klein = false }: { b: Beeld; klein?: boolean }) {
+  return (
+    <figure className={`zg-beeld${klein ? ' zg-beeld--klein' : ''}`}>
+      <a href={b.pagina} target="_blank" rel="noopener noreferrer" className="pl-emulsion pl-emulsion--sm zg-beeld__img" style={{ aspectRatio: String(b.ratio) }}>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={beeldUrl(b)} alt={b.alt} loading="lazy" decoding="async" />
+      </a>
+      <figcaption className="zg-beeld__onder">
+        <span className="pl-label zg-beeld__soort">{b.soort}</span>
+        <span>{b.bij}</span>
+        <span className="zg-beeld__credit">Beeld: {b.credit}</span>
+      </figcaption>
+    </figure>
+  )
+}
+
+function Station({ nr, id, kop, children, figuur, zeker, open, beeld }: {
   nr: number
   id: string
   kop: string
@@ -42,6 +59,7 @@ function Station({ nr, id, kop, children, figuur, zeker, open }: {
   figuur: ReactNode
   zeker: string
   open: string
+  beeld?: Beeld
 }) {
   return (
     <section id={id} className="pl-wrap zg-station" aria-labelledby={`${id}-kop`}>
@@ -49,6 +67,7 @@ function Station({ nr, id, kop, children, figuur, zeker, open }: {
         <p className="pl-label zg-station__nr">Station <span className="pl-num">{String(nr).padStart(2, '0')}</span> van 08</p>
         <h2 id={`${id}-kop`} className="pl-h2">{kop}</h2>
         <div className="zg-proza">{children}</div>
+        {beeld && <Plaatje b={beeld} />}
         <dl className="zg-weten">
           <div><dt className="pl-label">Zeker</dt><dd>{zeker}</dd></div>
           <div><dt className="pl-label">Nog open</dt><dd>{open}</dd></div>
@@ -170,7 +189,7 @@ export default function ZwarteGaten() {
           </ol>
         </nav>
 
-        <Station nr={1} id="samenpersen" kop="Hoe klein moet je worden?" figuur={<Samenpersen />}
+        <Station nr={1} id="samenpersen" kop="Hoe klein moet je worden?" figuur={<Samenpersen />} beeld={BEELDEN.straalstroom}
           zeker="Elke massa wordt een zwart gat als je haar binnen haar Schwarzschildstraal perst. Voor de zon is dat 3 km."
           open="Wat er in het midden gebeurt. Volgens de formules wordt de dichtheid daar oneindig, en dat betekent vooral dat de theorie daar ophoudt.">
           <p>
@@ -219,7 +238,7 @@ export default function ZwarteGaten() {
           </p>
         </Station>
 
-        <Station nr={4} id="licht" kop="Licht buigt af" figuur={<Lichtbuiging />}
+        <Station nr={4} id="licht" kop="Licht buigt af" figuur={<Lichtbuiging />} beeld={BEELDEN.lens}
           zeker="Licht buigt af door zwaartekracht. Gemeten in 1919 bij de zon, en nu dagelijks gebruikt als zwaartekrachtlens."
           open="Of de dunste ringen, van licht dat meer dan één keer rond is gegaan, apart te zien zijn. Daar is een telescoop in de ruimte voor nodig.">
           <p>
@@ -249,7 +268,7 @@ export default function ZwarteGaten() {
           </p>
         </Station>
 
-        <Station nr={6} id="spaghetti" kop="Uitgerekt als spaghetti" figuur={<Spaghetti />}
+        <Station nr={6} id="spaghetti" kop="Uitgerekt als spaghetti" figuur={<Spaghetti />} beeld={BEELDEN.getij}
           zeker="Sterren die te dicht bij een superzwaar gat komen, worden uit elkaar getrokken. Telescopen zien die flitsen tientallen keren per jaar."
           open="Waar de grens precies ligt voor een mens. De 10 g die we hier gebruiken is een ruwe schatting, geen gemeten waarde.">
           <p>
@@ -286,10 +305,17 @@ export default function ZwarteGaten() {
             is de schaduw uit station 4. Vergelijk de foto’s met het berekende beeld bovenaan deze pagina.
           </p>
 
+          <div className="zg-drieluik">
+            <Plaatje b={BEELDEN.m87} klein />
+            <Plaatje b={BEELDEN.centrum} klein />
+          </div>
+
           <div className="zg-drie">
             <OpSchaal />
             <Chirp />
           </div>
+
+          <div className="zg-breed-beeld"><Plaatje b={BEELDEN.ligo} /></div>
 
           <div className="zg-tabel-wrap">
             <table className="zg-tabel">
@@ -338,7 +364,7 @@ export default function ZwarteGaten() {
           </dl>
         </section>
 
-        <Station nr={8} id="hawking" kop="Verdampen zwarte gaten?" figuur={<Hawking />}
+        <Station nr={8} id="hawking" kop="Verdampen zwarte gaten?" figuur={<Hawking />} beeld={BEELDEN.hawking}
           zeker="De berekening van Stephen Hawking (1974) is door veel natuurkundigen nagerekend en volgt uit de kwantumtheorie."
           open="Alles wat je hier ziet is nooit gemeten. En als een zwart gat verdampt: waar blijft dan de informatie over wat erin viel? Dat raadsel is na vijftig jaar nog niet opgelost.">
           <p>
@@ -373,6 +399,7 @@ export default function ZwarteGaten() {
               niet de volledige meting.
             </p>
             <ul>
+              <li>Overige beelden: <a href="https://images.nasa.gov/" target="_blank" rel="noopener noreferrer">NASA Image Library</a>, maker per beeld vermeld. Een illustratie is een tekening, geen foto.</li>
               <li>Foto’s M87* en Sgr A*: <a href="https://www.eso.org/public/images/eso1907a/" target="_blank" rel="noopener noreferrer">EHT Collaboration via ESO</a>, CC BY 4.0</li>
               <li>Zwaartekrachtgolven: <a href="https://www.ligo.caltech.edu/news/ligo20250826" target="_blank" rel="noopener noreferrer">LIGO, GWTC-4.0 (2025)</a> en <a href="https://www.ligo.caltech.edu/news/ligo20250715" target="_blank" rel="noopener noreferrer">GW231123 (2025)</a></li>
               <li>Massa’s en afstanden: per zwart gat vermeld in de kaart van station 7</li>
@@ -382,7 +409,7 @@ export default function ZwarteGaten() {
         </section>
       </main>
 
-      <SiteFooter cols={FOOTER_COLS} note="Zwarte gaten doorgerekend in je browser · foto’s EHT/ESO" />
+      <SiteFooter cols={FOOTER_COLS} note="Zwarte gaten doorgerekend in je browser · beelden NASA, ESA, EHT/ESO" />
     </div>
   )
 }

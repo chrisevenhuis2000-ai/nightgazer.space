@@ -145,6 +145,25 @@
 
 .zg-bron { color: var(--pl-act); font-size: 0.8125rem; text-decoration: underline; text-underline-offset: 3px; }
 
+/* ── Beelden uit de NASA Image Library ── */
+.zg-beeld { margin: 4px 0 0; max-width: 58ch; border: 1px solid var(--pl-rule); background: var(--pl-plate); }
+.zg-beeld__img { display: block; width: 100%; }
+.zg-beeld__img:hover > img { filter: none; }
+.zg-beeld__img:focus-visible { outline: 2px solid var(--pl-act); outline-offset: 2px; }
+.zg-beeld__onder {
+  display: grid; gap: 6px;
+  padding: 12px 14px 14px;
+  border-top: 1px solid var(--pl-rule-soft);
+  color: var(--pl-ink-2); font-size: 0.875rem; line-height: 1.6; text-wrap: pretty;
+}
+.zg-beeld__soort { color: var(--pl-stamp); }
+.zg-beeld__credit { color: var(--pl-ink-3); font-size: 0.8125rem; }
+.zg-beeld--klein { max-width: none; display: grid; grid-template-rows: auto 1fr; }
+.zg-beeld--klein .zg-beeld__img { aspect-ratio: 16 / 10 !important; }
+
+.zg-breed-beeld .zg-beeld { max-width: none; }
+.zg-drieluik { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 2.5vw, 28px); }
+
 /* ── Station 7: breder ── */
 .zg-station--breed { grid-template-columns: minmax(0, 1fr); gap: clamp(20px, 3vw, 32px); }
 .zg-station--breed .zg-station__tekst { max-width: 62ch; }
@@ -211,6 +230,7 @@
   .zg-eht { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 900px) {
+  .zg-drieluik { grid-template-columns: minmax(0, 1fr); }
   .zg-open, .zg-station, .zg-drie, .zg-kaart-rij { grid-template-columns: minmax(0, 1fr); }
   .zg-station__fig { position: static; }
   .zg-eht-rij { grid-template-columns: 1fr 1fr; }

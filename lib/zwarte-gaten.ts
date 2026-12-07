@@ -277,3 +277,64 @@ export function uOp(t: Tabel, b: number, phi: number): number {
   if (a >= 1 || c >= 1) return fi - i < 0.5 ? a : c
   return a + (c - a) * (fi - i)
 }
+
+/* ══ Beelden uit de NASA Image Library (images.nasa.gov) ══════════════════
+   Elk beeld met maker en of het een waarneming of een tekening is: bij
+   zwarte gaten is dat verschil precies waar het om gaat. */
+export type Beeld = {
+  id: string
+  soort: 'Waarneming' | 'Illustratie' | 'Foto'
+  alt: string
+  bij: string
+  credit: string
+  pagina: string
+  /** Verhouding breedte/hoogte van het beeld zelf. */
+  ratio: number
+}
+const asset = (id: string) => `https://images-assets.nasa.gov/image/${id}/${id}~medium.jpg`
+export const beeldUrl = (b: Beeld) => asset(b.id)
+
+export const BEELDEN: Record<string, Beeld> = {
+  straalstroom: {
+    id: 'PIA22085', soort: 'Illustratie', ratio: 1280 / 720,
+    alt: 'Tekening van een zwart gat dat gas wegtrekt van een begeleidende ster, met een schijf en een straalstroom.',
+    bij: 'Zo stellen sterrenkundigen zich een zwart gat met een begeleidende ster voor, zoals Cygnus X-1. Het gas van de ster vormt een gloeiende schijf; een deel wordt als straalstroom weggeschoten.',
+    credit: 'NASA/JPL-Caltech', pagina: 'https://photojournal.jpl.nasa.gov/catalog/PIA22085',
+  },
+  lens: {
+    id: 'GSFC_20171208_Archive_e000791', soort: 'Waarneming', ratio: 640 / 631,
+    alt: 'Hubble-foto van een groep sterrenstelsels met twee heldere stelsels en gebogen lichtbogen die samen een lachend gezicht vormen.',
+    bij: 'Zwaartekracht als lens, echt gefotografeerd. De bogen in deze “lachende” cluster SDSS J1038+4849 zijn verre sterrenstelsels waarvan het licht om de cluster heen buigt.',
+    credit: 'ESA/Hubble & NASA', pagina: 'https://images.nasa.gov/details/GSFC_20171208_Archive_e000791',
+  },
+  getij: {
+    id: 'PIA22355', soort: 'Illustratie', ratio: 1280 / 724,
+    alt: 'Tekening van een ster die door een superzwaar zwart gat tot een lange sliert wordt uitgerekt, met een straalstroom.',
+    bij: 'Een ster die te dicht bij een superzwaar zwart gat komt, wordt tot een sliert uitgerekt. Telescopen zien zo’n “getijdenverstoring” als een flits die maanden aanhoudt.',
+    credit: 'NRAO/AUI/NSF/NASA', pagina: 'https://photojournal.jpl.nasa.gov/catalog/PIA22355',
+  },
+  m87: {
+    id: 'PIA23122', soort: 'Waarneming', ratio: 1280 / 719,
+    alt: 'Infraroodfoto van het elliptische sterrenstelsel M87 met een vage straalstroom naar rechts.',
+    bij: 'M87 door de Spitzer-telescoop: het stelsel waar M87* in woont. Naar rechts zie je een spoor van de straalstroom die het zwarte gat duizenden lichtjaren ver wegschiet.',
+    credit: 'NASA/JPL-Caltech/IPAC', pagina: 'https://photojournal.jpl.nasa.gov/catalog/PIA23122',
+  },
+  centrum: {
+    id: 'PIA19334', soort: 'Waarneming', ratio: 1280 / 720,
+    alt: 'Het drukke centrum van de Melkweg, met een uitvergroting in röntgenstraling in paars.',
+    bij: 'Het hart van onze Melkweg, met in de cirkel de röntgenblik van de NuSTAR-telescoop. Daar, in de Schutter, zit Sgr A*. Het röntgenlicht kreeg de kleur paars.',
+    credit: 'NASA/JPL-Caltech', pagina: 'https://photojournal.jpl.nasa.gov/catalog/PIA19334',
+  },
+  ligo: {
+    id: 'PIA24129', soort: 'Waarneming', ratio: 1200 / 400,
+    alt: 'Drie satellietbeelden van zwaartekrachtgolfdetectoren met twee lange armen in een rechte hoek.',
+    bij: 'De detectoren vanuit de ruimte: LIGO bij Livingston en Hanford (VS) en Virgo bij Pisa. Elke arm is kilometers lang; een golf rekt hem minder op dan de breedte van een proton.',
+    credit: 'NASA/METI/AIST/Japan Space Systems, ASTER Science Team', pagina: 'https://photojournal.jpl.nasa.gov/catalog/PIA24129',
+  },
+  hawking: {
+    id: '200804210001HQ', soort: 'Foto', ratio: 1026 / 1280,
+    alt: 'Stephen Hawking in zijn rolstoel op een podium, met de aarde en Mars op het scherm achter hem.',
+    bij: 'Stephen Hawking in 2008 bij een lezing ter ere van vijftig jaar NASA. In 1974 rekende hij uit dat zwarte gaten heel zwak stralen.',
+    credit: 'NASA/Paul E. Alers', pagina: 'https://images.nasa.gov/details/200804210001HQ',
+  },
+}
