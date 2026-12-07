@@ -259,3 +259,62 @@
   .ex-lijst__sorteer select { flex: 1; }
   .ex-tabel, .ex-zelf { font-size: 0.875rem; }
 }
+
+/* ── Beelden (NASA) ── */
+.ex-beeld { display: block; aspect-ratio: 4 / 3; }
+.ex-beeld > img { transition: filter 320ms var(--pl-ease), transform 420ms var(--pl-ease-o); }
+/* Een spectrum is een meting: kleur en lijnen zijn de informatie, dus geen huisgradering. */
+.ex-beeld--meting { background: #000; }
+.ex-beeld--meting > img { filter: none !important; object-fit: contain; transform: none !important; }
+.ex-beeld--meting::after { display: none; }
+.ex-beeld__bij { font-size: 0.75rem; color: var(--pl-ink-3); letter-spacing: 0.02em; line-height: 1.4; }
+.ex-beeld__bij b { font-weight: 600; text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.6875rem; color: var(--pl-ink-2); }
+.ex-beeld__bij[data-soort="foto"] b,
+.ex-beeld__bij[data-soort="meting"] b { color: var(--pl-good); }
+
+.ex-beroemd {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px; background: var(--pl-rule); border: 1px solid var(--pl-rule);
+}
+.ex-beroemd__k {
+  display: grid; grid-template-rows: auto 1fr; width: 100%; height: 100%;
+  padding: 0; border: 0; background: var(--pl-ground); color: var(--pl-ink);
+  text-align: left; cursor: pointer; font: inherit;
+  transition: background 220ms var(--pl-ease);
+}
+.ex-beroemd__k .ex-beeld { aspect-ratio: 16 / 10; }
+.ex-beroemd__t { display: grid; gap: 7px; align-content: start; padding: 14px 18px 20px; }
+.ex-beroemd__kop { font-size: 1.15rem; font-weight: 700; letter-spacing: -0.015em; transition: color 200ms var(--pl-ease); }
+.ex-beroemd__k:hover { background: var(--pl-plate); }
+.ex-beroemd__k:hover .ex-beroemd__kop { color: var(--pl-act); }
+.ex-beroemd__k:hover .pl-emulsion > img { filter: grayscale(0.18) contrast(1.02) brightness(0.98) saturate(1.05); transform: scale(1.022); }
+.ex-beroemd__k:focus-visible { outline: 2px solid var(--pl-act); outline-offset: -2px; }
+.ex-beroemd__noot { margin-top: 14px; max-width: 72ch; color: var(--pl-ink-3); }
+
+.ex-kaart .ex-kaart__beeld { margin: calc(-1 * clamp(20px, 2.4vw, 30px)) calc(-1 * clamp(20px, 2.4vw, 30px)) 0; display: grid; gap: 8px; }
+.ex-kaart__beeld .ex-beeld { aspect-ratio: 16 / 9; }
+.ex-kaart__beeld figcaption { padding: 0 clamp(20px, 2.4vw, 30px); }
+
+.ex-echt__band { margin-top: clamp(28px, 3.5vw, 44px); }
+.ex-echt { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2.4vw, 28px); }
+.ex-echt__f { margin: 0; display: grid; gap: 14px; align-content: start; }
+.ex-echt__t { display: grid; gap: 8px; }
+.ex-echt__kop { font-weight: 700; font-size: 1.05rem; letter-spacing: -0.01em; }
+.ex-echt__knop { justify-self: start; color: var(--pl-act); font-weight: 600; font-size: 0.9375rem; min-height: var(--pl-tap); }
+
+@media (max-width: 1080px) {
+  .ex-beroemd { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 860px) {
+  .ex-echt { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 600px) {
+  /* Op de telefoon een rij om doorheen te vegen. */
+  .ex-beroemd {
+    display: flex; overflow-x: auto; scroll-snap-type: x mandatory;
+    margin-inline: calc(-1 * var(--pl-gut)); border-inline: 0; scrollbar-width: none;
+  }
+  .ex-beroemd > li { flex: 0 0 78%; scroll-snap-align: start; }
+  .ex-beroemd > li:first-child { margin-left: var(--pl-gut); }
+}

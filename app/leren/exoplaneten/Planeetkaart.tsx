@@ -9,6 +9,8 @@ import {
   lichtjaarTekst, lijktOpAarde, maxHoogte, periodeTekst, soort, sterInBeeld, vertrekjaar, zicht,
   zwaartekracht, type Planeet,
 } from '@/lib/exoplaneten'
+import { beeldVoor } from '@/lib/exoplaneet-beelden'
+import { BeeldVlak, Bijschrift } from './Beelden'
 
 /* ── Grootte naast de aarde (en Jupiter als de planeet groot is) ─────────── */
 function Grootte({ p }: { p: Planeet }) {
@@ -111,8 +113,15 @@ export function Planeetkaart({ p }: { p: Planeet }) {
     ['Temperatuur', t != null ? <>ongeveer <span className="pl-num">{t}</span> °C <span className="ex-kaart__klein">(zonder broeikaseffect)</span></> : 'Onbekend'],
     ['Zwaartekracht', g != null ? <>ongeveer <span className="pl-num">{getal(g, 1)}</span> × de aarde</> : 'Onbekend'],
   ]
+  const foto = beeldVoor(p.naam, p.ster)
   return (
     <article className="ex-kaart pl-plate" aria-labelledby="ex-kaart-kop">
+      {foto && (
+        <figure className="ex-kaart__beeld">
+          <BeeldVlak b={foto} maat="large" />
+          <figcaption><Bijschrift b={foto} /></figcaption>
+        </figure>
+      )}
       <header className="ex-kaart__kop">
         <p className="pl-label">Planeetkaart</p>
         <h3 id="ex-kaart-kop" className="ex-kaart__naam">{p.naam}</h3>

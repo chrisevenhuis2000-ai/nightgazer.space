@@ -27,6 +27,7 @@ import {
 import { Grafiek, Merk } from './Grafiek'
 import { Planeetkaart } from './Planeetkaart'
 import { Overgang, Tijdlijn, Wiebel, type JaarTelling } from './Figuren'
+import { Beroemd, EchtGezien } from './Beelden'
 import './exoplaneten.css'
 
 export type Samenvatting = {
@@ -158,6 +159,14 @@ export default function Exoplaneten({ sv }: { sv: Samenvatting }) {
     }
   }, [])
 
+  /* Kies op naam (beeldstrook, echte waarnemingen); zet zeven terug zodat de planeet in de lijst staat. */
+  const kiesNaam = useCallback((naam: string) => {
+    const p = ps?.find(x => x.naam === naam)
+    if (!p) return
+    setZoek(''); setZeef('alle'); setMethode('alle')
+    kies(p)
+  }, [ps, kies])
+
   /* Eerste zoekopdracht één keer tellen, niet elke toetsaanslag. */
   const geteld = useRef(false)
   useEffect(() => {
@@ -199,6 +208,19 @@ export default function Exoplaneten({ sv }: { sv: Samenvatting }) {
               <div><dt className="pl-label">Ster met het blote oog te zien</dt><dd className="pl-num">{sv.bloteOog}</dd></div>
             </dl>
           </div>
+        </section>
+
+        {/* ── Beroemde planeten ── */}
+        <section className="pl-wrap" aria-labelledby="ex-beroemd-kop">
+          <div className="pl-band pl-band--klein">
+            <h2 id="ex-beroemd-kop" className="pl-h3">Zes bekende werelden</h2>
+            <p className="pl-label">Beelden: NASA</p>
+          </div>
+          <Beroemd onKies={kiesNaam} />
+          <p className="pl-body-s ex-beroemd__noot">
+            Bijna alle beelden van exoplaneten zijn illustraties: tekeningen van kunstenaars op basis van
+            de metingen. Alleen bij HR 8799 zie je een echte foto. Tik op een planeet om haar in de zoeker te openen.
+          </p>
         </section>
 
         {/* ── Zoeker ── */}
@@ -337,6 +359,10 @@ export default function Exoplaneten({ sv }: { sv: Samenvatting }) {
             <Overgang />
             <Wiebel />
           </div>
+          <div className="pl-band pl-band--klein ex-echt__band">
+            <h3 className="pl-h3">Wat telescopen echt zien</h3>
+          </div>
+          <EchtGezien onKies={kiesNaam} />
           <ul className="ex-methodes">
             {METHODE_GROEP.map(m => (
               <li key={m.k}>
