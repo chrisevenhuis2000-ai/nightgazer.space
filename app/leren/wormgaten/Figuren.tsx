@@ -95,7 +95,7 @@ export function VouwFiguur() {
   return (
     <figure className="wg-fig pl-plate">
       <div className="wg-fig__kop"><span className="pl-label">Fig. 1 · Een vel ruimte</span><Soort>Schets</Soort></div>
-      <svg className="wg-svg" viewBox="0 0 460 212" role="img"
+      <svg className="wg-svg" viewBox="50 0 360 212" role="img"
         aria-label={`Een vel dat ${f < 0.05 ? 'plat ligt' : 'dubbelgevouwen wordt'}. Over het vel is het ${AFSTAND_LJ} lichtjaar van A naar B, door de tunnel ${NL0.format(koorde * ljPerEenheid)} lichtjaar.`}>
         {/* Het vel als lint: achterrand, zijkanten, voorrand. */}
         <path d={`${pad(0)} ${pt.slice().reverse().map(p => `L${P(p, 1).map(v => v.toFixed(1)).join(' ')}`).join(' ')} Z`}
@@ -481,7 +481,7 @@ export function KlokFiguur() {
 
   return (
     <figure className="wg-fig pl-plate">
-      <div className="wg-fig__kop"><span className="pl-label">Fig. 6 · Een reizende opening</span><Soort>Echte berekening</Soort></div>
+      <div className="wg-fig__kop"><span className="pl-label">Fig. 7 · Een reizende opening</span><Soort>Echte berekening</Soort></div>
       <div className="wg-reis" aria-hidden="true">
         <div className="wg-reis__baan">
           <span className="wg-reis__mond wg-reis__mond--a">A</span>
@@ -523,6 +523,136 @@ export function KlokFiguur() {
         De tijdrek is gewone speciale relativiteit (dezelfde die GPS-satellieten moeten corrigeren). Het idee om er
         een tijdmachine mee te maken komt van Morris, Thorne en Yurtsever (1988).
       </figcaption>
+    </figure>
+  )
+}
+
+/* ══ 5. Het Casimir-effect ═══════════════════════════════════════════════ */
+
+const HBAR_C = 1.054_571_817e-34 * 299_792_458
+/** Druk van een vel printpapier (80 g/m²) dat plat op tafel ligt, in pascal. */
+const PAPIER_PA = 0.08 * 9.81
+
+export function CasimirFiguur() {
+  const minder = useMinderBeweging()
+  const [d, setD] = useState(0.5) // afstand in micrometer
+  const [fase, setFase] = useState(0)
+  useLus(!minder, dt => setFase(f => (f + dt * 1.4) % (2 * Math.PI)))
+
+  const druk = (Math.PI ** 2 * HBAR_C) / (240 * (d * 1e-6) ** 4) // Pa
+  const keerPapier = druk / PAPIER_PA
+
+  const W = 460, H = 210, ox = W / 2, boven = 30, onder = 170
+  const gat = 34 + ((d - 0.1) / (1.5 - 0.1)) * 150
+  const L = ox - gat / 2, R = ox + gat / 2
+  const golf = (x0: number, x1: number, y: number, lambda: number, amp: number, f: number) => {
+    const pts: string[] = []
+    for (let x = x0; x <= x1; x += 2) pts.push(`${x === x0 ? 'M' : 'L'}${x.toFixed(1)} ${(y + amp * Math.sin((2 * Math.PI * x) / lambda + f)).toFixed(1)}`)
+    return pts.join(' ')
+  }
+  const buiten = [9, 13, 18, 24, 31, 40, 52]
+  const s = Math.cos(fase)
+
+  return (
+    <figure className="wg-fig pl-plate">
+      <div className="wg-fig__kop"><span className="pl-label">Fig. 5 · Het Casimir-effect</span><Soort>Schets met echte formule</Soort></div>
+      <svg className="wg-svg" viewBox={`0 0 ${W} ${H}`} role="img"
+        aria-label={`Twee spiegels op ${NL2.format(d)} micrometer. Buiten passen golfjes van elke lengte, ertussen maar een paar. De druk van buiten is ${wetenschappelijk(druk)} pascal.`}>
+        {/* Buiten: golfjes van elke lengte. */}
+        {buiten.map((l, i) => {
+          const y = boven + 10 + (i * (onder - boven - 20)) / (buiten.length - 1)
+          return (
+            <g key={l} opacity={0.55}>
+              <path d={golf(14, L - 10, y, l, 4, fase * (1 + i * 0.2))} fill="none" stroke={K.orbit} strokeWidth={1.2} />
+              <path d={golf(R + 10, W - 14, y, l, 4, -fase * (1 + i * 0.2))} fill="none" stroke={K.orbit} strokeWidth={1.2} />
+            </g>
+          )
+        })}
+        {/* Ertussen: alleen golven die precies passen. */}
+        {[1, 2, 3].map((n, i) => {
+          const y = boven + 30 + i * 46
+          const pts: string[] = []
+          for (let k = 0; k <= 40; k++) {
+            const x = L + (k / 40) * gat
+            pts.push(`${k ? 'L' : 'M'}${x.toFixed(1)} ${(y + 13 * s * Math.sin((n * Math.PI * k) / 40)).toFixed(1)}`)
+          }
+          return <path key={n} d={pts.join(' ')} fill="none" stroke={K.stempel} strokeWidth={1.5} />
+        })}
+        {/* Spiegels */}
+        <rect x={L - 5} y={boven - 6} width={5} height={onder - boven + 12} fill={K.inkt2} />
+        <rect x={R} y={boven - 6} width={5} height={onder - boven + 12} fill={K.inkt2} />
+        {/* Duwpijlen */}
+        {[L - 18, R + 18].map((x, i) => (
+          <g key={i} stroke={K.goed} strokeWidth={2} fill="none">
+            <line x1={x + (i ? 22 : -22)} y1={onder + 22} x2={x} y2={onder + 22} />
+            <path d={i ? `M${x + 6} ${onder + 17} L${x} ${onder + 22} L${x + 6} ${onder + 27}` : `M${x - 6} ${onder + 17} L${x} ${onder + 22} L${x - 6} ${onder + 27}`} />
+          </g>
+        ))}
+        <text x={14} y={18} className="wg-svg__k">BUITEN: ELKE GOLF PAST</text>
+        <text x={W - 14} y={18} textAnchor="end" className="wg-svg__k">ERTUSSEN: MAAR EEN PAAR</text>
+      </svg>
+      <div className="wg-ctrl">
+        <label className="pl-label" htmlFor="wg-cas">Afstand</label>
+        <input id="wg-cas" type="range" min={0.1} max={1.5} step={0.01} value={d}
+          aria-valuetext={`${NL2.format(d)} micrometer`}
+          onChange={e => setD(Number(e.target.value))} onPointerUp={() => telGebeurtenis('wormgat-casimir')} />
+        <span className="wg-ctrl__eind pl-num">{NL2.format(d)} µm</span>
+      </div>
+      <dl className="wg-lees">
+        <div><dt className="pl-label">Druk op de spiegels</dt><dd className="pl-num">{wetenschappelijk(druk)} Pa</dd></div>
+        <div>
+          <dt className="pl-label">Vergeleken met</dt>
+          <dd>{keerPapier >= 1
+            ? <>{NL0.format(keerPapier)} × een vel papier op tafel</>
+            : <>1/{NL0.format(1 / keerPapier)} van een vel papier op tafel</>}</dd>
+        </div>
+      </dl>
+      <figcaption>
+        Ook &lsquo;leeg&rsquo; vacuüm trilt een beetje. Tussen twee spiegels passen minder trillingen dan erbuiten,
+        dus is daar iets minder energie: minder dan niets. De druk volgt π²ħc / 240d⁴; halveer de afstand en hij wordt
+        zestien keer zo groot. Een duizendste millimeter is al heel dichtbij, en toch is het effect nauwelijks te meten.
+      </figcaption>
+    </figure>
+  )
+}
+
+/* ══ 8. Honderd jaar wormgaten ═══════════════════════════════════════════ */
+
+const TIJDLIJN: { jaar: number; soort: string; wie: string; wat: string }[] = [
+  { jaar: 1916, soort: 'Berekening', wie: 'Ludwig Flamm',                 wat: 'ziet dat de oplossing voor een zwart gat twee kanten heeft.' },
+  { jaar: 1935, soort: 'Berekening', wie: 'Einstein en Rosen',            wat: 'beschrijven de brug tussen die twee kanten.' },
+  { jaar: 1957, soort: 'Idee',       wie: 'John Wheeler',                 wat: 'bedenkt het woord wormgat.' },
+  { jaar: 1962, soort: 'Berekening', wie: 'Fuller en Wheeler',            wat: 'laten zien dat de brug dichtknijpt voordat iets erdoor kan.' },
+  { jaar: 1973, soort: 'Berekening', wie: 'Homer Ellis',                  wat: 'vindt een wormgat zonder horizon.' },
+  { jaar: 1988, soort: 'Berekening', wie: 'Morris en Thorne',             wat: 'zetten op een rij wat een doorkruisbaar wormgat nodig heeft. Met Yurtsever: het kan een tijdmachine worden.' },
+  { jaar: 1989, soort: 'Berekening', wie: 'Matt Visser',                  wat: 'schat hoeveel exotische materie dat kost.' },
+  { jaar: 1992, soort: 'Idee',       wie: 'Stephen Hawking',              wat: 'vermoedt dat de natuur tijdmachines tegenhoudt.' },
+  { jaar: 1997, soort: 'Meting',     wie: 'Steve Lamoreaux',              wat: 'meet het Casimir-effect nauwkeurig: negatieve energie bestaat, in het klein.' },
+  { jaar: 2013, soort: 'Idee',       wie: 'Maldacena en Susskind',        wat: 'opperen ER = EPR: verstrengeling als piepklein wormgat.' },
+  { jaar: 2014, soort: 'Film',       wie: 'Interstellar',                 wat: 'laat een doorgerekend wormgat zien in de bioscoop.' },
+  { jaar: 2022, soort: 'Simulatie',  wie: 'Google Sycamore',              wat: 'simuleert een speelgoedmodel op 9 qubits. Geen echt wormgat.' },
+]
+
+export function TijdlijnFiguur() {
+  return (
+    <figure className="wg-fig pl-plate">
+      <div className="wg-fig__kop"><span className="pl-label">Fig. 8 · Honderd jaar wormgaten</span><Soort>Tijdlijn</Soort></div>
+      <ol className="wg-tijd">
+        {TIJDLIJN.map(t => (
+          <li key={`${t.jaar}-${t.wie}`} data-soort={t.soort}>
+            <span className="wg-tijd__jaar pl-num">{t.jaar}</span>
+            <span className="wg-tijd__punt" aria-hidden="true" />
+            <span className="wg-tijd__tekst"><strong>{t.wie}</strong> {t.wat}</span>
+            <span className="wg-tijd__soort pl-label">{t.soort}</span>
+          </li>
+        ))}
+        <li className="wg-tijd__open">
+          <span className="wg-tijd__jaar pl-num">…</span>
+          <span className="wg-tijd__punt" aria-hidden="true" />
+          <span className="wg-tijd__tekst"><strong>Eerste waarneming van een wormgat</strong> nog niet. Misschien nooit.</span>
+          <span className="wg-tijd__soort pl-label">Open</span>
+        </li>
+      </ol>
     </figure>
   )
 }

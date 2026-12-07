@@ -57,7 +57,7 @@ export default function Uitzicht({ stil = false, beginL = START, beginYaw = 0 }:
     if (!el) return
     const meet = () => {
       const css = el.parentElement!.clientWidth
-      const w = Math.max(200, Math.min(stil ? 400 : 520, Math.round(css / 1.6)))
+      const w = Math.max(200, Math.min(stil ? 420 : 640, Math.round(css / 1.5)))
       const h = Math.round(w * (css < 560 ? 0.9 : 0.58))
       if (el.width !== w || el.height !== h) { el.width = w; el.height = h; vuil.current = true }
     }
@@ -160,6 +160,7 @@ export default function Uitzicht({ stil = false, beginL = START, beginYaw = 0 }:
 
   return (
     <div className="wg-zicht">
+      <div className="wg-fig__kop wg-zicht__kop"><span className="pl-label">Fig. 6 · Het uitzicht</span><span className="wg-soort pl-label">Echte berekening</span></div>
       <div className="wg-zicht__vak">
         <canvas
           ref={canvas}

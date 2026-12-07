@@ -371,3 +371,48 @@
   .wg-svg__k { font-size: 12px; }
   .wg-svg__t--klein { font-size: 12px; }
 }
+
+/* ── Ronde 2: bredere figuren, tijdlijn ──────────────────────────────── */
+.wg-tekst { max-width: 980px; }
+.wg-h > .wg-fig, .wg-h > .wg-zicht { max-width: 980px; }
+.wg-zicht__kop { position: relative; }
+.wg-fig .wg-svg { max-height: 420px; }
+
+.wg-tijd { list-style: none; margin: 0; padding: 10px 16px 14px; position: relative; }
+.wg-tijd li {
+  display: grid;
+  grid-template-columns: 4.2em 22px minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 0 12px;
+  padding: 9px 0;
+  position: relative;
+}
+.wg-tijd li + li { border-top: 1px solid var(--pl-rule-soft); }
+.wg-tijd__jaar { color: var(--pl-stamp); font-size: 0.9375rem; }
+.wg-tijd__punt { width: 9px; height: 9px; background: var(--pl-orbit); justify-self: center; align-self: center; }
+.wg-tijd li[data-soort="Meting"] .wg-tijd__punt { background: var(--pl-good); }
+.wg-tijd li[data-soort="Film"] .wg-tijd__punt,
+.wg-tijd li[data-soort="Simulatie"] .wg-tijd__punt { background: transparent; border: 1.5px solid var(--pl-stamp); }
+.wg-tijd__open .wg-tijd__punt { background: transparent; border: 1.5px dashed var(--pl-warn); }
+.wg-tijd__tekst { color: var(--pl-ink-2); font-size: 0.9375rem; line-height: 1.55; }
+.wg-tijd__tekst strong { color: var(--pl-ink); font-weight: 600; }
+.wg-tijd__soort { font-size: 0.6875rem; color: var(--pl-ink-3); }
+.wg-tijd__open .wg-tijd__soort { color: var(--pl-warn); }
+@media (max-width: 560px) {
+  .wg-tijd li { grid-template-columns: 3.4em 14px minmax(0, 1fr); }
+  .wg-tijd__soort { grid-column: 3; margin-top: 6px; }
+}
+.wg-tijd__punt { align-self: start; margin-top: 0.55em; position: relative; z-index: 1; }
+.wg-tijd::before {
+  content: '';
+  position: absolute;
+  top: 22px; bottom: 26px;
+  left: calc(16px + 4.2em + 12px + 10.5px);
+  width: 1px;
+  background: var(--pl-rule);
+}
+@media (max-width: 560px) {
+  .wg-tijd::before { left: calc(16px + 3.4em + 12px + 6.5px); }
+  .wg-ctrl input[type="range"] { flex: 1 1 90px; min-width: 0; }
+  .wg-ctrl__eind { min-width: 0; }
+}

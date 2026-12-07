@@ -13,7 +13,7 @@ import Link from 'next/link'
 import { SiteFooter } from '../../components/SiteFooter'
 import { archivo, FOOTER_COLS, PlateHead, editionLabel } from '@/app/_plate/shared'
 import Uitzicht from './Uitzicht'
-import { VouwFiguur, TrechterFiguur, BrugFiguur, MassaFiguur, KlokFiguur } from './Figuren'
+import { VouwFiguur, TrechterFiguur, BrugFiguur, MassaFiguur, KlokFiguur, CasimirFiguur, TijdlijnFiguur } from './Figuren'
 import './wormgaten.css'
 
 const HOOFDSTUKKEN = [
@@ -247,10 +247,15 @@ export default function Wormgaten() {
               </p>
               <MassaFiguur />
               <p>
-                Negatieve energie bestaat wel, in piepkleine hoeveelheden. Twee spiegeltjes vlak bij elkaar trekken
-                elkaar aan, omdat het lege vacuüm ertussen net iets minder energie heeft dan erbuiten. Dat
-                Casimir-effect is gemeten, voor het eerst nauwkeurig in 1997. Maar zoals je hierboven ziet: voor een
-                bruikbaar wormgat kom je astronomisch veel tekort.
+                Negatieve energie bestaat wel, in piepkleine hoeveelheden. Twee spiegeltjes vlak bij elkaar worden
+                naar elkaar toe geduwd, omdat het lege vacuüm ertussen net iets minder energie heeft dan erbuiten. Dat
+                Casimir-effect is gemeten, voor het eerst nauwkeurig in 1997. Schuif de spiegels maar eens naar elkaar
+                toe.
+              </p>
+              <CasimirFiguur />
+              <p>
+                Echt, maar minuscuul. Zoals je bij Fig. 4 zag: voor een wormgat waar een mens doorheen past, kom je
+                astronomisch veel tekort.
               </p>
             </Hoofdstuk>
 
@@ -318,6 +323,11 @@ export default function Wormgaten() {
             </Hoofdstuk>
 
             <Hoofdstuk nr={7}>
+              <p>
+                Wormgaten zijn ruim honderd jaar oud, als idee. In die eeuw kwamen er veel berekeningen bij, een paar
+                metingen van iets wat erop lijkt, en een film. Een wormgat zelf zat er nooit tussen.
+              </p>
+              <TijdlijnFiguur />
               <p>Even op een rij, zonder opsmuk.</p>
               <dl className="wg-feiten">
                 <div>
