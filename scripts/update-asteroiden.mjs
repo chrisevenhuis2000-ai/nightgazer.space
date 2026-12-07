@@ -24,7 +24,7 @@ const UIT = process.env.ASTEROIDEN_UIT || path.join(process.cwd(), 'public', 'da
 
 /** Bekende rotsen die altijd in de kaart staan (SBDB-zoekterm → korte uitleg). */
 export const BEKEND = [
-  { sstr: '99942',  uitleg: 'Scheert op 13 april 2029 op zo’n 32.000 km langs de aarde, dichter dan veel satellieten. Dan met het blote oog te zien vanuit Europa.' },
+  { sstr: '99942',  uitleg: 'Scheert op 13 april 2029 op zo’n 32.000 km boven het aardoppervlak langs, dichter dan de satellieten voor tv en weer. Dan met het blote oog te zien vanuit Europa, ongeveer zo helder als de sterren van de Kleine Beer.' },
   { sstr: '101955', uitleg: 'NASA’s OSIRIS-REx haalde in 2020 gruis van Bennu en bracht het in 2023 naar de aarde.' },
   { sstr: '65803',  uitleg: 'In 2022 ramde NASA’s DART-sonde maantje Dimorphos. Zijn rondje om Didymos werd 33 minuten korter: de eerste test van planetaire verdediging.' },
   { sstr: '433',    uitleg: 'De eerste ontdekte aardscheerder (1898) en de eerste planetoïde waar een sonde op landde (NEAR Shoemaker, 2001).' },
