@@ -465,7 +465,7 @@ export default function ArtikelPlaat({ slug, initial = null }: {
                     </button>
                     {groot && (
                       <BeeldSpeler
-                        beelden={[{ src: IMG(imageUrl, 1600), zoom: IMG(imageUrl), alt: article.imageAlt || article.title, credit: imageCredit }]}
+                        beelden={[{ src: IMG(imageUrl, 2000), dzi: article.galerij.find(g => g.beeld === imageUrl)?.dzi, alt: article.imageAlt || article.title, credit: imageCredit }]}
                         index={0}
                         onIndex={() => {}}
                         onSluit={() => setGroot(false)}

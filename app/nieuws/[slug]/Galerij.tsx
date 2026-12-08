@@ -18,14 +18,14 @@ export function Galerij({ beelden, credit }: { beelden: GalerijBeeld[]; credit: 
   }, [open])
 
   const speler: SpelerBeeld[] = beelden.map(g => ({
-    src: g.beeld, zoom: g.zoom, poster: g.klein, alt: g.alt, titel: g.titel, tekst: g.tekst,
+    src: g.beeld, dzi: g.dzi, klein: g.klein, alt: g.alt, titel: g.titel, tekst: g.tekst,
     credit, bron: g.bron, bronLabel: 'Meer bij NASA', video: g.video,
   }))
 
   return (
     <section className="pl-galerij" aria-labelledby="pl-galerij-kop">
       <h2 id="pl-galerij-kop" className="pl-tkop">Alle {beelden.length} beelden</h2>
-      <p className="pl-body-s pl-galerij__hint">Tik of klik op een beeld om het groot te bekijken en in te zoomen.</p>
+      <p className="pl-body-s pl-galerij__hint">Tik of klik op een beeld om het groot te bekijken. In de speler zoom je in tot op de volle NASA-resolutie.</p>
       <ol className="pl-galerij__raster">
         {beelden.map((g, i) => (
           <li key={g.id}>
