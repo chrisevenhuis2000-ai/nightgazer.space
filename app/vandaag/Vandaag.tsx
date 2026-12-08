@@ -30,7 +30,7 @@ import { Cadeautijd } from '@/app/_plate/Cadeautijd'
 import { OmhoogBlok } from '@/app/_plate/OmhoogBlok'
 import { archivo, FOOTER_COLS, PlateHead, editionLabel, img } from '@/app/_plate/shared'
 import { Ico } from '@/app/_plate/Instruments'
-import { artikelLink, nuInNederland, uitArchief, zichtbaar, type DagmapItem } from '@/lib/dagmap'
+import { artikelLink, nuInNederland, reelLink, reelNu, uitArchief, zichtbaar, type BioReel, type DagmapItem } from '@/lib/dagmap'
 import { HULPMIDDEL, NACHTEN } from '@/lib/omhoog'
 
 const INSTAGRAM = 'https://www.instagram.com/nightgazer.space/'
@@ -48,8 +48,9 @@ interface Kaart { slug: string; title: string; excerpt: string; imageUrl?: strin
 /** "Uit ons archief · 7 mei": zo ziet niemand een ouder artikel aan voor nieuws van vandaag. */
 const archiefTekst = (k: Kaart) => `Uit ons archief · ${datumTekst(k.gepubliceerd)}`
 
-export default function Vandaag({ items, nieuwste, gebouwd }: {
+export default function Vandaag({ items, reels = [], nieuwste, gebouwd }: {
   items: DagmapItem[]
+  reels?: (BioReel & DagmapItem)[]
   nieuwste: Kaart[]
   gebouwd: string
 }) {
@@ -64,9 +65,11 @@ export default function Vandaag({ items, nieuwste, gebouwd }: {
   const nacht = nachtNr >= 0 ? NACHTEN[nachtNr] : null
   // De carrousel van vandaag gaat voor; zonder die carrousel leidt de nacht van vandaag.
   const carrouselVandaag = opPost && lijst[0]?.datum === vandaag
-  const nachtEerst = !!nacht && !carrouselVandaag
-  const top: Kaart | undefined = nachtEerst ? undefined : lijst[0]
-  const rest: Kaart[] = nachtEerst ? lijst : lijst.slice(1)
+  // Een reel die naar de bio verwijst gaat een week lang voor alles: wie van die reel komt, moet zijn artikel meteen zien.
+  const reel = reelNu(reels, nu)
+  const nachtEerst = !reel && !!nacht && !carrouselVandaag
+  const top: Kaart | undefined = reel ?? (nachtEerst ? undefined : lijst[0])
+  const rest: Kaart[] = reel ? lijst.filter(k => k.slug !== reel.slug) : nachtEerst ? lijst : lijst.slice(1)
 
   return (
     <div className={`pl ${archivo.variable}`}>
@@ -106,18 +109,18 @@ export default function Vandaag({ items, nieuwste, gebouwd }: {
               )}
               <div className="pl-uhero__in">
                 <span className="pl-label pl-label--stamp">
-                  {!opPost ? 'Het nieuwste artikel' : carrouselVandaag ? `Vandaag op Instagram · ${datumTekst(top.datum)}` : `Laatste carrousel · ${datumTekst(top.datum)}`}
+                  {reel ? `Uit onze reel · ${datumTekst(reel.datum)}` : !opPost ? 'Het nieuwste artikel' : carrouselVandaag ? `Vandaag op Instagram · ${datumTekst(top.datum)}` : `Laatste carrousel · ${datumTekst(top.datum)}`}
                 </span>
                 <h1 id="pl-vdg-kop" className="pl-h1 pl-vdg__hook">{top.hook || top.title}</h1>
-                {opPost && uitArchief(top) && <span className="pl-label">{archiefTekst(top)}</span>}
+                {!reel && opPost && uitArchief(top) && <span className="pl-label">{archiefTekst(top)}</span>}
                 {top.vraag && <p className="pl-vdg__vraag">{top.vraag}</p>}
                 <p className="pl-uhero__lede">{top.excerpt}</p>
                 <div className="pl-vdg__actie">
-                  <Link href={artikelLink(top)} className="pl-btn pl-btn--act">
-                    {opPost ? 'Lees het antwoord' : 'Lees het artikel'}
+                  <Link href={reel ? reelLink(reel) : artikelLink(top)} className="pl-btn pl-btn--act">
+                    {reel ? 'Lees het artikel' : opPost ? 'Lees het antwoord' : 'Lees het artikel'}
                     <Ico.arrow />
                   </Link>
-                  {opPost && <span className="pl-vdg__titel">{top.title}</span>}
+                  {(reel || opPost) && <span className="pl-vdg__titel">{top.title}</span>}
                 </div>
               </div>
             </div>

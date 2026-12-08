@@ -18,6 +18,31 @@ export interface DagmapRegel {
   vraag?: string
 }
 
+/** Een reel die naar de bio verwijst (content/bio-reels.json). Staat op /vandaag
+    bovenaan vanaf datum+tijd tot (exclusief) `tot`, boven carrousel en nacht. */
+export interface BioReel extends DagmapRegel {
+  /** YYYY-MM-DD, Nederlandse datum: vanaf deze dag niet meer uitgelicht. Standaard 7 dagen. */
+  tot?: string
+}
+
+/** Standaard: een reel blijft een week bovenaan /vandaag. */
+export const REEL_DAGEN = 7
+
+function plusDagen(d: string, n: number): string {
+  const t = new Date(Date.UTC(+d.slice(0, 4), +d.slice(5, 7) - 1, +d.slice(8, 10) + n))
+  return t.toISOString().slice(0, 10)
+}
+
+/** De reel die nu bovenaan /vandaag hoort (live en nog niet verlopen), of undefined. */
+export function reelNu<T extends BioReel>(reels: T[], nu: string): T | undefined {
+  return zichtbaar(reels, nu).find(r => nu.slice(0, 10) < (r.tot || plusDagen(r.datum, REEL_DAGEN)))
+}
+
+/** Link naar het artikel vanuit een reel. */
+export function reelLink(r: Pick<DagmapRegel, 'slug' | 'datum'>): string {
+  return `/nieuws/${r.slug}/?utm_source=instagram&utm_medium=reel&utm_campaign=reel-${r.datum}`
+}
+
 export interface DagmapItem extends DagmapRegel {
   title: string
   excerpt: string
