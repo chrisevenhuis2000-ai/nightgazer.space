@@ -1438,6 +1438,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-12-08",
+      "slug": "nasas-imap-reveals-new-structures-at-solar-systems-edge",
+      "titel": "NASA-sonde IMAP ontdekt nieuwe structuren aan de rand van het zonnestelsel",
+      "beg": {
+        "q": "Waarom kunnen wetenschappers met de sonde IMAP achterhalen waar bepaalde deeltjes aan de rand van het zonnestelsel vandaan kwamen?",
+        "options": [
+          "De deeltjes sturen zelf een radiosignaal uit met daarin hun herkomst",
+          "De deeltjes laten een zichtbaar spoor achter in de ruimte",
+          "Neutrale deeltjes worden niet afgebogen door magnetische velden en vliegen daarom in een rechte lijn naar de sonde",
+          "De deeltjes bewegen sneller dan het licht en komen daardoor altijd als eerste aan"
+        ],
+        "correct": 2,
+        "explain": "Deeltjes zonder lading trekken zich niets aan van magnetische velden, dus ze vliegen rechtdoor. Als je ziet uit welke richting ze komen, weet je waar ze zijn ontstaan. Geladen deeltjes worden juist door magnetische velden alle kanten op gebogen."
+      },
+      "ama": {
+        "q": "Hoe worden energetische neutrale atomen (ENA's) gevormd die IMAP gebruikt om de rand van de heliosfeer in kaart te brengen?",
+        "options": [
+          "Geladen zonnewinddeeltjes pikken aan de rand van de heliosfeer een elektron op en worden neutraal",
+          "Kosmische straling wordt in de aardatmosfeer omgezet in neutrale atomen",
+          "Neutrale waterstofatomen worden door de zon gesplitst in protonen en neutronen",
+          "Atomen in de stralingsgordels van de aarde verliezen hun neutronen"
+        ],
+        "correct": 0,
+        "explain": "Geladen deeltjes uit de zonnewind nemen via ladingsuitwisseling een elektron op en worden neutraal. Daardoor ontsnappen ze aan de magnetische velden en reizen ze rechtdoor, zodat hun herkomst te bepalen is. Dit principe gebruikte ook IBEX al."
+      },
+      "pro": {
+        "q": "Waarom bieden ENA-metingen een directe afbeelding van de plasmagebieden aan de rand van de heliosfeer, terwijl geladen deeltjes dat niet doen?",
+        "options": [
+          "Na ladingsuitwisseling is de Lorentzkracht nul, dus de ENA's volgen ballistische, rechte banen vanaf de bronregio",
+          "ENA's worden in de heliosfeer door de zonnewind afgeremd en bewaren daardoor hun oorspronkelijke richting",
+          "ENA's planten zich als elektromagnetische golf voort met de lichtsnelheid in vacuüm",
+          "ENA's hebben een veel hogere energie dan geladen deeltjes en worden daardoor niet door zwaartekracht beïnvloed"
+        ],
+        "correct": 0,
+        "explain": "De Lorentzkracht F = qv×B is nul bij q = 0, dus ENA's worden niet afgebogen door interplanetaire of interstellaire magnetische velden. Hun aankomstrichting wijst daardoor naar de bronregio. Op de weg naar de sonde kunnen ze nog wel door zwaartekracht en stralingsdruk worden beïnvloed, maar die effecten zijn klein ten opzichte van de rechte baan."
+      }
+    },
+    {
       "datum": "2026-12-07",
       "slug": "satellites-in-the-thermosphere",
       "titel": "NASA-visualisatie toont hoe de superzonnestorm van mei 2024 aan satellieten trok",
@@ -1930,45 +1968,7 @@
         "correct": 1,
         "explain": "Een splijtingsreactor splijt atoomkernen in een kettingreactie, wat veel meer vermogen geeft (hier 20 kW elektrisch). RTG's leveren slechts enkele honderden watt uit de warmte van vervallend materiaal zoals plutonium-238, en zetten die warmte om via thermo-elektrische elementen."
       }
-    },
-    {
-      "datum": "2026-11-23",
-      "slug": "nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-",
-      "titel": "NASA zoekt bedrijven voor eerste kernreactor op de maan",
-      "beg": {
-        "q": "Waarom is een kernreactor op de maan handiger dan zonnepanelen om een maanbasis van stroom te voorzien?",
-        "options": [
-          "Een reactor werkt op maanstof, dat overal ligt",
-          "Een reactor hoeft nooit te worden gebouwd of getest",
-          "Op de maan schijnt de zon te zwak voor zonnepanelen",
-          "Een reactor blijft stroom leveren tijdens de lange maannacht, zonnepanelen niet"
-        ],
-        "correct": 3,
-        "explain": "Een maannacht duurt ongeveer veertien aardse dagen, en dan leveren zonnepanelen niets. Een reactor heeft geen zonlicht nodig en draait dag en nacht door, ook in kraters waar de zon nooit komt."
-      },
-      "ama": {
-        "q": "Welk voordeel heeft een splijtingsreactor boven zonnepanelen voor een maanbasis dicht bij de zuidpool?",
-        "options": [
-          "Hij levert ook stroom in permanent beschaduwde kraters en tijdens de maannacht van ongeveer 14 aardse dagen",
-          "Hij werkt door fusie van waterstof uit het maanoppervlak",
-          "Hij heeft geen koeling nodig omdat de maan zo koud is",
-          "Hij haalt zijn energie uit de natuurlijke warmte van het maangesteente"
-        ],
-        "correct": 0,
-        "explain": "Een reactor is niet afhankelijk van zonlicht, dus hij werkt ook in kraters die nooit zon zien en tijdens de lange maannacht. Een splijtingsreactor gebruikt het splijten van zware atoomkernen, geen fusie of aardwarmte."
-      },
-      "pro": {
-        "q": "Waarom is een splijtingsreactor met 20 kWe geschikter dan een radio-isotopengenerator voor een maanbasis?",
-        "options": [
-          "Hij levert veel meer elektrisch vermogen, onafhankelijk van zonlicht, dan een RTG kan bieden",
-          "Hij gebruikt geen radioactief materiaal en is daardoor veiliger",
-          "Hij zet warmte om in stroom met een rendement van bijna 100 procent",
-          "Hij haalt zijn warmte uit natuurlijk verval van radioactief materiaal, net als Voyager"
-        ],
-        "correct": 0,
-        "explain": "Een RTG zet warmte van natuurlijk radioactief verval om in slechts enkele honderden watt, zoals bij Voyager en Curiosity. Een splijtingsreactor met kettingreactie levert tientallen keren meer vermogen, ook zonder zonlicht. Omzetting van warmte naar stroom blijft altijd ver onder 100 procent rendement."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-07T21:17:11.519Z"
+  "bijgewerkt": "2026-12-08T19:39:15.125Z"
 }
