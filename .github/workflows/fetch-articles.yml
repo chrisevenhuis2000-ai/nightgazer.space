@@ -2,7 +2,7 @@ name: 🤖 Auto-Fetch Articles
 # Breaking-runs (bron=breaking, gestart door de nieuwswachter in de worker,
 # cf-worker/breaking.mjs) krijgen een eigen naam. De check "vandaag al
 # geslaagd" telt ze niet mee, zodat de gewone dagrun gewoon draait.
-run-name: ${{ inputs.bron == 'breaking' && format('Breaking: {0}', inputs.breaking_titel) || 'Auto-Fetch Articles' }}
+run-name: "${{ inputs.bron == 'breaking' && format('Breaking - {0}', inputs.breaking_titel) || 'Auto-Fetch Articles' }}"
 
 on:
   schedule:
@@ -59,7 +59,7 @@ jobs:
           vandaag=$(date -u +%Y-%m-%d)
           n=$(gh api -X GET "repos/${{ github.repository }}/actions/workflows/fetch-articles.yml/runs" \
                 -f status=success -f created=">=${vandaag}" \
-                --jq '[.workflow_runs[] | select(.display_title | startswith("Breaking") | not)] | length')
+                --jq '[.workflow_runs[] | select(.display_title | startswith("Breaking - ") | not)] | length')
           if [ "${n:-0}" -gt 0 ]; then
             echo "al_gedaan=true" >> "$GITHUB_OUTPUT"
             echo "Vandaag al ${n} geslaagde run(s); deze ($BRON) slaat over." | tee -a "$GITHUB_STEP_SUMMARY"
