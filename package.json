@@ -38,7 +38,8 @@
     "test:asteroiden": "node scripts/test-asteroiden.mjs",
     "test:snaartheorie": "node scripts/test-snaartheorie.mjs",
     "test:zwarte-gaten": "node scripts/test-zwarte-gaten.mjs",
-    "test:wormgat": "node scripts/test-wormgat.mjs"
+    "test:wormgat": "node scripts/test-wormgat.mjs",
+    "test:breaking": "node scripts/test-breaking.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.134.0",

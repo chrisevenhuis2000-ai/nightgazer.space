@@ -1,6 +1,7 @@
 import { APOD_FEED, parseFeed, bouwApod, apodDatum } from './apod.mjs'
 import { magBeeld } from './beeldhosts.mjs'
 import { WORKFLOW_CRONS, startWorkflow } from './workflows.mjs'
+import { wacht as breakingWacht, startBreaking, KV_LOG as BREAKING_LOG } from './breaking.mjs'
 import { maakDatapunt, statsSql, TEL_DATASET } from './teller.mjs'
 import { GEM_PREFIX, keurTelling, telSleutel, uitslag } from './geminiden.mjs'
 import { bouwVerzoek, snoeiAntwoord, MAX_TEKST } from './claude.mjs'
@@ -601,6 +602,32 @@ export default {
       return new Response(null, { status: 204, headers: { 'Access-Control-Allow-Origin': getAllowedOrigin(request) } })
     }
 
+    // ── Breaking nieuws: logboek van de nieuwswachter (cf-worker/breaking.mjs)
+    // GET: openbaar, de LXC leest hier welk groot nieuws er is.
+    // POST { url, titel, bron }: handmatig groot nieuws melden, met secret
+    // BREAKING_TOKEN als Bearer. Slaat score, Claude en de weeklimiet over.
+    if (url.pathname === '/breaking' && (request.method === 'GET' || request.method === 'POST')) {
+      if (!env.SUBS) return cors(request, JSON.stringify({ error: 'geen opslag' }), 503)
+      if (request.method === 'GET') {
+        const log = (await env.SUBS.get(BREAKING_LOG, 'json')) || []
+        return cors(request, JSON.stringify({ items: log }), 200, { 'Cache-Control': 'no-store' })
+      }
+      const auth = request.headers.get('Authorization') || ''
+      if (!env.BREAKING_TOKEN || auth !== `Bearer ${env.BREAKING_TOKEN}`) {
+        return cors(request, JSON.stringify({ error: 'niet toegestaan' }), 401)
+      }
+      let body = {}
+      try { body = await request.json() } catch {}
+      const link = typeof body.url === 'string' ? body.url.trim() : ''
+      if (!/^https:\/\/([a-z0-9-]+\.)*(nasa\.gov|esa\.int)\//i.test(link)) {
+        return cors(request, JSON.stringify({ error: 'alleen een https-link van nasa.gov of esa.int' }), 400)
+      }
+      const titel = typeof body.titel === 'string' && body.titel.trim() ? body.titel.trim().slice(0, 200) : link
+      const bron = /esa\.int/i.test(link) ? 'ESA' : /jpl\.nasa\.gov/i.test(link) ? 'JPL' : 'NASA'
+      const rec = await startBreaking(env, { titel, link, bron }, { handmatig: true }, startWorkflow)
+      return cors(request, JSON.stringify(rec))
+    }
+
     // ── Teller: cijfers per dag ──────────────────────────────────────────
     // Alleen totalen, geen losse metingen. Vijf minuten gecachet, zodat
     // herhaald opvragen het SQL-budget van Analytics Engine niet opmaakt.
@@ -848,6 +875,9 @@ export default {
       ctx.waitUntil(startWorkflow(env, workflow))
       return
     }
+
+    // Nieuwswachter: groot nieuws in de feeds → los artikel (cf-worker/breaking.mjs)
+    if (env.SUBS) ctx.waitUntil(breakingWacht(env, startWorkflow).catch(e => console.error('breaking:', e)))
 
     if (!env.SUBS || !env.VAPID_PUBLIC_KEY || !env.VAPID_PRIVATE_KEY) return
 

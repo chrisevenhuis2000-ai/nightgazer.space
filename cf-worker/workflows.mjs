@@ -23,7 +23,8 @@ export const WORKFLOW_CRONS = {
  * Start één workflow op main. → { ok, status, melding }
  * Gooit nooit: een cron die faalt mag de Worker niet laten struikelen.
  */
-export async function startWorkflow(env, bestand, fetchFn = fetch) {
+export async function startWorkflow(env, bestand, inputs = { bron: 'worker' }, fetchFn = fetch) {
+  if (typeof inputs === 'function') { fetchFn = inputs; inputs = { bron: 'worker' } }
   if (!env.GITHUB_DISPATCH_TOKEN) {
     const melding = `GITHUB_DISPATCH_TOKEN ontbreekt; ${bestand} niet gestart`
     console.warn(melding)
@@ -42,7 +43,7 @@ export async function startWorkflow(env, bestand, fetchFn = fetch) {
       },
       // bron=worker: de workflow weet zo dat hij een dubbele run moet
       // overslaan; een handmatige run uit GitHub draait altijd.
-      body: JSON.stringify({ ref: 'main', inputs: { bron: 'worker' } }),
+      body: JSON.stringify({ ref: 'main', inputs }),
     })
     if (res.status === 204) {
       console.log(`${bestand} gestart`)
