@@ -229,10 +229,45 @@ const melding = s => String(s).replace(/\r?\n/g, ' ').replace(/::/g, ': :')
  * @param {object} [opts] alleen voor de tests: feeds, articlesDir, laadFeed
  *   (feed → items), fetchPagina, client, now, samenvattingPad
  */
+/* Breaking: de nieuwswachter (cf-worker/breaking.mjs) start deze workflow
+   met één link. Dan schrijven we alleen dat ene artikel, markeren het met
+   `breaking: true` en zetten public/breaking.json, waar de promobalk
+   ("Net binnen", 48 uur) en de LXC (carrousel en reel) op lezen. */
+const BREAKING_UUR = 48
+const BREAKING_PAD = path.join(__dirname, '..', 'public', 'breaking.json')
+
+function breakingFeed(url, titel, bron) {
+  let origin = ''
+  try { origin = new URL(url).origin + '/' } catch { return null }
+  const naam = ['NASA', 'JPL', 'ESA'].includes(bron) ? bron : (/esa\.int/i.test(url) ? 'ESA' : 'NASA')
+  return {
+    url: origin, source: naam, category: naam === 'ESA' ? 'educatie' : 'missies', breaking: true,
+    items: [{ title: titel || url, link: url }],
+  }
+}
+
+function schrijfBreaking(pad, { slug, titel, nu }) {
+  const rec = {
+    actief: true,
+    slug,
+    href: `/nieuws/${slug}/`,
+    url: `https://nightgazer.space/nieuws/${slug}/`,
+    titel,
+    sinds: nu.toISOString(),
+    eind: new Date(nu.getTime() + BREAKING_UUR * 3600000).toISOString(),
+  }
+  fs.writeFileSync(pad, JSON.stringify(rec, null, 2) + '\n')
+  return rec
+}
+
 async function main(opts = {}) {
-  const feeds       = opts.feeds || FEEDS
   const articlesDir = opts.articlesDir || ARTICLES_DIR
   const now         = opts.now || (() => new Date())
+  const breakingUrl = opts.breakingUrl ?? process.env.BREAKING_URL ?? ''
+  const breaking    = breakingUrl ? breakingFeed(breakingUrl, opts.breakingTitel ?? process.env.BREAKING_TITEL, opts.breakingBron ?? process.env.BREAKING_BRON) : null
+  if (breakingUrl && !breaking) throw new Error(`BREAKING_URL is geen geldige link: ${breakingUrl}`)
+  const feeds       = breaking ? [breaking] : (opts.feeds || FEEDS)
+  const breakingPad = opts.breakingPad || BREAKING_PAD
   if (!fs.existsSync(articlesDir)) fs.mkdirSync(articlesDir, { recursive: true })
 
   const parser = new Parser({
@@ -245,7 +280,7 @@ async function main(opts = {}) {
       ],
     },
   })
-  const laadFeed = opts.laadFeed || (async feed => (await parser.parseURL(feed.url)).items)
+  const laadFeed = breaking ? (async feed => feed.items) : (opts.laadFeed || (async feed => (await parser.parseURL(feed.url)).items))
 
   const heeftSleutel = !!(opts.client || process.env.ANTHROPIC_API_KEY)
   const client = opts.client || (heeftSleutel ? N.maakClient() : null)
@@ -292,19 +327,23 @@ async function main(opts = {}) {
       // komt dus vanzelf opnieuw aan de beurt.
       if (fs.existsSync(filePath)) {
         console.log(`  ⏭  Already exists: ${title}`)
+        if (feed.breaking) {
+          const bestaand = (fs.readFileSync(filePath, 'utf-8').match(/^title: "(.*)"$/m) || [])[1] || title
+          stats.breaking = schrijfBreaking(breakingPad, { slug, titel: bestaand.replace(/\\"/g, '"'), nu: now() })
+        }
         continue
       }
 
       // Eerder als niet relevant beoordeeld: niet elke dag opnieuw laten
       // beoordelen (kost een aanroep, en een ander oordeel zou het alsnog
       // publiceren).
-      if (nietRelevant[slug]) {
+      if (nietRelevant[slug] && !feed.breaking) {
         console.log(`  ⏭  Eerder niet relevant: ${title} (${nietRelevant[slug].reden})`)
         continue
       }
 
       console.log(`  ✍  Processing: ${title}`)
-      const vooraf = N.voorfilter(title)
+      const vooraf = feed.breaking ? null : N.voorfilter(title)
       if (vooraf) {
         sla(title, `niet relevant: ${vooraf} (geen Claude-aanroep)`)
         onthoudNietRelevant(slug, title, vooraf)
@@ -352,8 +391,8 @@ excerpt: "${yaml(r.data.excerpt)}"
 category: "${category}"
 author: "Redactie NightGazer"
 publishedAt: "${now().toISOString()}"
-featured: false
-tags: []
+featured: ${feed.breaking ? 'true' : 'false'}
+${feed.breaking ? 'breaking: true\n' : ''}tags: []
 source: "${yaml(bronNaam)}"
 sourceUrl: "${yaml(bronUrl)}"
 ${isTip ? `tipSource: "${yaml(feed.source)}"\ntipUrl: "${yaml(item.link || '')}"\n` : ''}imageUrl: "${yaml(imageUrl)}"
@@ -365,6 +404,7 @@ ${r.data.body}
 `
       fs.writeFileSync(filePath, frontmatter)
       stats.gepubliceerd++
+      if (feed.breaking) stats.breaking = schrijfBreaking(breakingPad, { slug, titel: r.data.title, nu: now() })
       console.log(`  ✅ Saved: ${slug}.md (${N.woorden(r.data.body)} woorden, bron ${bron.woorden} woorden${bron.uitPagina ? ' uit de artikelpagina' : ' uit de feed'})`)
 
       // Rate limit: wait 1s between API calls
@@ -372,7 +412,13 @@ ${r.data.body}
     }
   }
 
+  if (breaking && !stats.breaking) {
+    // Geen artikel: de run moet rood worden, zodat het opvalt.
+    console.log(`::error title=Breaking niet gelukt::${melding(breaking.items[0].title)}: ${melding(overgeslagen.map(o => o.reden).join('; ') || 'onbekend')}`)
+    process.exitCode = 1
+  }
   const regels = [
+    ...(stats.breaking ? [`Breaking: ${stats.breaking.url} (promobalk tot ${stats.breaking.eind})`] : []),
     `Claude-aanroepen: ${stats.aanroepen}`,
     `Gepubliceerd: ${stats.gepubliceerd} / overgeslagen: ${stats.overgeslagen}`,
     ...overgeslagen.map(o => `- overgeslagen: ${o.titel} — ${o.reden}`),
@@ -385,7 +431,7 @@ ${r.data.body}
   return stats
 }
 
-module.exports = { main, FEEDS, isApod, apodCredit }
+module.exports = { main, FEEDS, isApod, apodCredit, breakingFeed, schrijfBreaking }
 
 if (require.main === module) {
   main().catch(err => { console.error(err); process.exit(1) })

@@ -1,4 +1,8 @@
 name: 🤖 Auto-Fetch Articles
+# Breaking-runs (bron=breaking, gestart door de nieuwswachter in de worker,
+# cf-worker/breaking.mjs) krijgen een eigen naam. De check "vandaag al
+# geslaagd" telt ze niet mee, zodat de gewone dagrun gewoon draait.
+run-name: ${{ inputs.bron == 'breaking' && format('Breaking: {0}', inputs.breaking_titel) || 'Auto-Fetch Articles' }}
 
 on:
   schedule:
@@ -13,6 +17,23 @@ on:
         description: 'Wie start de run? De Worker zet hier "worker"; handmatig draait altijd.'
         required: false
         default: 'handmatig'
+      breaking_url:
+        description: 'Alleen bij bron=breaking: de link van het grote nieuws (NASA/ESA).'
+        required: false
+        default: ''
+      breaking_titel:
+        description: 'Alleen bij bron=breaking: de titel uit de feed.'
+        required: false
+        default: ''
+      breaking_bron:
+        description: 'Alleen bij bron=breaking: NASA, JPL of ESA.'
+        required: false
+        default: ''
+
+# Nooit twee runs tegelijk: allebei pushen naar main.
+concurrency:
+  group: fetch-articles
+  cancel-in-progress: false
 
 jobs:
   # Vangnet tegen dubbel werk: een geplande run (of de Worker) stopt meteen
@@ -30,14 +51,15 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           BRON: ${{ github.event_name == 'schedule' && 'schedule' || inputs.bron }}
         run: |
-          if [ "$BRON" = "handmatig" ]; then
+          if [ "$BRON" = "handmatig" ] || [ "$BRON" = "breaking" ]; then
             echo "al_gedaan=false" >> "$GITHUB_OUTPUT"
-            echo "Handmatige run: draait altijd."
+            echo "Run ($BRON): draait altijd."
             exit 0
           fi
           vandaag=$(date -u +%Y-%m-%d)
           n=$(gh api -X GET "repos/${{ github.repository }}/actions/workflows/fetch-articles.yml/runs" \
-                -f status=success -f created=">=${vandaag}" --jq '.total_count')
+                -f status=success -f created=">=${vandaag}" \
+                --jq '[.workflow_runs[] | select(.display_title | startswith("Breaking") | not)] | length')
           if [ "${n:-0}" -gt 0 ]; then
             echo "al_gedaan=true" >> "$GITHUB_OUTPUT"
             echo "Vandaag al ${n} geslaagde run(s); deze ($BRON) slaat over." | tee -a "$GITHUB_STEP_SUMMARY"
@@ -71,14 +93,21 @@ jobs:
       - name: Fetch new articles
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          BREAKING_URL:   ${{ inputs.bron == 'breaking' && inputs.breaking_url || '' }}
+          BREAKING_TITEL: ${{ inputs.breaking_titel }}
+          BREAKING_BRON:  ${{ inputs.breaking_bron }}
         run: npm run fetch-articles
 
       - name: Commit new articles
+        env:
+          BREAKING_URL: ${{ inputs.bron == 'breaking' && inputs.breaking_url || '' }}
         run: |
           git config --local user.email "bot@cosmosnl.nl"
           git config --local user.name "CosmosNL Bot"
-          git add content/articles/
-          git diff --staged --quiet || git commit -m "🤖 Auto-fetch: $(date '+%Y-%m-%d') nieuwe artikelen"
+          git add content/articles/ public/breaking.json
+          if [ -n "$BREAKING_URL" ]; then msg="⚡ Breaking: $(date '+%Y-%m-%d %H:%M') groot nieuws"; else msg="🤖 Auto-fetch: $(date '+%Y-%m-%d') nieuwe artikelen"; fi
+          git diff --staged --quiet || git commit -m "$msg"
+          git pull --rebase --autostash -q || true
           git push
         continue-on-error: true
 

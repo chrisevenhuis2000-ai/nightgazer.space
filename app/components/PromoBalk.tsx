@@ -29,35 +29,58 @@ export const PROMO: Promo | null = {
   eind: '2026-12-15T00:00:00+01:00',
 }
 
+/* Breaking nieuws gaat voor: de nieuwsbot zet public/breaking.json bij groot
+   nieuws (cf-worker/breaking.mjs → scripts/fetch-articles.js). Die balk
+   staat 48 uur; daarna valt hij terug op PROMO hierboven. */
+import BREAKING from '@/public/breaking.json'
+
+interface Breaking { actief?: boolean; slug?: string; href?: string; titel?: string; eind?: string }
+
+function breakingPromo(b: Breaking): Promo | null {
+  if (!b?.actief || !b.slug || !b.href || !b.titel || !b.eind) return null
+  return { id: `breaking-${b.slug}`, href: b.href, label: 'Net binnen', tekst: b.titel, extra: '', eind: b.eind }
+}
+
 const STORE = 'nightgazer_promo_weg'
+const NIEUWS = breakingPromo(BREAKING as Breaking)
+
+/** De promo die nu geldt: breaking zolang die loopt, anders de vaste. */
+export function kiesPromo(nu: number, nieuws: Promo | null = NIEUWS, vast: Promo | null = PROMO): Promo | null {
+  if (nieuws && nu < Date.parse(nieuws.eind)) return nieuws
+  return vast && nu < Date.parse(vast.eind) ? vast : null
+}
 
 export function PromoBalk() {
   const pad = usePathname() || ''
+  // Eerst wat de build zag (gelijk op server en in de browser), daarna de klok.
+  const [promo, setPromo] = useState<Promo | null>(NIEUWS ?? PROMO)
   const [weg, setWeg] = useState(false)
 
   useEffect(() => {
-    if (!PROMO) return
+    const p = kiesPromo(Date.now())
     let gesloten = false
-    try { gesloten = localStorage.getItem(STORE) === PROMO.id } catch {}
-    if (gesloten || Date.now() >= Date.parse(PROMO.eind)) setWeg(true)
+    try { gesloten = !!p && localStorage.getItem(STORE) === p.id } catch {}
+    setPromo(p)
+    setWeg(!p || gesloten)
   }, [])
 
-  if (!PROMO || weg) return null
-  if (pad.replace(/\/$/, '') === PROMO.href.replace(/\/$/, '')) return null
+  const PROMO_NU = promo
+  if (!PROMO_NU || weg) return null
+  if (pad.replace(/\/$/, '') === PROMO_NU.href.replace(/\/$/, '')) return null
 
   return (
     <div className="pl-promo" role="region" aria-label="Uitgelicht">
       <div className="pl-promo__in">
-        <span className="pl-promo__lab">{PROMO.label}</span>
-        <Link href={PROMO.href} className="pl-promo__tekst">
-          <strong>{PROMO.tekst}</strong> <span className="pl-promo__extra">{PROMO.extra}</span>
+        <span className="pl-promo__lab">{PROMO_NU.label}</span>
+        <Link href={PROMO_NU.href} className="pl-promo__tekst">
+          <strong>{PROMO_NU.tekst}</strong>{PROMO_NU.extra && <> <span className="pl-promo__extra">{PROMO_NU.extra}</span></>}
         </Link>
-        <Link href={PROMO.href} className="pl-promo__pijl" tabIndex={-1} aria-hidden="true">Lees →</Link>
+        <Link href={PROMO_NU.href} className="pl-promo__pijl" tabIndex={-1} aria-hidden="true">Lees →</Link>
         <button
           type="button"
           className="pl-promo__x"
           aria-label="Melding sluiten"
-          onClick={() => { try { localStorage.setItem(STORE, PROMO!.id) } catch {}; setWeg(true) }}
+          onClick={() => { try { localStorage.setItem(STORE, PROMO_NU!.id) } catch {}; setWeg(true) }}
         >
           ✕
         </button>
