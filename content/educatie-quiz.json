@@ -1438,6 +1438,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-12-09",
+      "slug": "nasa-heliophysics-prize",
+      "titel": "NASA looft 1,5 miljoen dollar uit voor betere voorspelling van ruimteweer",
+      "beg": {
+        "q": "Waarom remmen satellieten in een lage baan om de aarde af als de zon heel actief is?",
+        "options": [
+          "De zonnepanelen van de satelliet raken oververhit en werken als rem",
+          "De zwaartekracht van de zon trekt de satelliet sterker naar achteren",
+          "De bovenste luchtlaag zwelt op, waardoor de satelliet meer luchtweerstand ondervindt",
+          "Het aardmagnetisch veld houdt de satelliet vast en trekt hem terug"
+        ],
+        "correct": 2,
+        "explain": "Straling van de zon verwarmt de bovenste atmosfeer, waardoor die opzwelt. Een satelliet vliegt dan door dikkere lucht en remt af, ook al is die lucht op honderden kilometers hoogte nog heel ijl. Daardoor moet hij soms bijgestuurd worden."
+      },
+      "ama": {
+        "q": "Wat gebeurt er met de luchtweerstand op een satelliet op enkele honderden kilometers hoogte wanneer de thermosfeer door zonneactiviteit extra wordt verwarmd?",
+        "options": [
+          "De weerstand neemt af, omdat het warme gas ijler wordt",
+          "De weerstand blijft gelijk, omdat de thermosfeer vrijwel vacuüm is",
+          "De weerstand verdwijnt, omdat het gas volledig geïoniseerd raakt",
+          "De weerstand neemt toe, omdat de dichtheid van het neutrale gas op die hoogte stijgt"
+        ],
+        "correct": 3,
+        "explain": "Verwarming laat de thermosfeer uitzetten, zodat de dichtheid op een vaste hoogte toeneemt. Dat vergroot de weerstand en laat de baan sneller dalen. Daarom is het voorspellen van de dichtheid van neutraal gas zo belangrijk voor baanberekeningen."
+      },
+      "pro": {
+        "q": "Hoe verandert de atmosferische weerstandskracht F = ½·ρ·v²·C_D·A op een satelliet in een lage baan als verhitting van de thermosfeer de dichtheid ρ op de baanhoogte verhoogt, bij gelijke snelheid en vorm?",
+        "options": [
+          "Ze neemt kwadratisch toe met ρ, zodat de baan vrijwel direct instort",
+          "Ze neemt af, omdat de hogere temperatuur de weerstandscoëfficiënt C_D verkleint",
+          "Ze neemt evenredig toe met ρ, en de baan verliest daardoor sneller hoogte",
+          "Ze blijft gelijk, omdat alleen de snelheid v telt en niet de dichtheid"
+        ],
+        "correct": 2,
+        "explain": "In de formule is F lineair in ρ, terwijl v, C_D en A gelijk blijven. Bij hogere ρ is er meer afremming en dus meer energieverlies per baan, waardoor de baan sneller krimpt. Omdat ρ in de thermosfeer sterk varieert met zonneactiviteit, is de dichtheid de grootste onzekerheid in baanvoorspellingen."
+      }
+    },
+    {
       "datum": "2026-12-08",
       "slug": "nasas-imap-reveals-new-structures-at-solar-systems-edge",
       "titel": "NASA-sonde IMAP ontdekt nieuwe structuren aan de rand van het zonnestelsel",
@@ -1930,45 +1968,7 @@
         "correct": 2,
         "explain": "Een balk is een dichtheidspatroon, gevormd door langgerekte (x1-)banen die ten opzichte van elkaar uitgelijnd zijn, en dat patroon draait met een eigen patroonsnelheid. De sterren zelf stromen langs hun banen en zitten er niet aan vast. Zo past het ook bij het uitrekken van ronde banen in een instabiele schijf."
       }
-    },
-    {
-      "datum": "2026-11-24",
-      "slug": "nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-",
-      "titel": "NASA zoekt bedrijven voor eerste kernreactor op de maan",
-      "beg": {
-        "q": "Waarom is een kernreactor op de maan handiger dan alleen zonnepanelen?",
-        "options": [
-          "Een reactor is lichter dan zonnepanelen en hoeft nooit onderhouden te worden",
-          "Een reactor levert ook stroom tijdens de lange maannacht, als zonnepanelen niets opleveren",
-          "Een reactor maakt de maan warmer, zodat zonnepanelen beter werken",
-          "Op de maan schijnt de zon te zwak voor zonnepanelen, ook overdag"
-        ],
-        "correct": 1,
-        "explain": "Een maannacht duurt ongeveer veertien aardse dagen, en in die tijd leveren zonnepanelen niets. Een reactor draait dag en nacht door, en werkt ook in diepe kraters waar nooit zonlicht komt."
-      },
-      "ama": {
-        "q": "Hoe lang duurt een maannacht ongeveer, en waarom maakt dat een splijtingsreactor aantrekkelijk?",
-        "options": [
-          "Ongeveer 14 aardse dagen; zonnepanelen leveren dan niets, een reactor wel",
-          "Ongeveer 14 uur; zonnepanelen leveren dan te weinig voor opladen van accu's",
-          "Ongeveer 29 aardse dagen; zonnepanelen werken dan alleen op halve kracht",
-          "Ongeveer 24 uur; de reactor is dan nodig voor verwarming van de landers"
-        ],
-        "correct": 0,
-        "explain": "De maan draait in ongeveer 29,5 dag om haar as ten opzichte van de zon, dus dag en nacht duren elk ongeveer 14 aardse dagen. Een reactor is onafhankelijk van zonlicht en kan ook in permanent schaduwrijke kraters stroom leveren."
-      },
-      "pro": {
-        "q": "Welk principe onderscheidt de geplande Lunar Reactor-1 fundamenteel van de radio-isotopengeneratoren van Voyager en Curiosity?",
-        "options": [
-          "LR-1 gebruikt kernfusie van waterstof, terwijl RTG's op kernsplijting werken",
-          "Bij LR-1 wordt door gecontroleerde kernsplijting warmte opgewekt, terwijl RTG's warmte halen uit natuurlijk radioactief verval",
-          "LR-1 haalt energie uit zonlicht dat is opgeslagen in splijtstof, RTG's uit chemische reacties",
-          "LR-1 zet straling direct om in stroom zonder warmtestap, terwijl RTG's stoom gebruiken"
-        ],
-        "correct": 1,
-        "explain": "Een splijtingsreactor splijt atoomkernen in een kettingreactie, wat veel meer vermogen geeft (hier 20 kW elektrisch). RTG's leveren slechts enkele honderden watt uit de warmte van vervallend materiaal zoals plutonium-238, en zetten die warmte om via thermo-elektrische elementen."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-08T19:39:15.125Z"
+  "bijgewerkt": "2026-12-09T23:23:33.393Z"
 }
