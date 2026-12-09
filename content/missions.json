@@ -1,10 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-07T21:00:03.533Z",
+    "lastUpdated": "2026-12-09T22:44:59.012Z",
     "autoUpdated": [
-      "oneweb-21",
-      "ussf-xxx-r-8",
-      "starlink-group-30-1-starship-flight-17"
+      "starlink-group-15-19"
     ]
   },
   "missions": [
@@ -4287,14 +4285,14 @@
       "agencyColor": "#c080ff",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
-      "objective": "HASTE | Leidos-3 — missie van Rocket Lab naar Aardeomloopbaan.",
+      "launched": "14 dec 2026",
+      "objective": "Suborbital testvlucht onder het HASTE-programma van Rocket Lab.",
       "body": "Aardeomloopbaan",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 14 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
-      "description": "HASTE | Leidos-3 is een geplande missie van Rocket Lab naar Aardeomloopbaan.",
+      "description": "Rocket Lab plant een suborbital lancering met de Electron-raket als onderdeel van het Hypersonic Accelerator Suborbital Test Electron (HASTE)-programma. De nuttige lading betreft een Leidos-missie; verdere details zijn nog niet bekendgemaakt.",
       "vehicle": "Electron",
       "launchSite": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
       "duration": "Onbekend",
@@ -4302,7 +4300,7 @@
       "missionUrl": "",
       "timeline": [
         {
-          "date": "2026",
+          "date": "14 dec 2026",
           "event": "Geplande lancering van HASTE | Leidos-3"
         }
       ],
@@ -4310,13 +4308,15 @@
       "relatedTags": [
         "haste-leidos-3",
         "rocket-lab",
-        "aardeomloopbaan"
+        "aardeomloopbaan",
+        "rocket lab",
+        "electron",
+        "haste",
+        "suborbital",
+        "leidos"
       ],
-      "_lastClaudeAttempt": {
-        "at": "2026-11-14T14:29:37.998Z",
-        "reden": "geen-beschrijving"
-      },
-      "launchPrecision": "Year"
+      "launchPrecision": "Hour",
+      "_lastClaudeUpdate": "2026-12-09T22:44:48.411Z"
     },
     {
       "id": "ussf-259",
@@ -6339,23 +6339,23 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
-      "launchPrecision": "Month",
+      "launched": "19 dec 2026",
+      "launchPrecision": "Minute",
       "objective": "Lancering van satellieten voor het Amazon Leo-megaconstellation in een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: december 2026",
+      "highlight": "Lancering gepland: 19 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
       "description": "Amazon Leo, voorheen bekend als Project Kuiper, is een megaconstellation van satellieten in een lage aardbaan dat breedband-internettoegang moet bieden. Het constellation wordt beheerd door Kuiper Systems LLC, een dochteronderneming van Amazon. Het is gepland uit 3.276 satellieten te bestaan, verdeeld over 98 orbitale vlakken op hoogtes van 590, 610 en 630 kilometer.",
       "vehicle": "Falcon 9",
-      "launchSite": "Unknown Pad",
+      "launchSite": "Space Launch Complex 40",
       "duration": "Onbekend",
       "distanceKm": "Onbekend",
       "missionUrl": "https://leo.amazon.com/",
       "timeline": [
         {
-          "date": "december 2026",
+          "date": "19 dec 2026",
           "event": "Geplande lancering van Amazon Leo (LF-04)"
         }
       ],
@@ -6786,6 +6786,44 @@
         "cape canaveral"
       ],
       "_lastClaudeUpdate": "2026-12-07T20:59:58.492Z"
+    },
+    {
+      "id": "starlink-group-15-19",
+      "_ll2Id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+      "name": "Starlink Group 15-19",
+      "agency": "SpaceX",
+      "agencyColor": "#3dcfdf",
+      "status": "gepland",
+      "soort": "lancering",
+      "launched": "21 dec 2026",
+      "launchPrecision": "Minute",
+      "objective": "Lancering van 27 Starlink-satellieten naar een lage aardbaan.",
+      "body": "Low Earth Orbit",
+      "highlight": "Lancering gepland: 21 dec 2026",
+      "icon": "🚀",
+      "bgFrom": "#040e14",
+      "bgTo": "#0a2030",
+      "description": "SpaceX plant de lancering van een batch van 27 satellieten voor de Starlink-megaconstellatie, het ruimtegebaseerde internetcommunicatiesysteem van het bedrijf. De missie wordt uitgevoerd met een Falcon 9-raket en is gericht op een lage aardbaan.",
+      "vehicle": "Falcon 9",
+      "launchSite": "Space Launch Complex 4E",
+      "duration": "Onbekend",
+      "distanceKm": "Onbekend",
+      "missionUrl": "https://www.spacex.com/",
+      "timeline": [
+        {
+          "date": "21 dec 2026",
+          "event": "Geplande lancering van Starlink Group 15-19"
+        }
+      ],
+      "facts": [],
+      "relatedTags": [
+        "spacex",
+        "starlink",
+        "falcon 9",
+        "low earth orbit",
+        "satellietinternet"
+      ],
+      "_lastClaudeUpdate": "2026-12-09T22:44:54.244Z"
     }
   ]
 }
