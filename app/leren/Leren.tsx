@@ -1,14 +1,16 @@
 'use client'
 
-/* /leren/: de gereedschapskist. Bovenaan de leertools zelf (uit lib/leren.ts),
-   daaronder wat er elders op de site al is om mee te oefenen. Een geordende
-   lijst, geen kaartenraster: elke regel zegt wat je doet en wat je leert. */
+/* /leren/: de gereedschapskist. Bovenaan de leertools zelf (uit lib/leren.ts)
+   als tegels met een NASA-beeld (dec 2026: de lijst zonder beelden scoorde
+   6,5 in de live test), daaronder wat er elders op de site al is om mee te
+   oefenen. Elke tegel zegt wat je doet en wat je leert. */
 
 import Link from 'next/link'
 import { SiteFooter } from '../components/SiteFooter'
 import { archivo, FOOTER_COLS, PlateHead, editionLabel } from '@/app/_plate/shared'
 import { Ico } from '@/app/_plate/Instruments'
 import { KLARE_TOOLS } from '@/lib/leren'
+import { LerenBlok } from '@/app/_plate/LerenBlok'
 import './leren.css'
 
 const OOK = [
@@ -39,24 +41,7 @@ export default function Leren() {
             Alles in het Nederlands, zonder account.
           </p>
 
-          <ol className="lr-lijst" aria-label="Leertools">
-            {KLARE_TOOLS.map((t, i) => (
-              <li key={t.pad}>
-                <Link href={`/leren/${t.pad}/`} className="lr-rij">
-                  <span className="lr-rij__nr pl-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
-                  <span className="lr-rij__t">
-                    <span className="lr-rij__kop">{t.titel}</span>
-                    <span className="pl-body-s">{t.zin}</span>
-                  </span>
-                  <span className="lr-rij__meta">
-                    <span className="pl-label">{t.soort === 'data' ? 'Met NASA-data' : 'Uitleg'}</span>
-                    <span className="lr-rij__leer">{t.leer}</span>
-                  </span>
-                  <span className="lr-rij__pijl" aria-hidden="true"><Ico.arrow /></span>
-                </Link>
-              </li>
-            ))}
-          </ol>
+          <LerenBlok kop={false} />
         </section>
 
         <section className="pl-wrap" aria-labelledby="lr-ook">

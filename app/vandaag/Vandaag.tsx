@@ -26,6 +26,7 @@ import { Steun } from '../components/Steun'
 import { MeldingenTeaser } from '../components/MeldingenTeaser'
 import { Hemelbrief } from '../components/Hemelbrief'
 import { SpellenBlok } from '@/app/_plate/SpellenBlok'
+import { LeertoolVanDeDag } from '@/app/_plate/LerenBlok'
 import { Cadeautijd } from '@/app/_plate/Cadeautijd'
 import { OmhoogBlok } from '@/app/_plate/OmhoogBlok'
 import { archivo, FOOTER_COLS, PlateHead, editionLabel, img } from '@/app/_plate/shared'
@@ -162,6 +163,10 @@ export default function Vandaag({ items, reels = [], nieuwste, gebouwd }: {
             </ol>
           </section>
         )}
+
+        <section className="pl-wrap" aria-label="Leertool van vandaag">
+          <LeertoolVanDeDag />
+        </section>
 
         <section className="pl-wrap" aria-label="Spellen van de dag">
           <SpellenBlok />
