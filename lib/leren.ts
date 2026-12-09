@@ -22,7 +22,15 @@ export type Leertool = {
   /** Live data (NASA e.d.) of een uitleg-tool. */
   soort: 'data' | 'uitleg'
   klaar: boolean
+  /** Tegelbeeld uit de NASA-beeldbank (images.nasa.gov, publiek domein): id + maat die echt bestaat. */
+  beeld: { id: string; maat: 'medium' | 'orig'; alt: string; credit: string }
+  /** Woorden in een nieuwsartikel waarbij het tipblok naar deze tool wijst. */
+  past?: RegExp
 }
+
+/** Volledige URL van het tegelbeeld (gaat via de beeldproxy met img()). */
+export const leertoolBeeld = (t: Leertool) =>
+  `https://images-assets.nasa.gov/image/${t.beeld.id}/${t.beeld.id}~${t.beeld.maat}.jpg`
 
 export const LEERTOOLS: Leertool[] = [
   {
@@ -32,6 +40,8 @@ export const LEERTOOLS: Leertool[] = [
     leer: 'Transit- en wiebelmethode, bewoonbare zone, lichtjaren',
     soort: 'data',
     klaar: true,
+    beeld: { id: 'PIA21423', maat: 'medium', alt: 'Illustratie van het oppervlak van TRAPPIST-1f met water en een rode ster aan de hemel', credit: 'NASA/JPL-Caltech' },
+    past: /exoplane|trappist|bewoonbare zone|planeet bij een andere ster|tess\b|kepler/i,
   },
 
   {
@@ -41,6 +51,8 @@ export const LEERTOOLS: Leertool[] = [
     leer: 'Maanafstanden, banen rond de zon, de Torinoschaal',
     soort: 'data',
     klaar: true,
+    beeld: { id: 'PIA25329', maat: 'medium', alt: 'Illustratie van de DART-sonde vlak voor de planetoïde Dimorphos', credit: 'NASA/Johns Hopkins APL' },
+    past: /astero[iï]de|planeto[iï]de|aardscheerder|apophis|bennu|dimorphos|\bdart\b|psyche/i,
   },
 
   {
@@ -50,6 +62,8 @@ export const LEERTOOLS: Leertool[] = [
     leer: 'Waarnemingshorizon, tijdrek, accretieschijven',
     soort: 'uitleg',
     klaar: true,
+    beeld: { id: 'PIA22085', maat: 'medium', alt: 'Tekening van een zwart gat dat gas wegtrekt van een begeleidende ster, met een gloeiende schijf', credit: 'NASA/JPL-Caltech' },
+    past: /zwart(e)? gat|black hole|sagittarius a|waarnemingshorizon|quasar/i,
   },
 
   {
@@ -59,6 +73,8 @@ export const LEERTOOLS: Leertool[] = [
     leer: 'Kromming van ruimte, exotische materie, tijdreizen',
     soort: 'uitleg',
     klaar: true,
+    beeld: { id: 'GSFC_20171208_Archive_e000791', maat: 'orig', alt: 'Hubble-foto van sterrenstelsels met gebogen lichtbogen: licht dat door zwaartekracht om een cluster heen buigt', credit: 'ESA/Hubble & NASA' },
+    past: /wormgat|gravitatielens|zwaartekrachtlens|einstein|ruimtetijd|zwaartekrachtgolf/i,
   },
 
   {
@@ -68,6 +84,8 @@ export const LEERTOOLS: Leertool[] = [
     leer: 'Golven en deeltjes, onzekerheid, kwantumsprongen',
     soort: 'uitleg',
     klaar: true,
+    beeld: { id: 'PIA04227', maat: 'orig', alt: 'Een stukje van de Orionnevel met een boeggolf rond de jonge ster LL Orionis', credit: 'NASA en het Hubble Heritage Team (STScI/AURA)' },
+    past: /kwantum|quantum|spectrum|spectroscop|neutronenster/i,
   },
 
   {
@@ -77,6 +95,8 @@ export const LEERTOOLS: Leertool[] = [
     leer: 'Extra dimensies, trillingen, de zoektocht naar één theorie',
     soort: 'uitleg',
     klaar: true,
+    beeld: { id: 'GSFC_20171208_Archive_e001651', maat: 'medium', alt: 'Duizenden verre sterrenstelsels in het eXtreme Deep Field van Hubble', credit: 'NASA, ESA, G. Illingworth e.a.' },
+    past: /snaartheorie|donkere (materie|energie)|oerknal|big bang|deep field|kosmolog/i,
   },
 ]
 

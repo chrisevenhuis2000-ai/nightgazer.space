@@ -24,6 +24,7 @@ import { Cadeautijd } from './_plate/Cadeautijd'
 import { OmhoogBlok } from './_plate/OmhoogBlok'
 import { Welkom } from './_plate/Welkom'
 import { NachtHero } from './_plate/NachtHero'
+import { LerenBlok } from './_plate/LerenBlok'
 import {
   PROXY, APOD_CACHE_KEY,
   type APODData, type Article,
@@ -483,6 +484,10 @@ export default function HomePage({ start }: {
             <ApodPlate apod={apod} artikel={apodArtikel(articles, apod?.date)} />
             <QuizPlate />
           </div>
+        </section>
+
+        <section className="pl-wrap pl-gap-lg" aria-labelledby="lb-kop">
+          <LerenBlok />
         </section>
 
         <div className="pl-wrap">

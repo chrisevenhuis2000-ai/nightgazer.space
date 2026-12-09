@@ -17,6 +17,7 @@ import {
 import { Ico } from './Instruments'
 import { Bewaar } from './Bewaar'
 import { useScrollLock } from '../components/useScrollLock'
+import { KLARE_TOOLS } from '@/lib/leren'
 import { PromoBalk } from '../components/PromoBalk'
 import './plate.css'
 
@@ -541,6 +542,10 @@ export function kiesGids(tekst: string): Gidstip {
   const t = tekst.toLowerCase()
   if (/meteor|vallende ster|geminid|leonid|perse[iï]d|quadrantid|vuurbol/.test(t)) return GIDS_METEOREN
   if (/noorderlicht|aurora|zonnestorm|zonnevlam|geomagneti|kp-index|poollicht/.test(t)) return GIDS_NOORDERLICHT
+  // Gaat het artikel over iets waar een leertool over is, dan wijst het
+  // tipblok naar die tool (zwart gat, exoplaneet, planetoïde, ...).
+  const tool = KLARE_TOOLS.find(l => l.past?.test(t))
+  if (tool) return { href: `/leren/${tool.pad}/`, label: `Probeer het zelf: ${tool.titel}`, tekst: tool.zin }
   return GIDS_TELESCOOP
 }
 
