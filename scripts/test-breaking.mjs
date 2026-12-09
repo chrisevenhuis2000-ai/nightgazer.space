@@ -121,7 +121,7 @@ process.exitCode = 0
 const src = fs.readFileSync(new URL('../app/components/PromoBalk.tsx', import.meta.url), 'utf-8')
 ok(/import BREAKING from '@\/public\/breaking.json'/.test(src) && /label: 'Net binnen'/.test(src), 'promobalk leest breaking.json')
 const wf = fs.readFileSync(new URL('../.github/workflows/fetch-articles.yml', import.meta.url), 'utf-8')
-ok(/breaking_url:/.test(wf) && /"\$BRON" = "breaking"/.test(wf) && /startswith\("Breaking"\)/.test(wf) && /public\/breaking.json/.test(wf), 'workflow: inputs, altijd draaien, telt niet mee, commit breaking.json')
+ok(/breaking_url:/.test(wf) && /"\$BRON" = "breaking"/.test(wf) && /startswith\("Breaking - "\)/.test(wf) && /public\/breaking.json/.test(wf), 'workflow: inputs, altijd draaien, telt niet mee, commit breaking.json')
 ok(JSON.parse(fs.readFileSync(new URL('../public/breaking.json', import.meta.url), 'utf-8')).actief === false, 'public/breaking.json bestaat en staat uit')
 
 console.log(`✓ test-breaking: ${checks} checks`)
