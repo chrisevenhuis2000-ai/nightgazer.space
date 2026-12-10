@@ -6451,6 +6451,7 @@ a:hover .pl-emulsion--kleur > img { filter: none; transform: none; }
 .pl-licht__zoombalk input[type="range"] { width: clamp(110px, 22vw, 240px); accent-color: var(--pl-act); }
 .pl-licht__zoom { min-width: 4.6ch; text-align: right; font-size: 13px; color: var(--pl-ink-2); }
 .pl-licht__hint { margin: 0; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--pl-ink-3); }
+.pl-licht__hint[data-aan="0"] { opacity: 0; }
 .pl-licht__strip {
   list-style: none; margin: 0; padding: 2px; display: flex; gap: 8px;
   max-width: 100%; overflow-x: auto; scrollbar-width: thin;
