@@ -94,8 +94,19 @@ export function BeeldSpeler({ beelden, index, onIndex, onSluit }: {
         setZoom(vp.getZoom(true) / thuis)
         setMaxZoom(Math.max(1.5, vp.getMaxZoom() / thuis))
       }
+      // Terug op heel beeld: weer netjes in het midden. OpenSeadragon laat een
+      // beeld dat kleiner is dan het vak anders tegen een rand plakken (zwarte
+      // strook aan één kant, minikaart scheef), bv. na uitzoomen op een punt
+      // of als het vak van maat verandert (hint, uitleg, scherm draaien).
+      const centreer = (direct?: boolean) => {
+        const vp = v.viewport
+        if (!vp || vp.getZoom() / vp.getHomeZoom() > 1.001) return
+        const nu = vp.getCenter(), thuis = vp.getHomeBounds().getCenter()
+        if (Math.abs(nu.x - thuis.x) + Math.abs(nu.y - thuis.y) > 1e-6) vp.goHome(direct)
+      }
       v.addHandler('animation', meet)
-      v.addHandler('animation-finish', meet)
+      v.addHandler('animation-finish', () => { meet(); centreer() })
+      v.addHandler('after-resize', () => { centreer(true); meet() })
       v.addHandler('open', () => { setLaden(false); meet() })
       v.addHandler('open-failed', () => setLaden(false))
 
@@ -225,7 +236,9 @@ export function BeeldSpeler({ beelden, index, onIndex, onSluit }: {
             <button type="button" className="pl-licht__knop pl-licht__knop--tekst" onClick={() => viewer.current?.viewport.goHome()} disabled={!ingezoomd}>Heel</button>
           </div>
         )}
-        {!b.video && !ingezoomd && <p className="pl-licht__hint">Klik of tik op het beeld om in te zoomen</p>}
+        {/* Altijd in de opmaak (alleen onzichtbaar bij inzoomen): verdwijnt de
+            regel echt, dan wordt het beeldvak groter en verspringt de zoom. */}
+        {!b.video && <p className="pl-licht__hint" data-aan={ingezoomd ? '0' : '1'} aria-hidden={ingezoomd}>Klik of tik op het beeld om in te zoomen</p>}
 
         {meer && (
           <ol ref={strip} className="pl-licht__strip" aria-label="Alle beelden">
