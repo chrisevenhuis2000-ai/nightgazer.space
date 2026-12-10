@@ -1438,6 +1438,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-12-10",
+      "slug": "nasas-imap-reveals-new-structures-at-solar-systems-edge",
+      "titel": "NASA-sonde IMAP ontdekt nieuwe structuren aan de rand van het zonnestelsel",
+      "beg": {
+        "q": "Waarom kunnen wetenschappers met neutrale deeltjes uitrekenen waar ze vandaan komen, terwijl dat met geladen deeltjes veel lastiger is?",
+        "options": [
+          "Neutrale deeltjes vliegen in een rechte lijn, omdat magnetische velden hen niet afbuigen",
+          "Neutrale deeltjes geven zelf licht af waarmee je ze kunt volgen",
+          "Neutrale deeltjes zijn veel zwaarder en bewegen daardoor altijd langzaam",
+          "Neutrale deeltjes komen altijd rechtstreeks van de aarde"
+        ],
+        "correct": 0,
+        "explain": "Geladen deeltjes worden door magnetische velden steeds van richting veranderd, dus hun route is niet meer te herleiden. Neutrale deeltjes merken daar niets van en vliegen rechtdoor, zodat je hun herkomst kunt bepalen. Zo kan IMAP de rand van de heliosfeer in kaart brengen."
+      },
+      "ama": {
+        "q": "Hoe ontstaan de energetische neutrale atomen (ENA's) die IMAP gebruikt om de rand van de heliosfeer in kaart te brengen?",
+        "options": [
+          "Geladen deeltjes uit de zonnewind pikken aan de rand een elektron op en worden neutraal",
+          "Zwarte gaten in de Melkweg slingeren neutrale atomen naar het zonnestelsel",
+          "Neutrale atomen uit de aardatmosfeer worden door de zon geioniseerd en naar buiten geblazen",
+          "Neutronen uit de kern van de zon vliegen ongehinderd naar buiten en worden atomen"
+        ],
+        "correct": 0,
+        "explain": "Positief geladen zonnewinddeeltjes vangen aan de rand van de heliosfeer een elektron in en worden zo neutraal. Daarna vliegen ze rechtdoor, onafhankelijk van magnetische velden, en kan IMAP ze opvangen. Dat gebeurt onder meer via ladingsuitwisseling met interstellaire neutrale atomen."
+      },
+      "pro": {
+        "q": "Welk natuurkundig proces maakt het mogelijk dat een ENA-detector de structuur van de heliosferische rand op afstand in beeld brengt?",
+        "options": [
+          "Ladingsuitwisseling tussen energierijke ionen en neutrale atomen, waarna het neutrale deeltje ballistisch verder vliegt",
+          "Kernfusie van waterstof in de heliopauze, waarvan de neutrino's worden geteld",
+          "Cyclotronstraling van elektronen in het interstellaire magnetische veld, die als radiosignaal wordt gemeten",
+          "Annihilatie van protonen met antiprotonen aan de heliopauze, waarbij fotonen vrijkomen"
+        ],
+        "correct": 0,
+        "explain": "Bij ladingsuitwisseling geeft een neutraal atoom een elektron af aan een energiek ion. Het ion wordt een ENA dat de snelheid en richting van het oorspronkelijke ion behoudt en door magnetische velden niet wordt afgebogen. Zo geeft de ENA-intensiteit per richting informatie over de plasmaverdeling in het brongebied."
+      }
+    },
+    {
       "datum": "2026-12-09",
       "slug": "nasa-heliophysics-prize",
       "titel": "NASA looft 1,5 miljoen dollar uit voor betere voorspelling van ruimteweer",
@@ -1930,45 +1968,7 @@
         "correct": 0,
         "explain": "De maan roteert gebonden met de siderische periode van 27,3 dagen, maar de aarde-maanbaan schuift ondertussen rond de zon. Daardoor is de zonnedag op de maan gelijk aan de synodische maand van 29,5 dagen, zodat de nacht op de evenaar ongeveer 14,8 dagen duurt."
       }
-    },
-    {
-      "datum": "2026-11-25",
-      "slug": "nasa-hubbles-new-view-of-ngc-4394-raises-the-bar",
-      "titel": "Hubble legt balkspiraal NGC 4394 vast: een blik op een 'tweelingbroer' van de Melkweg",
-      "beg": {
-        "q": "Hoe ontstaat volgens sterrenkundigen de rechte balk van sterren in het centrum van een spiraalstelsel als NGC 4394?",
-        "options": [
-          "Veel sterren botsen midden in het stelsel en blijven als een stijf staafje aan elkaar plakken.",
-          "Het zwarte gat in het centrum schiet sterren in een rechte lijn naar buiten.",
-          "Een gaswolk van buiten het stelsel valt erin en vormt een lange streep.",
-          "Een schijf van sterren wordt instabiel, waardoor de ronde sterbanen uitgerekt worden tot langgerekte banen."
-        ],
-        "correct": 3,
-        "explain": "Als de schijf van sterren instabiel wordt, worden de cirkelvormige banen uitgerekt en ontstaat de langgerekte balkvorm. De oorzaak kan bijvoorbeeld de zwaartekracht van een passerend stelsel zijn. Sterren botsen bijna nooit echt, want de afstanden tussen sterren zijn enorm."
-      },
-      "ama": {
-        "q": "Wat volgt uit de waarnemingen dat balken nu vaker voorkomen dan miljarden jaren geleden en dat zware balken zelf weer instabiel kunnen worden?",
-        "options": [
-          "Dat balken alleen ontstaan in stelsels met een zwart gat in het centrum.",
-          "Dat een balk een tijdelijke fase in het leven van een spiraalstelsel is.",
-          "Dat de Melkweg geen balk kan hebben omdat we er middenin zitten.",
-          "Dat elk spiraalstelsel uiteindelijk een permanente balk krijgt."
-        ],
-        "correct": 1,
-        "explain": "Balken ontstaan en kunnen later door hun eigen groei weer instabiel worden, dus ze zijn niet blijvend. Naar schatting heeft ongeveer 65 procent van de nabije spiraalstelsels er een. Dat we de Melkweg niet van buitenaf zien, betekent niet dat we de balk niet kunnen aantonen: dat gebeurt via sterposities en bewegingen."
-      },
-      "pro": {
-        "q": "Hoe moet je een stellaire balk dynamisch het best beschrijven?",
-        "options": [
-          "Als een star lichaam van vaste sterren dat als geheel rond het centrum draait.",
-          "Als een door magnetische velden bijeengehouden structuur van sterren.",
-          "Als een roterend patroon van langgerekte, op elkaar uitgelijnde sterbanen, waarbij de individuele sterren langs die banen bewegen.",
-          "Als een stroom sterren die radiaal vanuit de kern naar buiten stroomt."
-        ],
-        "correct": 2,
-        "explain": "Een balk is een dichtheidspatroon, gevormd door langgerekte (x1-)banen die ten opzichte van elkaar uitgelijnd zijn, en dat patroon draait met een eigen patroonsnelheid. De sterren zelf stromen langs hun banen en zitten er niet aan vast. Zo past het ook bij het uitrekken van ronde banen in een instabiele schijf."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-09T23:23:33.393Z"
+  "bijgewerkt": "2026-12-10T10:09:35.538Z"
 }
