@@ -1,9 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-09T22:44:59.012Z",
-    "autoUpdated": [
-      "starlink-group-15-19"
-    ]
+    "lastUpdated": "2026-12-11T00:38:22.815Z",
+    "autoUpdated": []
   },
   "missions": [
     {
@@ -3807,10 +3805,10 @@
       "agencyColor": "#c080ff",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "11 dec 2026",
+      "launched": "12 dec 2026",
       "objective": "Lancering van BlackSky Gen-3-aardobservatiesatellieten naar een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 11 dec 2026",
+      "highlight": "Lancering gepland: 12 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
@@ -3822,7 +3820,7 @@
       "missionUrl": "https://www.blacksky.com/",
       "timeline": [
         {
-          "date": "11 dec 2026",
+          "date": "12 dec 2026",
           "event": "Geplande lancering van BlackSky Gen-3 6"
         }
       ],
@@ -5503,11 +5501,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "18 dec 2026",
+      "launched": "19 dec 2026",
       "launchPrecision": "Minute",
       "objective": "Lancering van 27 Starlink-satellieten naar een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 18 dec 2026",
+      "highlight": "Lancering gepland: 19 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -5519,7 +5517,7 @@
       "missionUrl": "https://www.spacex.com/",
       "timeline": [
         {
-          "date": "18 dec 2026",
+          "date": "19 dec 2026",
           "event": "Geplande lancering van Starlink Group 15-21"
         }
       ],
@@ -6605,11 +6603,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "10 dec 2026",
+      "launched": "11 dec 2026",
       "launchPrecision": "Minute",
       "objective": "Lancering van een geheime lading voor het National Reconnaissance Office.",
       "body": "Unknown",
-      "highlight": "Lancering gepland: 10 dec 2026",
+      "highlight": "Lancering gepland: 11 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -6621,7 +6619,7 @@
       "missionUrl": "https://www.nro.gov/",
       "timeline": [
         {
-          "date": "10 dec 2026",
+          "date": "11 dec 2026",
           "event": "Geplande lancering van NROL-53"
         }
       ],
@@ -6643,11 +6641,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "13 dec 2026",
+      "launched": "14 dec 2026",
       "launchPrecision": "Minute",
       "objective": "Geclassificeerde lancering voor de Amerikaanse Space Force naar een polaire baan.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: 13 dec 2026",
+      "highlight": "Lancering gepland: 14 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -6659,7 +6657,7 @@
       "missionUrl": "https://www.spaceforce.mil/",
       "timeline": [
         {
-          "date": "13 dec 2026",
+          "date": "14 dec 2026",
           "event": "Geplande lancering van USSF-xxx (\"TH-4\")"
         }
       ],
@@ -6719,11 +6717,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "16 dec 2026",
+      "launched": "17 dec 2026",
       "launchPrecision": "Minute",
       "objective": "Lancering van een batch geclassificeerde Starshield-satellieten voor het SDN Backbone-programma.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 16 dec 2026",
+      "highlight": "Lancering gepland: 17 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -6735,7 +6733,7 @@
       "missionUrl": "https://www.spaceforce.mil/",
       "timeline": [
         {
-          "date": "16 dec 2026",
+          "date": "17 dec 2026",
           "event": "Geplande lancering van USSF-xxx (\"R-8\")"
         }
       ],
@@ -6795,11 +6793,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "21 dec 2026",
-      "launchPrecision": "Minute",
+      "launched": "22 dec 2026",
+      "launchPrecision": "Day",
       "objective": "Lancering van 27 Starlink-satellieten naar een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 21 dec 2026",
+      "highlight": "Lancering gepland: 22 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -6811,7 +6809,7 @@
       "missionUrl": "https://www.spacex.com/",
       "timeline": [
         {
-          "date": "21 dec 2026",
+          "date": "22 dec 2026",
           "event": "Geplande lancering van Starlink Group 15-19"
         }
       ],
