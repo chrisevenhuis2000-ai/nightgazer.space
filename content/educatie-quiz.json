@@ -1438,6 +1438,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-12-11",
+      "slug": "latest-updates-bepicolombo039s-arrival-at-mercury",
+      "titel": "BepiColombo voltooid: twee ruimtesondes draaien nu om Mercurius",
+      "beg": {
+        "q": "Waarom kon het team aan het radiosignaal van de sonde zien dat Mio was afgestoten?",
+        "options": [
+          "Het signaal kwam daarna sneller aan op aarde doordat radiogolven versnellen",
+          "Het radiosignaal werd na de scheiding veel helderder van kleur",
+          "De frequentie van het signaal verschoof doordat de snelheid van de sonde plotseling veranderde",
+          "Het signaal klonk lager omdat de sonde lichter was geworden"
+        ],
+        "correct": 2,
+        "explain": "Het Dopplereffect zorgt ervoor dat een verandering in snelheid de frequentie van een signaal verschuift, net als bij een ambulancesirene. Het veermechanisme gaf de sonde een kleine duw, en die was in het signaal te zien."
+      },
+      "ama": {
+        "q": "Welk natuurkundig effect gebruikten de vluchtdynamici om de scheiding van Mio te herkennen?",
+        "options": [
+          "Het Zeemaneffect: het magnetische veld splitst de spectraallijnen",
+          "Thomsonverstrooiing van het radiosignaal aan zonnewindelektronen",
+          "Zwaartekrachtlenswerking door Mercurius",
+          "Het Dopplereffect: een snelheidsverandering verschuift de frequentie van het radiosignaal"
+        ],
+        "correct": 3,
+        "explain": "Als de snelheid langs de zichtlijn verandert, verschuift de ontvangen frequentie van het radiosignaal. Zo is zelfs een kleine duw van een veermechanisme te meten, omdat frequenties zeer nauwkeurig te meten zijn."
+      },
+      "pro": {
+        "q": "Welke grootheid in het radiosignaal van de sonde verraadt een kleine snelheidsverandering ten gevolge van het afstoten van Mio?",
+        "options": [
+          "De amplitude van het signaal, die met het kwadraat van de afstand afneemt",
+          "De Doppler-verschuiving Δf/f ≈ v_r/c van de draaggolf, die verandert met de radiale snelheid",
+          "De signaalvertraging door het Shapiro-effect van de zon",
+          "De polarisatiehoek van het draaggolfsignaal"
+        ],
+        "correct": 1,
+        "explain": "Bij two-way Doppler-tracking geldt dat de frequentieverschuiving evenredig is met de radiale snelheid (Δf/f ≈ v_r/c, bij two-way met een factor 2). Een impulsverandering door het veermechanisme geeft een kleine stap in de snelheid, die direct als sprong in de frequentie zichtbaar is."
+      }
+    },
+    {
       "datum": "2026-12-10",
       "slug": "nasas-imap-reveals-new-structures-at-solar-systems-edge",
       "titel": "NASA-sonde IMAP ontdekt nieuwe structuren aan de rand van het zonnestelsel",
@@ -1930,45 +1968,7 @@
         "correct": 0,
         "explain": "Voor L ≈ 1 cm, ρ ≈ 1000 kg/m³ en σ ≈ 0,072 N/m komt Bo uit op ongeveer 10⁻⁵, dus veel kleiner dan 1. Capillaire effecten bepalen dan het gedrag van de vloeistof. Dat is waarom watertoevoer in ruimtekassen vaak met capillaire structuren of poreuze materialen wordt opgelost."
       }
-    },
-    {
-      "datum": "2026-11-26",
-      "slug": "nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-",
-      "titel": "NASA zoekt bedrijven voor eerste kernreactor op de maan",
-      "beg": {
-        "q": "Waarom is een kernreactor op de maan handiger dan alleen zonnepanelen?",
-        "options": [
-          "Zonnepanelen worden op de maan te warm en smelten daardoor altijd.",
-          "Een maannacht duurt ongeveer twee aardse weken, en dan leveren zonnepanelen niets op.",
-          "Zonnepanelen werken niet in de lege ruimte omdat daar geen lucht is.",
-          "De maan staat zo ver van de zon dat er nooit zonlicht aankomt."
-        ],
-        "correct": 1,
-        "explain": "Een reactor draait dag en nacht door, terwijl zonnepanelen in de lange maannacht niets opleveren. Zonnepanelen werken in de ruimte juist prima: de Internationale Ruimtestation-panelen laten dat zien."
-      },
-      "ama": {
-        "q": "Waarom duurt een maannacht op een bepaalde plek ongeveer 14 aardse dagen?",
-        "options": [
-          "De maan draait ongeveer één keer per maand om haar as, dus elke plek heeft ruim twee weken dag en twee weken nacht.",
-          "De aarde schuift twee weken lang voor de zon en werpt een schaduw op de maan.",
-          "De maan draait niet om haar as, waardoor één kant altijd in het donker ligt.",
-          "De maan draait elke dag om haar as, maar het zonlicht doet er twee weken over om aan te komen."
-        ],
-        "correct": 0,
-        "explain": "De maan draait gebonden: ze draait in ongeveer een maand één keer om haar as, in dezelfde tijd als één baan om de aarde. Daardoor wisselen dag en nacht elkaar op één plek elke twee weken af. Alleen op de polen kunnen sommige kraters permanent in de schaduw liggen."
-      },
-      "pro": {
-        "q": "Welke periode bepaalt hoe lang het van zonsopgang tot zonsopgang duurt op een vaste plek op de maan, en dus de lengte van de maannacht?",
-        "options": [
-          "De synodische maand van 29,5 dagen",
-          "De draconische maand van 27,2 dagen",
-          "De draaiperiode van de aarde van 24 uur",
-          "De siderische omloopperiode van 27,3 dagen"
-        ],
-        "correct": 0,
-        "explain": "De maan roteert gebonden met de siderische periode van 27,3 dagen, maar de aarde-maanbaan schuift ondertussen rond de zon. Daardoor is de zonnedag op de maan gelijk aan de synodische maand van 29,5 dagen, zodat de nacht op de evenaar ongeveer 14,8 dagen duurt."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-10T10:09:35.538Z"
+  "bijgewerkt": "2026-12-11T00:21:40.154Z"
 }
