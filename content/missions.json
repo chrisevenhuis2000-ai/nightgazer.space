@@ -1,7 +1,9 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-11T00:38:22.815Z",
-    "autoUpdated": []
+    "lastUpdated": "2026-12-12T00:48:33.598Z",
+    "autoUpdated": [
+      "nrol-53"
+    ]
   },
   "missions": [
     {
@@ -3805,10 +3807,10 @@
       "agencyColor": "#c080ff",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "12 dec 2026",
+      "launched": "13 dec 2026",
       "objective": "Lancering van BlackSky Gen-3-aardobservatiesatellieten naar een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 12 dec 2026",
+      "highlight": "Lancering gepland: 13 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
@@ -3820,7 +3822,7 @@
       "missionUrl": "https://www.blacksky.com/",
       "timeline": [
         {
-          "date": "12 dec 2026",
+          "date": "13 dec 2026",
           "event": "Geplande lancering van BlackSky Gen-3 6"
         }
       ],
@@ -6601,13 +6603,13 @@
       "name": "NROL-53",
       "agency": "SpaceX",
       "agencyColor": "#3dcfdf",
-      "status": "gepland",
+      "status": "voltooid",
       "soort": "lancering",
       "launched": "11 dec 2026",
-      "launchPrecision": "Minute",
+      "launchPrecision": "Second",
       "objective": "Lancering van een geheime lading voor het National Reconnaissance Office.",
       "body": "Unknown",
-      "highlight": "Lancering gepland: 11 dec 2026",
+      "highlight": "Gelanceerd op 11 dec 2026 met Falcon 9",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -6620,7 +6622,7 @@
       "timeline": [
         {
           "date": "11 dec 2026",
-          "event": "Geplande lancering van NROL-53"
+          "event": "Gelanceerd"
         }
       ],
       "facts": [],
@@ -6755,11 +6757,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 mrt 2027",
-      "launchPrecision": "Quarter 1",
+      "launched": "31 jan 2027",
+      "launchPrecision": "Month",
       "objective": "Lancering van Starlink-satellieten (Group 30-1) naar een lage aardbaan met Starship.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: Q1 2027",
+      "highlight": "Lancering gepland: januari 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -6771,7 +6773,7 @@
       "missionUrl": "https://www.spacex.com/",
       "timeline": [
         {
-          "date": "Q1 2027",
+          "date": "januari 2027",
           "event": "Geplande lancering van Starlink Group 30-1 (Starship Flight 17)"
         }
       ],
@@ -6794,7 +6796,7 @@
       "status": "gepland",
       "soort": "lancering",
       "launched": "22 dec 2026",
-      "launchPrecision": "Day",
+      "launchPrecision": "Minute",
       "objective": "Lancering van 27 Starlink-satellieten naar een lage aardbaan.",
       "body": "Low Earth Orbit",
       "highlight": "Lancering gepland: 22 dec 2026",
