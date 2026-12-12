@@ -29,6 +29,11 @@
     "reden": "Dit is een aardobservatiebericht over herfstkleuren en natuur in een Pools nationaal park, zonder nieuws over de satelliet, het instrument of de missie zelf.",
     "datum": "2026-10-19"
   },
+  "basic-object-motion": {
+    "titel": "Basic Object Motion",
+    "reden": "Dit is een educatieve pagina over de basisbeweging van vliegtuigen (aeronautica), geen nieuws over astronomie of ruimtevaart.",
+    "datum": "2026-12-12"
+  },
   "cesiumastro-secures-730-million-in-janus-henderson-led-serie": {
     "titel": "CesiumAstro Secures $730 Million in Janus Henderson-Led Series D at a Valuation Above $4.5 Billion; Unveils Synchronicity Satellite Constellation Following Fully Successful Element-1 Mission",
     "reden": "financieringsronde",
@@ -98,6 +103,11 @@
     "titel": "Moog Marks 25 Years Since ESPA Design Milestone: Innovating Space Rideshare",
     "reden": "De brontekst is een algemene productpagina van Moog vol bedrijfspromotie, zonder concreet nieuws over het ESPA-jubileum of een missie.",
     "datum": "2026-11-12"
+  },
+  "motion-of-free-falling-object": {
+    "titel": "Motion of Free Falling Object",
+    "reden": "Dit is een educatieve lespagina van NASA over de natuurkunde van vrije val in de luchtvaart, zonder nieuws over astronomie of ruimtevaart.",
+    "datum": "2026-12-12"
   },
   "nasa-enhances-supplier-program-announces-mentor-protg-agreem": {
     "titel": "NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement",
