@@ -1438,6 +1438,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-12-12",
+      "slug": "apod-2026-december-10-toward-the-galactic-center-roman",
+      "titel": "Eerste beelden van ruimtetelescoop Roman: 300 miljoen sterren richting het hart van de Melkweg",
+      "beg": {
+        "q": "Waarom wordt een ster heel even zwakker als er een planeet voor langs schuift, zoals bij de transitmethode?",
+        "options": [
+          "De zwaartekracht van de planeet trekt de ster tijdelijk weg van ons",
+          "De ster koelt tijdelijk af door de nabijheid van de planeet",
+          "De planeet zuigt licht van de ster op en slaat het op",
+          "De planeet houdt een klein deel van het sterlicht tegen"
+        ],
+        "correct": 3,
+        "explain": "Een planeet is donker vergeleken met zijn ster en bedekt een klein stukje van de sterschijf, net als een muntje voor een lamp. Daardoor komt er iets minder licht bij ons aan. Hoe groter de planeet, hoe sterker de ster dimt."
+      },
+      "ama": {
+        "q": "Met hoeveel procent dimt een zonachtige ster ongeveer als een planeet ter grootte van Jupiter ervoor langs schuift?",
+        "options": [
+          "Ongeveer 0,01 procent",
+          "Ongeveer 10 procent",
+          "Ongeveer 1 procent",
+          "Ongeveer 0,1 procent"
+        ],
+        "correct": 2,
+        "explain": "Jupiter heeft een straal van ongeveer een tiende van die van de zon. De bedekte oppervlakte is dan ongeveer (1/10)², dus circa 1 procent. Een planeet ter grootte van de aarde dimt een zonachtige ster maar ongeveer 0,008 procent, daarom is die veel moeilijker te vinden."
+      },
+      "pro": {
+        "q": "Welke transitdiepte ΔF/F verwacht je bij benadering voor een planeet ter grootte van de aarde voor een zonachtige ster (verwaarloos randverduistering)?",
+        "options": [
+          "Ongeveer 840 ppm",
+          "Ongeveer 9000 ppm",
+          "Ongeveer 84 ppm",
+          "Ongeveer 8 ppm"
+        ],
+        "correct": 2,
+        "explain": "De transitdiepte is ΔF/F ≈ (Rp/R*)². Met Rp/R* ≈ 6371 km / 695.700 km ≈ 0,0092 geeft dat ongeveer 8,4·10⁻⁵, dus circa 84 ppm. De diepte schaalt met het kwadraat van de stralenverhouding, niet lineair. Daarom is voor aardachtige planeten zeer nauwkeurige fotometrie nodig."
+      }
+    },
+    {
       "datum": "2026-12-11",
       "slug": "latest-updates-bepicolombo039s-arrival-at-mercury",
       "titel": "BepiColombo voltooid: twee ruimtesondes draaien nu om Mercurius",
@@ -1930,45 +1968,7 @@
         "correct": 2,
         "explain": "Het Bondgetal Bo = ρgL²/σ vergelijkt zwaartekracht met oppervlaktespanning. Bij effectieve g ≈ 10⁻⁶ g₀ wordt Bo veel kleiner dan 1, dus capillaire krachten bepalen het gedrag. Natuurlijke convectie verdwijnt juist grotendeels, wat ook de gas- en warmtetransport rond planten verandert."
       }
-    },
-    {
-      "datum": "2026-11-27",
-      "slug": "nasas-ng-25-mission-to-launch-pioneering-space-crops-researc",
-      "titel": "Bevoorradingsvlucht NG-25 brengt nieuwe ruimtemoestuin en minibreinen naar het ISS",
-      "beg": {
-        "q": "Waarom is water geven aan planten op het ruimtestation lastiger dan op aarde?",
-        "options": [
-          "Planten in de ruimte nemen geen water op",
-          "Water bevriest in de ruimte meteen tot ijs",
-          "Zonder merkbare zwaartekracht zakt water niet naar de wortels, maar zweeft als druppels of blijft aan oppervlakken kleven",
-          "Water verdampt in de ruimte altijd direct tot damp"
-        ],
-        "correct": 2,
-        "explain": "Op aarde trekt de zwaartekracht water naar beneden, de grond in. In de bijna gewichtloze toestand aan boord van het ISS ontbreekt die trek, dus moet een speciaal systeem het water naar de wortels brengen. Het ISS is bovendien verwarmd en bewoond, dus water bevriest of verdampt er niet vanzelf."
-      },
-      "ama": {
-        "q": "Welke kracht bepaalt in microzwaartekracht vooral hoe water zich gedraagt, waardoor het als bol of laagje om wortels blijft hangen?",
-        "options": [
-          "De middelpuntvliedende kracht van het ruimtestation, die water naar het midden drukt",
-          "De luchtdruk aan boord, die water naar boven duwt",
-          "Het magnetisch veld van de aarde, dat water vasthoudt",
-          "De oppervlaktespanning samen met de hechting aan oppervlakken, omdat het gewicht van het water nauwelijks meetelt"
-        ],
-        "correct": 3,
-        "explain": "Waterdeeltjes trekken elkaar aan (oppervlaktespanning) en kleven aan vaste oppervlakken (adhesie). Op aarde wint het gewicht van het water het vaak van die krachten, maar in microzwaartekracht bepalen ze de vorm. Daarom vormt water daar bijna perfecte bollen."
-      },
-      "pro": {
-        "q": "Wat zegt het Bondgetal Bo = ρgL²/σ over een waterlichaam van enkele centimeters op het ISS, waar de effectieve g ongeveer 10⁻⁶ van de aardse waarde is?",
-        "options": [
-          "Bo ≪ 1, dus capillaire krachten (oppervlaktespanning) domineren over de lichaamskracht door zwaartekracht",
-          "Bo ≫ 1, dus zwaartekracht domineert over de oppervlaktespanning",
-          "Bo ≈ 1 voor elke lengteschaal, dus beide krachten zijn altijd even groot",
-          "Bo is niet gedefinieerd zonder zwaartekracht, dus de verhouding zegt niets"
-        ],
-        "correct": 0,
-        "explain": "Voor L ≈ 1 cm, ρ ≈ 1000 kg/m³ en σ ≈ 0,072 N/m komt Bo uit op ongeveer 10⁻⁵, dus veel kleiner dan 1. Capillaire effecten bepalen dan het gedrag van de vloeistof. Dat is waarom watertoevoer in ruimtekassen vaak met capillaire structuren of poreuze materialen wordt opgelost."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-11T00:21:40.154Z"
+  "bijgewerkt": "2026-12-12T00:41:10.116Z"
 }
