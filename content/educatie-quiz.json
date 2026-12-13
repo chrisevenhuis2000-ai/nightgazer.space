@@ -1438,6 +1438,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-12-13",
+      "slug": "apod-2026-december-13-geminid-meteors-over-magic-telescopes",
+      "titel": "Geminiden flitsen boven de gammatelescopen van La Palma",
+      "beg": {
+        "q": "Waarom lijken alle meteoorsporen van de Geminiden op de foto uit hetzelfde punt aan de hemel te komen?",
+        "options": [
+          "Alle meteoren worden afgeschoten vanaf de gammatelescopen op La Palma",
+          "De maan werpt een lichtbundel waarlangs de meteoren lopen",
+          "De sterren in de Tweelingen trekken de deeltjes naar zich toe",
+          "Alle deeltjes van de zwerm bewegen in vrijwel dezelfde richting, net als parallelle lijnen die op een punt in de verte samenkomen"
+        ],
+        "correct": 3,
+        "explain": "De deeltjes van een zwerm vliegen bijna evenwijdig door de ruimte. Door perspectief lijken evenwijdige lijnen uit één punt te komen, zoals rails die in de verte samenkomen. Dat punt heet de radiant."
+      },
+      "ama": {
+        "q": "Wat is de radiant van een meteorenzwerm zoals de Geminiden?",
+        "options": [
+          "De plek op aarde waar de meeste meteorieten neerkomen",
+          "Het punt aan de hemel waar de meteoren schijnbaar vandaan stralen door perspectief",
+          "De ster die de stofdeeltjes met zijn zonnewind wegblaast",
+          "Het punt in de baan waar de planetoïde het dichtst bij de zon staat"
+        ],
+        "correct": 1,
+        "explain": "Meteoroïden van één zwerm bewegen vrijwel evenwijdig, waardoor hun sporen teruggetrokken in één punt samenkomen: de radiant. Voor de Geminiden ligt die in de Tweelingen, waaraan de zwerm zijn naam dankt."
+      },
+      "pro": {
+        "q": "Waarom convergeren de sporen van een meteorenzwerm op een radiant, hoewel de meteoroïden vrijwel parallelle banen hebben?",
+        "options": [
+          "De zwaartekracht van de aarde buigt alle banen naar één punt toe",
+          "Doppler-verschuiving van het licht dwingt de sporen in één richting",
+          "De deeltjes worden in de bovenatmosfeer door het aardmagnetisch veld naar de magnetische pool afgebogen",
+          "Het is een perspectiefeffect van parallelle banen, vergelijkbaar met een verdwijnpunt"
+        ],
+        "correct": 3,
+        "explain": "Parallelle banen met een gemeenschappelijke snelheidsvector lijken vanuit de waarnemer te divergeren van het verdwijnpunt van die richting: de radiant. Zwaartekrachtfocussering en magnetische afbuiging veranderen dit beeld niet wezenlijk voor de waargenomen sporen."
+      }
+    },
+    {
       "datum": "2026-12-12",
       "slug": "apod-2026-december-10-toward-the-galactic-center-roman",
       "titel": "Eerste beelden van ruimtetelescoop Roman: 300 miljoen sterren richting het hart van de Melkweg",
@@ -1930,45 +1968,7 @@
         "correct": 3,
         "explain": "Voor korrels met een grootte rond of onder de golflengte neemt de extinctiedoorsnede sterk af met toenemende golflengte, ruwweg als een afnemende machtswet. Daardoor is A_K maar een klein deel van A_V, en lichten achtergrondsterren in nabij-infrarood wel door de wolk heen. De kleurverandering van die sterren wordt gebruikt om de kolomdichtheid van het stof te meten."
       }
-    },
-    {
-      "datum": "2026-11-28",
-      "slug": "nasas-ng-25-mission-to-launch-pioneering-space-crops-researc",
-      "titel": "Bevoorradingsvlucht NG-25 brengt nieuwe ruimtemoestuin en minibreinen naar het ISS",
-      "beg": {
-        "q": "Waarom is het in de ruimte lastig om planten water te geven?",
-        "options": [
-          "Water wordt in de ruimte door zonlicht onmiddellijk in gas omgezet",
-          "Water zakt daar niet vanzelf naar de wortels, maar blijft zweven of als laagje ergens hangen",
-          "Water bevriest in de ruimte meteen tot een harde klomp ijs",
-          "Planten nemen in de ruimte helemaal geen water op"
-        ],
-        "correct": 1,
-        "explain": "Op het ISS is bijna geen zwaartekracht te voelen, dus water valt niet naar beneden. Het vormt zwevende druppels of blijft als laagje aan wortels en onderdelen plakken. Daarom is een slim watersysteem nodig; op aarde zorgt de zwaartekracht hier gratis voor."
-      },
-      "ama": {
-        "q": "Waarom werkt gewoon gieten niet in de microzwaartekracht van het ISS?",
-        "options": [
-          "Aarde in potten kan in de ruimte geen water vasthouden door de straling",
-          "Zonder merkbare zwaartekracht stroomt water niet naar beneden; oppervlaktespanning bepaalt dan hoe het zich gedraagt",
-          "Het water is in een baan om de aarde veel lichter en verdampt daardoor direct",
-          "De luchtdruk aan boord is te laag om water vloeibaar te houden"
-        ],
-        "correct": 1,
-        "explain": "In vrije val rond de aarde voelen ISS en inhoud vrijwel geen gewicht, dus water zakt niet naar de wortels. Oppervlaktespanning en kleefkrachten bepalen dan waar het water blijft. Daarom gebruiken ruimtekweeksystemen vaak capillaire werking of actieve pompen om water gericht aan te voeren."
-      },
-      "pro": {
-        "q": "Welk natuurkundig mechanisme domineert de vloeistofverdeling in een wortelzone in microzwaartekracht, nu hydrostatische druk vrijwel wegvalt?",
-        "options": [
-          "Convectie door dichtheidsverschillen, omdat die in microzwaartekracht juist sterker wordt",
-          "Centrifugaalkracht door de baanbeweging van het ISS rond de aarde, die water naar buiten drijft",
-          "Oppervlaktespanning en capillaire krachten, omdat het Bondgetal ruim onder 1 komt",
-          "Hydrostatische druk, omdat de baansnelheid de zwaartekracht verdubbelt"
-        ],
-        "correct": 2,
-        "explain": "Het Bondgetal Bo = ρgL²/σ vergelijkt zwaartekracht met oppervlaktespanning. Bij effectieve g ≈ 10⁻⁶ g₀ wordt Bo veel kleiner dan 1, dus capillaire krachten bepalen het gedrag. Natuurlijke convectie verdwijnt juist grotendeels, wat ook de gas- en warmtetransport rond planten verandert."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-12T00:41:10.116Z"
+  "bijgewerkt": "2026-12-13T07:28:57.301Z"
 }
