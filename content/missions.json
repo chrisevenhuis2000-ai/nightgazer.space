@@ -1,9 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12T00:48:33.598Z",
-    "autoUpdated": [
-      "nrol-53"
-    ]
+    "lastUpdated": "2026-12-13T07:44:15.648Z",
+    "autoUpdated": []
   },
   "missions": [
     {
@@ -2579,7 +2577,7 @@
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
-      "description": "Aspera is een NASA-astrofysicamissie met een ultraviolet telescoop aan boord. Het ruimtevaartuig onderzoekt heet gas in het intergalactisch medium, dat vermoedelijk bijdraagt aan de geboorte van sterren en planeten. Het wordt de eerste NASA-astrofysicamissie die deze ultraviolette lichtsignaturen verzamelt en in kaart brengt.",
+      "description": "Aspera is een NASA-astrofysicamissie die een ultraviolettelescoop aan boord heeft en heet gas in het intergalactisch medium onderzoekt. Dit gas wordt geacht bij te dragen aan de geboorte van sterren en planeten. Aspera wordt de eerste NASA-astrofysicamissie die deze ultravioletlichtsignaturen verzamelt en in kaart brengt.",
       "vehicle": "Electron",
       "launchSite": "Unknown Pad",
       "duration": "Onbekend",
@@ -2608,7 +2606,7 @@
         "sterrenstelsels",
         "rocket lab electron"
       ],
-      "_lastClaudeUpdate": "2026-11-12T16:13:18.946Z",
+      "_lastClaudeUpdate": "2026-12-13T07:44:09.918Z",
       "launchPrecision": "Day"
     },
     {
@@ -3840,7 +3838,7 @@
         "low earth orbit"
       ],
       "_lastClaudeUpdate": "2026-10-03T12:50:55.772Z",
-      "launchPrecision": "Hour"
+      "launchPrecision": "Minute"
     },
     {
       "id": "blacksky-gen-3-7",
