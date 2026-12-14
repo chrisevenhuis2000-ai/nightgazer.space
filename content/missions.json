@@ -1,7 +1,9 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-13T07:44:15.648Z",
-    "autoUpdated": []
+    "lastUpdated": "2026-12-14T07:44:18.649Z",
+    "autoUpdated": [
+      "ussf-xxx-th-4"
+    ]
   },
   "missions": [
     {
@@ -3805,10 +3807,10 @@
       "agencyColor": "#c080ff",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "13 dec 2026",
+      "launched": "14 dec 2026",
       "objective": "Lancering van BlackSky Gen-3-aardobservatiesatellieten naar een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 13 dec 2026",
+      "highlight": "Lancering gepland: 14 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
@@ -3820,7 +3822,7 @@
       "missionUrl": "https://www.blacksky.com/",
       "timeline": [
         {
-          "date": "13 dec 2026",
+          "date": "14 dec 2026",
           "event": "Geplande lancering van BlackSky Gen-3 6"
         }
       ],
@@ -4283,10 +4285,10 @@
       "agencyColor": "#c080ff",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "14 dec 2026",
+      "launched": "15 dec 2026",
       "objective": "Suborbital testvlucht onder het HASTE-programma van Rocket Lab.",
       "body": "Aardeomloopbaan",
-      "highlight": "Lancering gepland: 14 dec 2026",
+      "highlight": "Lancering gepland: 15 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
@@ -4298,7 +4300,7 @@
       "missionUrl": "",
       "timeline": [
         {
-          "date": "14 dec 2026",
+          "date": "15 dec 2026",
           "event": "Geplande lancering van HASTE | Leidos-3"
         }
       ],
@@ -6639,13 +6641,13 @@
       "name": "USSF-xxx (\"TH-4\")",
       "agency": "SpaceX",
       "agencyColor": "#3dcfdf",
-      "status": "gepland",
+      "status": "voltooid",
       "soort": "lancering",
       "launched": "14 dec 2026",
-      "launchPrecision": "Minute",
+      "launchPrecision": "Second",
       "objective": "Geclassificeerde lancering voor de Amerikaanse Space Force naar een polaire baan.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: 14 dec 2026",
+      "highlight": "Gelanceerd op 14 dec 2026 met Falcon 9",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -6658,7 +6660,7 @@
       "timeline": [
         {
           "date": "14 dec 2026",
-          "event": "Geplande lancering van USSF-xxx (\"TH-4\")"
+          "event": "Gelanceerd"
         }
       ],
       "facts": [],
