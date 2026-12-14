@@ -2,1441 +2,1515 @@
   "versie": 1,
   "onderwerpen": {
     "zonnestelsel": {
-      "week": "2026-W50",
+      "week": "2026-W51",
       "vragen": [
         {
-          "id": "2026-W50-zonnestelsel-1",
+          "id": "2026-W51-zonnestelsel-1",
           "beg": {
-            "q": "Wat houdt de planeten in hun baan om de zon?",
+            "q": "Op welk moment in zijn baan beweegt een planeet het snelst?",
             "options": [
-              "De zwaartekracht van de zon",
-              "De zonnewind",
-              "Het magnetische veld van de zon",
-              "De draaiing van de zon om haar as"
+              "Als hij precies halverwege zijn baan is",
+              "Hij beweegt altijd even snel",
+              "Als hij het dichtst bij de zon is",
+              "Als hij het verst van de zon is"
+            ],
+            "correct": 2,
+            "explain": "Dicht bij de zon trekt de zwaartekracht sterker en gaat de planeet sneller. Dat geldt ook voor de Aarde: in januari staat ze het dichtst bij de zon en beweegt ze iets sneller dan in juli."
+          },
+          "ama": {
+            "q": "Op welk punt van zijn baan heeft een planeet volgens de tweede wet van Kepler de grootste baansnelheid?",
+            "options": [
+              "In het perihelium",
+              "In het aphelium",
+              "Op elk punt dezelfde snelheid",
+              "Op het einde van de kleine as"
             ],
             "correct": 0,
-            "explain": "De zwaartekracht van de zon trekt voortdurend aan elke planeet. Daardoor vliegt een planeet niet rechtdoor de ruimte in maar buigt hij af in een gebogen baan."
-          },
-          "ama": {
-            "q": "Waar staat de zon volgens de eerste wet van Kepler in de ellipsvormige baan van een planeet?",
-            "options": [
-              "Op het punt van het aphelium",
-              "In het middelpunt van de ellips",
-              "In één van de twee brandpunten",
-              "In het perihelium van elke planeet"
-            ],
-            "correct": 2,
-            "explain": "Een ellips heeft twee brandpunten en de zon staat in één ervan. Daardoor verandert de afstand tot de zon tijdens een omloop, tussen perihelium en aphelium."
+            "explain": "Om in gelijke tijden gelijke oppervlakken te bestrijken moet de planeet in het perihelium, het zonsnabije punt, het snelst gaan. Dit volgt uit behoud van impulsmoment."
           },
           "pro": {
-            "q": "Welke eigenschap van de zwaartekracht zorgt ervoor dat het impulsmoment van een planeet behouden blijft, en dus dat de tweede wet van Kepler geldt?",
+            "q": "Een planeet heeft een baanexcentriciteit e = 0,5; wat is de verhouding van de snelheid in het perihelium tot die in het aphelium?",
             "options": [
-              "De kracht is conservatief, dus de energie blijft behouden",
-              "De kracht is centraal: ze werkt langs de verbindingslijn en levert geen krachtmoment",
-              "De zon is veel massiever dan elke planeet",
-              "De kracht is evenredig met 1/r²"
-            ],
-            "correct": 1,
-            "explain": "Bij een centrale kracht is het krachtmoment ten opzichte van de zon nul, dus blijft het impulsmoment constant en bestrijkt de verbindingslijn gelijke oppervlakken in gelijke tijden. De 1/r²-afhankelijkheid bepaalt de vorm van de banen, niet de tweede wet."
-          }
-        },
-        {
-          "id": "2026-W50-zonnestelsel-2",
-          "beg": {
-            "q": "Wat zijn de Trojanen van Jupiter?",
-            "options": [
-              "Stofringen rond Jupiter",
-              "Kometen uit de Oort-wolk die Jupiter passeren",
-              "Asteroïden die in Jupiters baan om de zon voor en achter de planeet meebewegen",
-              "Kleine manen die dicht om Jupiter draaien"
-            ],
-            "correct": 2,
-            "explain": "Jupiters Trojanen zijn duizenden asteroïden die dezelfde baan om de zon volgen als Jupiter. Ze bewegen in twee groepen mee, een voor en een achter de planeet."
-          },
-          "ama": {
-            "q": "Hoeveel graden liggen de Lagrangepunten L4 en L5, waar de Trojanen zich ophouden, voor en achter Jupiter in zijn baan?",
-            "options": [
-              "45 graden",
-              "30 graden",
-              "90 graden",
-              "60 graden"
+              "2",
+              "1,5",
+              "9",
+              "3"
             ],
             "correct": 3,
-            "explain": "L4 en L5 vormen met de zon en Jupiter twee gelijkzijdige driehoeken, dus liggen ze 60 graden voor en achter Jupiter. Ook andere planeten, zoals Neptunus, hebben Trojanen."
-          },
-          "pro": {
-            "q": "Aan welke voorwaarde voor de massaverhouding M1/M2 van de twee hoofdlichamen moet voldoen om L4 en L5 lineair stabiel te laten zijn in het beperkte drie-lichamenprobleem?",
-            "options": [
-              "M1/M2 is groter dan ongeveer 25",
-              "Stabiliteit hangt niet af van de massaverhouding",
-              "M1/M2 is precies gelijk aan 1",
-              "M1/M2 is kleiner dan ongeveer 1"
-            ],
-            "correct": 0,
-            "explain": "L4 en L5 zijn stabiel als M1/M2 groter is dan ongeveer 24,96 (de criterium van Routh). Voor de zon en Jupiter is de verhouding ongeveer 1000, ruim voldoende."
+            "explain": "Door behoud van impulsmoment geldt v_p/v_a = r_a/r_p = (1+e)/(1−e) = 1,5/0,5 = 3. Het is dus een lineaire verhouding in de afstanden, geen kwadratische."
           }
         },
         {
-          "id": "2026-W50-zonnestelsel-3",
+          "id": "2026-W51-zonnestelsel-2",
           "beg": {
-            "q": "Welke planeet heeft het kortste jaar, dus doet het minste tijd over één rondje om de zon?",
+            "q": "Hoe verhoudt het jaar van een planeet die veel verder van de zon staat dan de Aarde zich tot een Aardse jaar?",
+            "options": [
+              "Veel langer",
+              "Even lang",
+              "Korter",
+              "Dat hangt alleen af van de grootte van de planeet"
+            ],
+            "correct": 0,
+            "explain": "Verre planeten hebben een grotere baan af te leggen en bewegen bovendien langzamer. Neptunus doet er ongeveer 165 Aardse jaren over om één keer om de zon te gaan."
+          },
+          "ama": {
+            "q": "Wat is volgens de derde wet van Kepler de omlooptijd van een planeet met een halve grootas van 4 AU?",
+            "options": [
+              "8 jaar",
+              "16 jaar",
+              "64 jaar",
+              "4 jaar"
+            ],
+            "correct": 0,
+            "explain": "T² = a³ geeft T² = 64, dus T = 8 jaar (met T in jaren en a in AU). Merk op dat de omlooptijd sneller toeneemt dan de afstand."
+          },
+          "pro": {
+            "q": "Welke uitdrukking geeft de massa M van de zon uit de omlooptijd T en halve grootas a van een planeet met verwaarloosbare massa?",
+            "options": [
+              "M = GT²/(4π²a³)",
+              "M = 2πa/(GT)",
+              "M = 4π²a²/(GT³)",
+              "M = 4π²a³/(GT²)"
+            ],
+            "correct": 3,
+            "explain": "Newtons vorm van de derde wet is T² = 4π²a³/(GM), die je omschrijft naar M = 4π²a³/(GT²). Zo kun je de massa van elk centraal lichaam bepalen uit een baan eromheen."
+          }
+        },
+        {
+          "id": "2026-W51-zonnestelsel-3",
+          "beg": {
+            "q": "Welke planeet is het heetst, hoewel hij niet het dichtst bij de zon staat?",
             "options": [
               "Venus",
-              "Mars",
-              "De Aarde",
-              "Mercurius"
-            ],
-            "correct": 3,
-            "explain": "Mercurius staat het dichtst bij de zon en beweegt het snelst. Hij doet er ongeveer 88 dagen over voor een omloop."
-          },
-          "ama": {
-            "q": "Mercurius staat gemiddeld op 0,39 AU van de zon; wat is volgens de derde wet van Kepler (T² = a³, T in jaren) ongeveer zijn omlooptijd?",
-            "options": [
-              "88 dagen",
-              "29 dagen",
-              "225 dagen",
-              "150 dagen"
+              "Neptunus",
+              "Aarde",
+              "Mars"
             ],
             "correct": 0,
-            "explain": "T = a^1,5 = 0,39^1,5 ≈ 0,24 jaar, en dat is ongeveer 88 dagen. 225 dagen is de omlooptijd van Venus."
+            "explain": "Venus heeft een zeer dikke atmosfeer die warmte vasthoudt, waardoor het er op het oppervlak ongeveer 465 °C is. Dat is heter dan op Mercurius, die veel dichter bij de zon staat."
+          },
+          "ama": {
+            "q": "Hoe warm is het gemiddeld aan het oppervlak van Venus?",
+            "options": [
+              "Ongeveer 90 °C",
+              "Ongeveer 465 °C",
+              "Ongeveer 250 °C",
+              "Ongeveer 900 °C"
+            ],
+            "correct": 1,
+            "explain": "Door een sterk broeikaseffect van de kooldioxiderijke atmosfeer is het er ongeveer 465 °C, dag en nacht. Dat is genoeg om lood te laten smelten."
           },
           "pro": {
-            "q": "Welk effect verklaart de resterende ongeveer 43 boogseconden per eeuw periheliumprecessie van Mercurius, bovenop de Newtoniaanse storingen van de andere planeten?",
+            "q": "In welke fase bevindt CO₂ zich aan het oppervlak van Venus, bij circa 92 bar en circa 735 K?",
             "options": [
-              "Een onontdekte planeet Vulcanus binnen de baan van Mercurius",
-              "Het Poynting-Robertson-effect",
-              "Getijdenwrijving tussen de zon en Mercurius",
-              "De algemene relativiteitstheorie, door de kromming van de ruimtetijd rond de zon"
+              "Vloeibaar, met een scherp vloeistofoppervlak",
+              "Vast",
+              "Ideaal gas bij lage dichtheid",
+              "Superkritisch"
             ],
             "correct": 3,
-            "explain": "Einsteins algemene relativiteitstheorie voorspelt precies dit extra verschil, wat in 1915 een eerste belangrijke bevestiging van de theorie was. De gezochte planeet Vulcanus bleek niet te bestaan."
+            "explain": "Het kritieke punt van CO₂ ligt bij ongeveer 304 K en 73,8 bar. Beide waarden worden op Venus overschreden, dus de onderste atmosfeer is superkritisch, met een dichtheid tussen die van gas en vloeistof."
           }
         },
         {
-          "id": "2026-W50-zonnestelsel-4",
+          "id": "2026-W51-zonnestelsel-4",
           "beg": {
-            "q": "Waardoor zien Uranus en Neptunus er blauw uit?",
+            "q": "Welke maan van Saturnus heeft een atmosfeer die dikker is dan die van de Aarde?",
             "options": [
-              "Door ijzerroest in de wolken",
-              "Door methaan in hun atmosfeer",
-              "Door oceanen van water op het oppervlak",
-              "Doordat ze het blauwe licht van de Aarde terugkaatsen"
-            ],
-            "correct": 1,
-            "explain": "Beide planeten hebben een atmosfeer met waterstof, helium en een beetje methaan. Dat methaan geeft hun de blauwe kleur. Ze hebben geen vast oppervlak met oceanen."
-          },
-          "ama": {
-            "q": "Welk deel van het zonlicht absorbeert methaan in de atmosfeer van Uranus en Neptunus sterk?",
-            "options": [
-              "Ultraviolet licht, waardoor de planeten donker zijn",
-              "Rood licht",
-              "Blauw licht",
-              "Geen enkel zichtbaar licht"
-            ],
-            "correct": 1,
-            "explain": "Methaan neemt rood licht op, waardoor vooral blauw en groen licht terugkaatsen naar de ruimte. Zo ontstaat de blauwgroene kleur."
-          },
-          "pro": {
-            "q": "Hoe verklaart men de blauwgroene kleur van Uranus en Neptunus?",
-            "options": [
-              "Door absorptie van rood licht door CH4 in de bovenatmosfeer en verstrooiing van blauw licht in de atmosfeer",
-              "Door thermische straling bij 60 K die in het blauw piekt",
-              "Door synchrotronstraling uit het magnetische veld",
-              "Door emissie van natrium in de bovenatmosfeer"
+              "Titan",
+              "Iapetus",
+              "Mimas",
+              "Rhea"
             ],
             "correct": 0,
-            "explain": "Methaan heeft sterke absorptiebanden in het rood en nabij-infrarood, terwijl Rayleigh-verstrooiing en hogere nevellagen blauw licht terugsturen. Thermische straling bij zulke lage temperaturen valt in het infrarood."
-          }
-        },
-        {
-          "id": "2026-W50-zonnestelsel-5",
-          "beg": {
-            "q": "Waarom krijgt een komeet een staart als hij dicht bij de zon komt?",
-            "options": [
-              "De komeet gaat harder draaien",
-              "Het ijs in de komeet verdampt door de warmte van de zon",
-              "De komeet begint te branden in de ruimte",
-              "De Aarde trekt materiaal van de komeet af"
-            ],
-            "correct": 1,
-            "explain": "Een komeet is een bal van ijs en stof. Bij de zon verdampt het ijs en neemt het gas stofdeeltjes mee, die samen een gloeiende kop en staart vormen."
+            "explain": "Titan is de enige maan in ons zonnestelsel met een echt dikke atmosfeer. Aan zijn oppervlak is de luchtdruk ongeveer anderhalf keer zo hoog als op Aarde."
           },
           "ama": {
-            "q": "In welke richting wijst de staart van een komeet?",
+            "q": "Welk gas vormt het grootste deel van de atmosfeer van Titan?",
             "options": [
-              "Altijd naar de zon toe",
-              "Altijd loodrecht op de baan",
-              "Altijd achter de komeet, tegen zijn bewegingsrichting in",
-              "Altijd van de zon af, ook als de komeet zich van de zon verwijdert"
+              "Zuurstof",
+              "Waterstof",
+              "Kooldioxide",
+              "Stikstof"
             ],
             "correct": 3,
-            "explain": "Zonnewind en stralingsdruk duwen het materiaal van de zon weg. Daarom wijst de staart van de zon af, en dus gaat de komeet na zijn periheliumpassage met de staart vooruit."
+            "explain": "De atmosfeer van Titan bestaat voor ongeveer 95% uit stikstof, net als die van de Aarde maar dan zonder zuurstof. Daarnaast bevat ze een paar procent methaan."
           },
           "pro": {
-            "q": "Wat bepaalt vooral de richting van de rechte ionenstaart van een komeet, in tegenstelling tot de gebogen stofstaart?",
+            "q": "Welke stof speelt in de weercyclus van Titan de rol die water op Aarde heeft, met verdamping, wolken, regen en meren?",
             "options": [
-              "De baansnelheid van de komeet alleen",
-              "De zonnewind met zijn ingevroren magnetische veld, die de geïoniseerde gassen meevoert",
-              "De zwaartekracht van Jupiter",
-              "De stralingsdruk op stofdeeltjes"
+              "Moleculaire waterstof",
+              "Methaan",
+              "Ammoniak",
+              "Koolmonoxide"
             ],
             "correct": 1,
-            "explain": "Geïoniseerd gas wordt door de zonnewind en het meegevoerde magnetische veld bijna radiaal van de zon af gestuwd. De stofstaart buigt door stralingsdruk en baanbeweging, omdat stofdeeltjes trager versnellen."
+            "explain": "Bij de temperatuur van ongeveer 94 K aan het oppervlak van Titan kan methaan (samen met ethaan) vloeibaar zijn. Daardoor zijn er methaanwolken, regen en meren op Titan."
           }
         },
         {
-          "id": "2026-W50-zonnestelsel-6",
+          "id": "2026-W51-zonnestelsel-5",
           "beg": {
-            "q": "Welke maan van Jupiter heeft actieve vulkanen?",
+            "q": "Waaruit bestaan de ringen van Saturnus vooral?",
             "options": [
-              "Ganymedes",
-              "Europa",
-              "Io",
-              "Callisto"
+              "Vloeibaar water",
+              "Gas dat om de planeet draait",
+              "Brokken ijs, van stofkorrel tot huisgroot",
+              "Vulkanisch glas"
             ],
             "correct": 2,
-            "explain": "Io is het meest vulkanische object in ons zonnestelsel, met honderden actieve vulkanen. Op zijn oppervlak is geen inslagkrater te zien, omdat de lava ze steeds bedekt."
+            "explain": "De ringen zijn geen vaste schijf maar een enorme verzameling ijsdeeltjes die allemaal om Saturnus draaien. Daarom weerkaatsen ze het zonlicht zo goed."
           },
           "ama": {
-            "q": "Wat verwarmt het binnenste van Io en voedt zijn vulkanen?",
+            "q": "Hoe heet de afstand tot een planeet waarbinnen een maan door getijdenkrachten uiteen kan vallen?",
             "options": [
-              "Kernfusie in zijn kern",
-              "Direct zonlicht",
-              "Constante inslagen van meteorieten",
-              "Getijdenwrijving door de zwaartekracht van Jupiter"
+              "Hill-bol",
+              "Kirkwood-gat",
+              "Lagrangepunt",
+              "Roche-grens"
             ],
             "correct": 3,
-            "explain": "Jupiters zwaartekracht kneedt Io steeds opnieuw door zijn lichtjes ovale baan. Die wrijving maakt zoveel warmte dat het binnenste gedeeltelijk smelt."
+            "explain": "Binnen de Roche-grens zijn de getijdenkrachten sterker dan de eigen zwaartekracht van een maan die door zwaartekracht bijeen wordt gehouden. Veel ringsystemen liggen grotendeels binnen deze grens."
           },
           "pro": {
-            "q": "Welk mechanisme houdt de baan van Io excentrisch, zodat getijdenverwarming blijft optreden?",
+            "q": "Waarom vormt ringmateriaal binnen de Roche-grens geen maan?",
             "options": [
-              "De stralingsdruk van de zon",
-              "Een resonantie met Saturnus",
-              "Zijn gebonden rotatie, die zijn baan cirkelvormig maakt",
-              "Een 4:2:1-resonantie in omlooptijd met Europa en Ganymedes"
+              "De ringdeeltjes zijn elektrisch geladen en stoten elkaar af",
+              "De getijdenversnelling overtreft de eigen zwaartekracht van samenklonterende deeltjes",
+              "De Yarkovsky-kracht verspreidt het materiaal",
+              "De omloopsnelheid is er lager dan de ontsnappingssnelheid van elk deeltje"
             ],
-            "correct": 3,
-            "explain": "Io, Europa en Ganymedes staan in de Laplace-resonantie: Io draait vier keer per keer dat Ganymedes één omloop maakt. De onderlinge aantrekking voorkomt dat Io's baan cirkelvormig wordt, anders zou de getijdenverwarming wegvallen."
+            "correct": 1,
+            "explain": "Binnen de Roche-grens (voor een vloeibaar lichaam d ≈ 2,44·R·(ρ_planeet/ρ_maan)^(1/3)) is het getijdenverschil over een clump groter dan de zelfgravitatie. Accretie tot een maan is dan niet mogelijk."
           }
         },
         {
-          "id": "2026-W50-zonnestelsel-7",
+          "id": "2026-W51-zonnestelsel-6",
           "beg": {
-            "q": "Wat spuit de Saturnusmaan Enceladus de ruimte in vanaf zijn zuidpool?",
+            "q": "Welke dwergplaneet draait tussen Mars en Jupiter om de zon?",
             "options": [
-              "Waterdamp en ijsdeeltjes",
-              "Stofwolken van roest",
-              "Stikstofvlammen",
-              "Gloeiende lava"
+              "Ceres",
+              "Makemake",
+              "Pluto",
+              "Eris"
             ],
             "correct": 0,
-            "explain": "De ruimtesonde Cassini zag geisers van waterdamp en ijskristallen uit scheuren bij de zuidpool van Enceladus komen. Dat wijst op vloeibaar water onder het ijs."
+            "explain": "Ceres ligt in de planetoïdengordel en is het enige erkende dwergplaneetje in het binnenste deel van het zonnestelsel. De andere vier erkende dwergplaneten liggen ver voorbij Neptunus."
           },
           "ama": {
-            "q": "Welke ring van Saturnus wordt gevoed met materiaal uit de geisers van Enceladus?",
+            "q": "Welke ruimtesonde heeft rond de dwergplaneet Ceres gedraaid?",
             "options": [
-              "De A-ring",
-              "De E-ring",
-              "De C-ring",
-              "De B-ring"
+              "Dawn",
+              "Cassini",
+              "New Horizons",
+              "Juno"
             ],
-            "correct": 1,
-            "explain": "De ijle E-ring ligt rond de baan van Enceladus en bestaat uit fijne ijsdeeltjes uit de geisers. De helderste hoofdringen A en B liggen veel dichter bij Saturnus."
+            "correct": 0,
+            "explain": "Dawn kwam in 2015 in een baan om Ceres en onderzocht de dwergplaneet tot 2018. Eerder bezocht deze sonde ook de planetoïde Vesta. New Horizons vloog langs Pluto."
           },
           "pro": {
-            "q": "Waarop wijst de detectie van moleculaire waterstof (H2) in de pluimen van Enceladus door Cassini?",
+            "q": "Ceres heeft een halve grootas van ongeveer 2,77 AU; wat is zijn omlooptijd ongeveer?",
             "options": [
-              "Op waterstofbellen uit Saturnus' atmosfeer",
-              "Op kernfusie in de kern",
-              "Op chemische reacties tussen warm water en gesteente, mogelijk hydrothermale activiteit",
-              "Op verdamping van vers inslagijs"
+              "4,6 jaar",
+              "12,8 jaar",
+              "2,8 jaar",
+              "7,7 jaar"
+            ],
+            "correct": 0,
+            "explain": "Met T² = a³ is T = 2,77^1,5 ≈ 4,6 jaar. Dit geldt voor elk lichaam dat om de zon draait, ook voor een dwergplaneet."
+          }
+        },
+        {
+          "id": "2026-W51-zonnestelsel-7",
+          "beg": {
+            "q": "Wat is het belangrijkste verschil tussen een planeet en een dwergplaneet?",
+            "options": [
+              "Een planeet is groter dan 10.000 km, een dwergplaneet kleiner",
+              "Een planeet heeft altijd een maan, een dwergplaneet nooit",
+              "Een planeet heeft zijn baan leeggemaakt, een dwergplaneet niet",
+              "Een planeet is warmer dan een dwergplaneet"
             ],
             "correct": 2,
-            "explain": "H2 kan ontstaan wanneer heet water reageert met gesteente, zoals bij hydrothermale bronnen in de diepzee van de Aarde. Dat maakt de oceaan onder het ijs van Enceladus interessant voor onderzoek naar leefbaarheid."
+            "explain": "Een planeet is zo zwaar dat hij andere objecten in zijn baan heeft opgeslokt of weggeslingerd. Pluto deelt zijn omgeving met veel andere ijzige objecten, dus is hij sinds 2006 een dwergplaneet."
+          },
+          "ama": {
+            "q": "Aan welke van de volgende eisen voor een planeet voldoet Pluto volgens de IAU niet?",
+            "options": [
+              "Heeft zijn baanomgeving vrijgemaakt",
+              "Is bijna bolvormig",
+              "Draait om de zon",
+              "Is geen maan van een andere planeet"
+            ],
+            "correct": 0,
+            "explain": "Pluto draait om de zon, is rond en is geen maan, maar heeft zijn baanomgeving niet vrijgemaakt. In de Kuipergordel zijn er veel vergelijkbare objecten."
+          },
+          "pro": {
+            "q": "Welke combinatie van eigenschappen definieert een dwergplaneet volgens de IAU-resolutie van 2006?",
+            "options": [
+              "Hydrostatisch evenwicht, baan om de zon, baanomgeving vrijgemaakt, geen satelliet",
+              "Onregelmatige vorm, baan om de zon, baanomgeving niet vrijgemaakt, geen satelliet",
+              "Hydrostatisch evenwicht, baan om de zon, baanomgeving niet vrijgemaakt, mag een satelliet zijn",
+              "Hydrostatisch evenwicht, baan om de zon, baanomgeving niet vrijgemaakt, geen satelliet"
+            ],
+            "correct": 3,
+            "explain": "De IAU eist voor een dwergplaneet hydrostatisch evenwicht (vrijwel bolvormig), een baan om de zon en een niet-vrijgemaakte baanomgeving. Het object mag geen satelliet zijn."
           }
         }
       ]
     },
     "sterren": {
-      "week": "2026-W50",
+      "week": "2026-W51",
       "vragen": [
         {
-          "id": "2026-W50-sterren-1",
+          "id": "2026-W51-sterren-1",
           "beg": {
-            "q": "Welke stoffen worden in het hart van de zon samengesmolten tot helium?",
+            "q": "Wat is de belangrijkste energiebron van de zon?",
             "options": [
-              "Zuurstofatomen",
-              "Koolstofatomen",
-              "IJzeratomen",
-              "Waterstofatomen"
+              "Verbranding van gas zoals in een vuur",
+              "Kernfusie in de kern",
+              "Radioactief verval van uranium",
+              "Elektrische stroom in de zonneatmosfeer"
             ],
-            "correct": 3,
-            "explain": "In de zon smelten waterstofkernen samen tot helium. Dit proces heet kernfusie en maakt de zon tot een ster die straalt."
+            "correct": 1,
+            "explain": "In de kern smelten atoomkernen samen en daarbij komt energie vrij. Dat is geen verbranding: er is geen zuurstof en er vindt geen chemische reactie plaats."
           },
           "ama": {
-            "q": "Welke reactieketen levert in een ster als de zon het meeste van de energie?",
+            "q": "Welk proces levert de meeste energie in de kern van de zon?",
             "options": [
-              "De triple-alpha-reactie",
-              "De CNO-cyclus",
               "De proton-protonketen",
-              "Siliciumfusie"
-            ],
-            "correct": 2,
-            "explain": "In sterren met ongeveer de massa van de zon domineert de pp-keten. De CNO-cyclus wordt pas belangrijker in zwaardere sterren met hogere kerntemperaturen."
-          },
-          "pro": {
-            "q": "Welke fusieroute domineert de energieproductie in de kern van een ster van 1 M☉ en waarom?",
-            "options": [
-              "De pp-keten, omdat de CNO-cyclus bij de kerntemperatuur van ~15 miljoen K veel minder efficiënt verloopt",
-              "Siliciumfusie, omdat de kern door de druk al extreem heet is",
-              "De triple-alpha-reactie, omdat helium in de kern al ruim aanwezig is",
-              "De CNO-cyclus, omdat die altijd sneller verloopt dan de pp-keten"
+              "Zwaartekrachtscontractie",
+              "De triple-alpha-reactie",
+              "De CNO-cyclus"
             ],
             "correct": 0,
-            "explain": "De CNO-cyclus is veel temperatuurgevoeliger (ongeveer ∝ T²⁰) dan de pp-keten. Pas boven ongeveer 1,3 M☉ met hogere kerntemperatuur neemt de CNO-cyclus het over."
+            "explain": "In sterren met een massa rond die van de zon domineert de pp-keten. De CNO-cyclus wordt pas belangrijker bij zwaardere sterren met een heetere kern."
+          },
+          "pro": {
+            "q": "Welke reactieketen levert in de zon het grootste deel van het vermogen, en waarom domineert die?",
+            "options": [
+              "De triple-alpha-reactie, want die vindt plaats bij 15 miljoen K",
+              "Siliciumfusie, want die levert de meeste energie per reactie",
+              "De pp-keten, want bij de kerntemperatuur van de zon is de CNO-cyclus veel minder efficiënt",
+              "De CNO-cyclus, want die heeft een zwakke temperatuurafhankelijkheid"
+            ],
+            "correct": 2,
+            "explain": "De CNO-cyclus is zeer temperatuurgevoelig (ε ∝ T^~20) en wordt pas dominant boven ongeveer 17 miljoen K, dus bij sterren zwaarder dan zo'n 1,3 M☉. In de zon levert de pp-keten ruim 99% van de energie."
           }
         },
         {
-          "id": "2026-W50-sterren-2",
+          "id": "2026-W51-sterren-2",
           "beg": {
-            "q": "Hoe lang leeft een ster als de zon ongeveer in totaal?",
+            "q": "Wat gebeurt er in de kern van de zon met waterstof?",
             "options": [
-              "Ongeveer 10 miljoen jaar",
-              "Ongeveer 10 miljard jaar",
-              "Ongeveer 1 biljoen jaar",
-              "Ongeveer 10 duizend jaar"
+              "Het verandert in ijzer",
+              "Het wordt weggeblazen door zonnewind",
+              "Het wordt omgezet in helium en geeft energie",
+              "Het wordt koud en vloeibaar"
             ],
-            "correct": 1,
-            "explain": "Een ster met de massa van de zon brandt ongeveer 10 miljard jaar waterstof in zijn kern. De zon is nu zo'n 4,6 miljard jaar oud, dus ze zit ongeveer halverwege."
+            "correct": 2,
+            "explain": "Waterstofkernen smelten samen tot helium. Een deel van de massa wordt daarbij omgezet in energie."
           },
           "ama": {
-            "q": "Hoe verhoudt de levensduur van een ster van 10 zonsmassa's zich tot die van de zon?",
+            "q": "Waarom is een kerntemperatuur van ongeveer 15 miljoen K nodig voor fusie?",
             "options": [
-              "Veel langer, omdat hij meer brandstof heeft",
-              "Ongeveer gelijk, omdat de brandstof evenredig meegroeit",
-              "Hij leeft eeuwig omdat de fusie nooit stopt",
-              "Veel korter, omdat hij zijn brandstof veel sneller verbruikt"
+              "Om de elektrische afstoting tussen protonen te overwinnen",
+              "Omdat fusie alleen bij hoge dichtheid en lage temperatuur werkt",
+              "Zodat waterstof vloeibaar blijft",
+              "Om heliumkernen uit elkaar te laten vallen"
+            ],
+            "correct": 0,
+            "explain": "Protonen zijn positief geladen en stoten elkaar af. Alleen bij zeer hoge temperatuur komen ze dicht genoeg bij elkaar om samen te smelten, mede dankzij quantumtunneling."
+          },
+          "pro": {
+            "q": "Welk natuurkundig verschijnsel maakt fusie in de zon mogelijk, ondanks dat de thermische energie veel lager is dan de coulombbarrière?",
+            "options": [
+              "Het Pauli-uitsluitingsprincipe",
+              "Hawkingstraling",
+              "Compton-verstrooiing",
+              "Quantumtunneling door de coulombbarrière"
             ],
             "correct": 3,
-            "explain": "Zware sterren hebben meer brandstof, maar hun lichtkracht stijgt veel sterker dan hun massa. Daardoor leven ze maar enkele tot tientallen miljoenen jaren."
-          },
-          "pro": {
-            "q": "Welke benadering verklaart waarom de hoofdreeksduur van sterren afneemt met toenemende massa?",
-            "options": [
-              "L ∝ M^3,5 en t ∝ M/L, dus t ∝ M^-2,5",
-              "L ∝ M en t ∝ M/L, dus t is constant",
-              "L ∝ M² en t ∝ L/M, dus t ∝ M",
-              "L ∝ M^-3,5 en t ∝ M·L, dus t ∝ M^-2,5"
-            ],
-            "correct": 0,
-            "explain": "De massa-lichtkrachtrelatie geeft voor hoofdreeksterren ruwweg L ∝ M^3,5. De levensduur is brandstofvoorraad gedeeld door verbruik, t ∝ M/L ∝ M^-2,5."
+            "explain": "De typische thermische energie (kT ≈ 1 keV) is veel kleiner dan de coulombbarrière (ordegrootte MeV). Door tunneling is er toch een kleine kans op fusie, en door het enorme aantal deeltjes gebeurt het voortdurend."
           }
         },
         {
-          "id": "2026-W50-sterren-3",
+          "id": "2026-W51-sterren-3",
           "beg": {
-            "q": "Wat laat een HR-diagram van sterren zien?",
+            "q": "Welke kleur heeft een hete ster vergeleken met een koele ster?",
             "options": [
-              "Hoe helder sterren zijn tegenover hun temperatuur of kleur",
-              "Hoe ver sterren van elkaar staan",
-              "Hoe snel sterren door de ruimte bewegen",
-              "Waar sterren aan de hemel staan"
-            ],
-            "correct": 0,
-            "explain": "Het HR-diagram zet de lichtkracht van sterren uit tegen hun temperatuur of kleur. Zo vallen sterren in groepen uiteen, zoals de hoofdreeks, reuzen en witte dwergen."
-          },
-          "ama": {
-            "q": "Op welke plek in het HR-diagram staan rode reuzen?",
-            "options": [
-              "Linksonder: heet en weinig lichtkrachtig",
-              "Rechtsonder: koel en weinig lichtkrachtig",
-              "Linksboven: heet en zeer lichtkrachtig",
-              "Rechtsboven: koel en zeer lichtkrachtig"
+              "Alle sterren hebben dezelfde kleur",
+              "Hete sterren zijn groen, koele sterren zijn geel",
+              "Hete sterren zijn rood, koele sterren zijn blauw",
+              "Hete sterren zijn blauwwit, koele sterren zijn roodachtig"
             ],
             "correct": 3,
-            "explain": "Rode reuzen hebben een koel oppervlak (rood) maar een enorm oppervlak, dus stralen ze veel licht uit. Daarom staan ze rechtsboven."
+            "explain": "De kleur van een ster hangt af van zijn oppervlaktetemperatuur. Onze zon, met ongeveer 5.800 K, is geel-wit."
           },
-          "pro": {
-            "q": "Waarom staan rode reuzen bij een lage Teff toch hoog in het HR-diagram?",
+          "ama": {
+            "q": "Welke twee grootheden staan op de assen van een HR-diagram?",
             "options": [
-              "Omdat hun kern fuseert via de pp-keten bij hogere temperatuur",
-              "Omdat hun spectrum vooral ultraviolet is",
-              "Omdat L = 4πR²σT⁴ en hun straal zeer groot is",
-              "Omdat hun massa kleiner is dan die van de zon"
-            ],
-            "correct": 2,
-            "explain": "Volgens de wet van Stefan-Boltzmann is L = 4πR²σT⁴. Een enorme straal compenseert de lage oppervlaktetemperatuur ruimschoots."
-          }
-        },
-        {
-          "id": "2026-W50-sterren-4",
-          "beg": {
-            "q": "Hoe groot is een neutronenster ongeveer?",
-            "options": [
-              "Ongeveer 20 kilometer breed",
-              "Ongeveer zo groot als de aarde",
-              "Ongeveer zo groot als de zon",
-              "Ongeveer zo groot als een voetbal"
+              "Lichtkracht en oppervlaktetemperatuur (of spectraalklasse)",
+              "Diameter en aantal planeten",
+              "Massa en leeftijd",
+              "Afstand en snelheid"
             ],
             "correct": 0,
-            "explain": "Een neutronenster is slechts zo'n 20 km breed, maar bevat meer massa dan de zon. Een theelepel ervan zou miljarden tonnen wegen."
-          },
-          "ama": {
-            "q": "Wat blijft er meestal over na een supernova van een ster van ongeveer 15 zonsmassa's?",
-            "options": [
-              "Een rode reus",
-              "Een neutronenster",
-              "Een witte dwerg",
-              "Een nieuwe hoofdreeksster"
-            ],
-            "correct": 1,
-            "explain": "Bij ongeveer 8 tot 20 zonsmassa's blijft na een kerninstorting meestal een neutronenster over. Voor veel zwaardere sterren is een zwart gat het eindresultaat."
+            "explain": "Het HR-diagram zet lichtkracht uit tegen temperatuur of spectraalklasse. Opvallend is dat de temperatuuras van heet naar koel loopt, van links naar rechts."
           },
           "pro": {
-            "q": "Wat is de orde van grootte van de dichtheid in een neutronenster?",
+            "q": "Wat bepaalt in eerste instantie de positie van een ster op de hoofdreeks?",
             "options": [
-              "Ongeveer 10⁹ kg/m³",
-              "Ongeveer 10³⁰ kg/m³",
-              "Ruim 10¹⁷ kg/m³",
-              "Ongeveer 10³ kg/m³"
+              "Zijn leeftijd",
+              "Zijn afstand tot de aarde",
+              "Zijn massa",
+              "Zijn rotatiesnelheid"
             ],
             "correct": 2,
-            "explain": "Dit is vergelijkbaar met de dichtheid van een atoomkern. Een neutronenster is in feite één reusachtige kern van neutronen."
+            "explain": "Voor sterren op de hoofdreeks is de massa de belangrijkste parameter. Daarbij geldt bij benadering L ∝ M^3,5, dus zwaardere sterren zijn veel helderder en heter."
           }
         },
         {
-          "id": "2026-W50-sterren-5",
+          "id": "2026-W51-sterren-4",
           "beg": {
-            "q": "Wat ontstaat er vaak als een heel zware ster explodeert en zijn restant extreem zwaar blijft?",
+            "q": "Waaruit bestaat een neutronenster grotendeels?",
             "options": [
-              "Een komeet",
-              "Een planeet",
-              "Een zwart gat",
-              "Een gaswolk die weer een ster wordt"
+              "Uit vloeibaar water",
+              "Uit ijzeren bollen",
+              "Uit neutronen",
+              "Uit waterstofgas"
             ],
             "correct": 2,
-            "explain": "Als de restkern te zwaar is, kan niets de ineenstorting meer stoppen. Zo ontstaat een zwart gat, waar zelfs licht niet uit kan ontsnappen."
+            "explain": "Bij de ineenstorting worden protonen en elektronen samengeperst tot neutronen. Zo'n ster is daardoor ongelooflijk compact."
           },
           "ama": {
-            "q": "Hoe heet de grens rond een zwart gat waarbinnen niets meer kan ontsnappen?",
+            "q": "Wat houdt een neutronenster in evenwicht tegen zijn eigen zwaartekracht?",
             "options": [
-              "Waarnemingshorizon (event horizon)",
+              "Magnetische druk van de zon",
+              "Warmtedruk van waterstofgas",
+              "Neutronendegeneratiedruk",
+              "Stralingsdruk van fusie"
+            ],
+            "correct": 2,
+            "explain": "Neutronen zijn fermionen en kunnen niet allemaal dezelfde toestand innemen. Dat levert de degeneratiedruk die de ster ondersteunt."
+          },
+          "pro": {
+            "q": "Wat is de naam voor de bovengrens van de massa van een neutronenster, boven welke instorting tot een zwart gat volgt?",
+            "options": [
+              "De Chandrasekhar-limiet",
+              "De Tolman–Oppenheimer–Volkoff-limiet",
+              "De Roche-limiet",
+              "De Schwarzschild-limiet"
+            ],
+            "correct": 1,
+            "explain": "De TOV-limiet ligt rond 2 tot 2,5 zonsmassa's; de exacte waarde hangt af van de toestandsvergelijking. De Chandrasekhar-limiet (~1,4 M☉) geldt voor witte dwergen."
+          }
+        },
+        {
+          "id": "2026-W51-sterren-5",
+          "beg": {
+            "q": "Wat is er zo bijzonder aan een zwart gat?",
+            "options": [
+              "Het is een heel kleine, koude planeet",
+              "Zelfs licht kan er niet uit ontsnappen",
+              "Het is een ster die geen zwaartekracht heeft",
+              "Het bestaat uit zwarte verf"
+            ],
+            "correct": 1,
+            "explain": "De zwaartekracht is zo sterk dat niets kan ontsnappen, ook licht niet. Daarom zie je een zwart gat niet zelf, maar wel de effecten op zijn omgeving."
+          },
+          "ama": {
+            "q": "Hoe wordt de grens genoemd waarbinnen niets meer uit een zwart gat kan ontsnappen?",
+            "options": [
+              "Gebeurtenishorizon",
+              "Heliopauze",
               "Fotosfeer",
-              "Roche-grens",
-              "Heliopauze"
+              "Corona"
             ],
             "correct": 0,
-            "explain": "Binnen de waarnemingshorizon is de ontsnappingssnelheid groter dan de lichtsnelheid. Daardoor bereikt geen enkele informatie ons van binnenuit."
+            "explain": "De gebeurtenishorizon is het punt waarvan zelfs licht niet meer kan terugkeren. De straal ervan hangt af van de massa van het zwarte gat."
           },
           "pro": {
-            "q": "Hoe verhoudt de straal van de waarnemingshorizon van een niet-roterend zwart gat zich tot zijn massa?",
+            "q": "Wat is de Schwarzschildstraal van een niet-roterend zwart gat met massa M?",
             "options": [
-              "Rs = 2GM/c², dus lineair evenredig met de massa",
-              "Rs = 2GM²/c, dus evenredig met de wortel van de massa",
-              "Rs = 2GM/c², dus omgekeerd evenredig met de massa",
-              "Rs = GM/c², dus evenredig met de massa in het kwadraat"
+              "R = GM/c²",
+              "R = GM²/c²",
+              "R = 2GM/c",
+              "R = 2GM/c²"
             ],
-            "correct": 0,
-            "explain": "De Schwarzschildstraal is Rs = 2GM/c². Een verdubbeling van de massa verdubbelt dus de straal van de horizon."
+            "correct": 3,
+            "explain": "R_s = 2GM/c² volgt uit de algemene relativiteitstheorie en geeft de straal van de gebeurtenishorizon. Voor een zonsmassa is dat ongeveer 3 km."
           }
         },
         {
-          "id": "2026-W50-sterren-6",
+          "id": "2026-W51-sterren-6",
           "beg": {
-            "q": "Wat gebeurt er met de zon als zijn brandstof over ongeveer vijf miljard jaar bijna op is?",
+            "q": "Wat is een witte dwerg?",
             "options": [
-              "Hij wordt een neutronenster",
-              "Hij zwelt op tot een grote rode ster",
-              "Hij explodeert als supernova",
-              "Hij verandert meteen in een zwart gat"
+              "Het uitgedoofde restant van een ster zoals de zon",
+              "Een jonge ster die net is gevormd",
+              "Een kleine planeet in ons zonnestelsel",
+              "Een zwart gat in wording"
             ],
-            "correct": 1,
-            "explain": "De zon is te licht voor een supernova. Hij wordt een rode reus en stoot later zijn buitenlagen af, waarna een witte dwerg overblijft."
+            "correct": 0,
+            "explain": "Sterren zoals de zon stoten aan het einde hun buitenlagen af en laten een hete, compacte kern achter. Die koelt over miljarden jaren langzaam af."
           },
           "ama": {
-            "q": "Welk eindstadium heeft de zon uiteindelijk?",
+            "q": "Wat is de bovengrens van de massa van een witte dwerg?",
             "options": [
-              "Een zwart gat",
-              "Een supernovarestant zonder kern",
-              "Een neutronenster",
-              "Een witte dwerg"
+              "Ongeveer 0,1 zonsmassa",
+              "Ongeveer 10 zonsmassa",
+              "Er is geen bovengrens",
+              "Ongeveer 1,4 zonsmassa"
             ],
             "correct": 3,
-            "explain": "De zon heeft te weinig massa om koolstof te fuseren of in te storten tot een neutronenster. Zijn kern blijft over als witte dwerg."
+            "explain": "Dit is de Chandrasekhar-limiet. Een witte dwerg die deze massa overschrijdt, kan niet meer door elektronendegeneratiedruk worden gedragen."
           },
           "pro": {
-            "q": "Wat is de grens waarboven een witte dwerg niet meer door elektronendegeneratiedruk gesteund wordt?",
+            "q": "Welk type supernova ontstaat doordat een witte dwerg de Chandrasekhar-massa nadert via massaoverdracht?",
             "options": [
-              "De Roche-limiet van ongeveer 3 M☉",
-              "De Jeans-massa van ongeveer 0,1 M☉",
-              "De Eddington-limiet van ongeveer 10 M☉",
-              "De Chandrasekhar-limiet van ongeveer 1,4 M☉"
+              "Type Ia",
+              "Type Ib",
+              "Type IIn",
+              "Type II"
             ],
-            "correct": 3,
-            "explain": "Boven ongeveer 1,4 zonsmassa kan elektronendegeneratiedruk de zwaartekracht niet meer weerstaan. Dat leidt tot instorting of, bij massa-overdracht in een dubbelstersysteem, tot een type Ia-supernova."
+            "correct": 0,
+            "explain": "Type Ia-supernovae ontstaan door thermonucleaire ontsteking van koolstof in een witte dwerg. Door hun vrijwel uniforme helderheid worden ze als standaardkaarsen gebruikt."
           }
         }
       ]
     },
     "sterrenstelsels": {
-      "week": "2026-W50",
+      "week": "2026-W51",
       "vragen": [
         {
-          "id": "2026-W50-sterrenstelsels-1",
+          "id": "2026-W51-sterrenstelsels-1",
           "beg": {
-            "q": "Wat merkten astronomen op aan de snelheid waarmee de buitenste sterren in een sterrenstelsel rondgaan?",
+            "q": "Waar in de Melkweg bevindt ons zonnestelsel zich ongeveer?",
             "options": [
-              "Ze bewegen veel langzamer dan de binnenste sterren",
-              "Ze staan stil ten opzichte van het centrum",
-              "Ze bewegen veel sneller dan de binnenste sterren",
-              "Ze bewegen ongeveer even snel als de binnenste sterren"
-            ],
-            "correct": 3,
-            "explain": "De buitenste sterren gaan ongeveer even snel als de binnenste, terwijl je langzamere beweging zou verwachten. Dat wijst op extra, onzichtbare massa: donkere materie."
-          },
-          "ama": {
-            "q": "Hoe verloopt de rotatiesnelheid v(r) in de buitendelen van spiraalstelsels volgens de waarnemingen van Vera Rubin?",
-            "options": [
-              "Toenemend evenredig met r²",
-              "Afnemend als 1/√r",
-              "Ongeveer constant tot grote afstand",
-              "Plotseling nul buiten de schijf"
+              "Precies in het centrum van de Melkweg",
+              "Ver buiten de Melkweg, in de lege ruimte",
+              "Ongeveer halverwege tussen het centrum en de rand, in de schijf",
+              "Aan de uiterste rand, helemaal buiten de schijf"
             ],
             "correct": 2,
-            "explain": "Rubin vond vlakke rotatiecurven. Zonder donkere materie zou de snelheid buiten de schijf afnemen als 1/√r, dus de vlakke curve wijst op een uitgestrekte halo."
+            "explain": "Onze Zon ligt in de platte schijf, ongeveer halverwege het centrum en de rand. Van binnenuit zien we de schijf als de band van de Melkweg aan de hemel."
           },
-          "pro": {
-            "q": "Welke afhankelijkheid van v(r) voorspelt de Kepler-wet voor een testmassa ver buiten de zichtbare massaverdeling, en wat wordt waargenomen?",
+          "ama": {
+            "q": "Op welke afstand van het centrum van de Melkweg staat de Zon ongeveer?",
             "options": [
-              "v ∝ r voorspeld, v ≈ constant waargenomen",
-              "v ≈ constant voorspeld, v ∝ r^(-1/2) waargenomen",
-              "v ∝ r^(-1/2) voorspeld, v ∝ r waargenomen",
-              "v ∝ r^(-1/2) voorspeld, v ≈ constant waargenomen"
+              "Circa 260.000 lichtjaar",
+              "Circa 2,6 miljoen lichtjaar",
+              "Circa 2.600 lichtjaar",
+              "Circa 26.000 lichtjaar"
             ],
             "correct": 3,
-            "explain": "Uit v² = GM/r volgt v ∝ r^(-1/2) bij constante ingesloten massa. Een vlakke curve vereist M(<r) ∝ r, zoals een isotherme halo met ρ ∝ r⁻²."
+            "explain": "De Zon staat op circa 26.000 lichtjaar van het centrum, bij een schijfdiameter van ~105.000 lj. Dat is dus ruwweg halverwege het centrum en de rand."
+          },
+          "pro": {
+            "q": "In welk structuurelement van de Melkweg bevindt de Zon zich, op ~8 kpc van het galactisch centrum?",
+            "options": [
+              "In de centrale balk van de Melkweg",
+              "In de sferische stellaire halo buiten de schijf",
+              "In de Orion-spoor (Orion Spur), tussen de Perseus- en Sagittarius-arm",
+              "In de Norma-arm bij het uiteinde van de balk"
+            ],
+            "correct": 2,
+            "explain": "De Zon ligt in de Orion-spoor, een kleinere structuur tussen twee grote spiraalarmen. De balk reikt slechts tot enkele kpc van het centrum."
           }
         },
         {
-          "id": "2026-W50-sterrenstelsels-2",
+          "id": "2026-W51-sterrenstelsels-2",
           "beg": {
-            "q": "Waarom noemen we donkere materie 'donker'?",
+            "q": "Wat bevindt zich volgens astronomen in het hart van onze Melkweg?",
             "options": [
-              "Het is zwart geverfd door stof",
-              "Het straalt geen licht uit",
-              "Het slokt alle sterren op",
-              "Het bevindt zich alleen in de nacht"
-            ],
-            "correct": 1,
-            "explain": "Donkere materie zenden we niet waar als licht, maar we merken haar zwaartekracht. Daardoor weten we dat ze er is."
-          },
-          "ama": {
-            "q": "Welke waarneming bevestigt het bestaan van donkere materie onafhankelijk van rotatiesnelheden?",
-            "options": [
-              "De kleur van rode reuzen",
-              "Het aantal meteorieten",
-              "De helderheid van de Maan",
-              "Gravitationele lensing"
-            ],
-            "correct": 3,
-            "explain": "Massa buigt licht af, en bij lensing blijkt er meer massa te zijn dan de zichtbare materie verklaart. Dit is een onafhankelijke methode naast rotatiecurven."
-          },
-          "pro": {
-            "q": "Wat toont de Bullet Cluster (1E 0657-558) aan over de massaverdeling na de botsing?",
-            "options": [
-              "Het röntgengas en het lensingmassacentrum vallen samen",
-              "Het lensingmassacentrum ligt gescheiden van het röntgenemitterende gas",
-              "Alle massa zit in de sterren van de clusters",
-              "Er is geen lensingsignaal te meten"
-            ],
-            "correct": 1,
-            "explain": "Het hete gas (het grootste deel van de baryonen) werd afgeremd door de botsing, terwijl de donkere materie er botsingsvrij doorheen ging. Die scheiding is lastig te verklaren met aangepaste zwaartekracht zoals MOND."
-          }
-        },
-        {
-          "id": "2026-W50-sterrenstelsels-3",
-          "beg": {
-            "q": "Ongeveer hoeveel sterren bevat de Melkweg?",
-            "options": [
-              "Enkele duizenden",
-              "Precies tien miljard",
-              "Ongeveer een miljoen",
-              "Honderden miljarden"
-            ],
-            "correct": 3,
-            "explain": "De Melkweg bevat zo'n 200 tot 400 miljard sterren. Het exacte aantal is niet bekend, omdat we niet alle zwakke sterren kunnen tellen."
-          },
-          "ama": {
-            "q": "Wat is de ongeveer diameter van de Melkwegschijf?",
-            "options": [
-              "10 miljoen lichtjaar",
-              "25 lichtjaar",
-              "105.000 lichtjaar",
-              "1.000 lichtjaar"
-            ],
-            "correct": 2,
-            "explain": "De schijf van de Melkweg meet ongeveer 105.000 lichtjaar in doorsnede. De schijf is slechts enkele duizenden lichtjaren dik."
-          },
-          "pro": {
-            "q": "Waarom is het precieze aantal sterren in de Melkweg slechts met grote onzekerheid bekend?",
-            "options": [
-              "Alleen sterren in de halo bestaan echt",
-              "Stof en zwakke sterren maken tellen moeilijk, dus de massa wordt gebruikt om het aantal af te leiden",
-              "Sterren veranderen voortdurend van aantal door botsingen",
-              "De Melkweg is te klein om te meten"
-            ],
-            "correct": 1,
-            "explain": "Het aantal wordt afgeleid uit de totale stellaire massa en aannames over de massaverdeling van sterren. Interstellair stof en zwakke rode dwergen maken directe telling onmogelijk."
-          }
-        },
-        {
-          "id": "2026-W50-sterrenstelsels-4",
-          "beg": {
-            "q": "Welke vormen hebben sterrenstelsels?",
-            "options": [
-              "Alleen kubusvormig",
-              "Alleen ringvormig",
-              "Alleen vierkant",
-              "Spiraalvormig, elliptisch en onregelmatig"
-            ],
-            "correct": 3,
-            "explain": "De drie hoofdtypen zijn spiraal-, elliptische en onregelmatige stelsels. Dit indelingsysteem staat bekend als de Hubble-reeks."
-          },
-          "ama": {
-            "q": "Welk type stelsel bevat doorgaans weinig gas en vooral oude, roodachtige sterren?",
-            "options": [
-              "Onregelmatig stelsel",
-              "Spiraalstelsel",
-              "Elliptisch stelsel",
-              "Quasar"
-            ],
-            "correct": 2,
-            "explain": "Elliptische stelsels hebben weinig gas en dus nauwelijks nieuwe stervorming. Hun sterren zijn daardoor overwegend oud en roodachtig."
-          },
-          "pro": {
-            "q": "Wat is de Hubble-reeks (tuning fork) in de indeling van stelsels?",
-            "options": [
-              "Een morfologisch classificatieschema van E-types via S0 naar spiralen Sa–Sc en balkspiralen SBa–SBc",
-              "Een indeling naar massa van de centrale zwarte gaten",
-              "Een lijst van stelsels in de Lokale Groep",
-              "Een indeling op basis van rode verschuiving"
+              "Een enorm zwart gat",
+              "Een gigantische gaswolk zonder sterren",
+              "Een tweede Zon",
+              "Een leeg gebied zonder enige massa"
             ],
             "correct": 0,
-            "explain": "Hubble ordende stelsels op uiterlijk, van E0 tot E7, via S0, naar spiralen met en zonder balk. Het is geen evolutiereeks, ondanks de oude benamingen 'vroeg' en 'laat' type."
-          }
-        },
-        {
-          "id": "2026-W50-sterrenstelsels-5",
-          "beg": {
-            "q": "Wat gebeurt er met de sterren zelf wanneer twee sterrenstelsels botsen?",
-            "options": [
-              "Ze botsen zelden direct met elkaar",
-              "Ze verdampen onmiddellijk",
-              "Ze botsen allemaal frontaal",
-              "Ze veranderen in planeten"
-            ],
-            "correct": 0,
-            "explain": "De afstanden tussen sterren zijn enorm groot ten opzichte van hun formaat. Daardoor passeren ze elkaar meestal, maar de banen veranderen door zwaartekracht."
+            "explain": "In het centrum zit een superzwaar zwart gat, Sagittarius A*. Sterren cirkelen er met hoge snelheid omheen, wat de aanwezigheid ervan verraadt."
           },
           "ama": {
-            "q": "Wat is een typisch gevolg van een botsing tussen twee gasrijke stelsels?",
+            "q": "Hoeveel zonsmassa's heeft het superzware zwarte gat Sagittarius A* in het centrum van de Melkweg ongeveer?",
             "options": [
-              "Het ontstaan van een nieuw heelal",
-              "Een golf van nieuwe stervorming",
-              "Het stoppen van alle zwaartekracht",
-              "Het verdwijnen van alle gas zonder effect"
-            ],
-            "correct": 1,
-            "explain": "Gaswolken in beide stelsels worden samengedrukt, wat intensieve stervorming (starburst) uitlokt. Een bekend voorbeeld zijn de Antennestelsels."
-          },
-          "pro": {
-            "q": "Waarom is dynamische wrijving belangrijk bij stelselfusies?",
-            "options": [
-              "Ze zorgt dat stelsels van elkaar wegschieten",
-              "Ze zet donkere materie om in gas",
-              "Ze voorkomt dat sterren verzwakken",
-              "Ze remt de stelsels af door interactie met de donkere-materiehalo's, zodat ze uiteindelijk samensmelten"
-            ],
-            "correct": 3,
-            "explain": "Een bewegend stelsel trekt een wake van massa achter zich aan die het afremt (Chandrasekhar-wrijving). Zo verliest het baanenergie en vallen de stelsels uiteindelijk samen."
-          }
-        },
-        {
-          "id": "2026-W50-sterrenstelsels-6",
-          "beg": {
-            "q": "Welk deel van het heelal is volgens de site donkere materie?",
-            "options": [
-              "Ongeveer 2%",
-              "Ongeveer 0,1%",
-              "Ongeveer 27%",
-              "Ongeveer 95%"
+              "Ongeveer 4 miljard",
+              "Ongeveer 4 biljoen",
+              "Ongeveer 4 miljoen",
+              "Ongeveer 4 duizend"
             ],
             "correct": 2,
-            "explain": "Donkere materie is ongeveer 27% van de energie-inhoud van het heelal. Gewone materie is slechts zo'n 5%."
-          },
-          "ama": {
-            "q": "Wat zijn WIMPs?",
-            "options": [
-              "Een type zeer zware sterren",
-              "Een soort zwarte gaten in kernen",
-              "Radiogolven uit pulsars",
-              "Hypothetische zwak wisselwerkende deeltjes, kandidaten voor donkere materie"
-            ],
-            "correct": 3,
-            "explain": "WIMP staat voor Weakly Interacting Massive Particle. Ze zijn nog nooit direct aangetoond."
+            "explain": "Sgr A* heeft ongeveer 4 miljoen zonsmassa's. Dat is groot, maar weinig vergeleken met de gigantische zwarte gaten in de kernen van sommige elliptische stelsels, die miljarden zonsmassa's wegen."
           },
           "pro": {
-            "q": "Wat is de huidige stand van directe detectie van WIMPs met experimenten als LUX-ZEPLIN en XENONnT?",
+            "q": "Hoe is de massa van Sgr A* nauwkeurig bepaald?",
             "options": [
-              "Nog geen detectie, alleen bovengrenzen op de werkzame doorsnede",
-              "Experimenten zijn gestopt omdat WIMPs bewezen niet bestaan",
-              "Detectie alleen bij warme temperaturen",
-              "Bevestigde detectie met σ_SI ≈ 10⁻⁴⁰ cm²"
+              "Uit de rotatiecurve van de gasschijf van de Melkweg op 20 kpc",
+              "Uit de röntgenhelderheid van Sgr A* via de Eddington-limiet",
+              "Uit de Kepler-banen van sterren zoals S2 rond de radiobron",
+              "Uit de totale lichtkracht van de centrale sterrenhoop"
+            ],
+            "correct": 2,
+            "explain": "Door de banen van sterren als S2 (omlooptijd ruim 16 jaar) te volgen, geeft de derde wet van Kepler direct de centrale massa. De Eddington-limiet geeft alleen een ondergrens en de overige methoden zijn niet nauwkeurig genoeg."
+          }
+        },
+        {
+          "id": "2026-W51-sterrenstelsels-3",
+          "beg": {
+            "q": "Welk type sterrenstelsel bestaat vooral uit oude sterren en heeft bijna geen gas om nieuwe sterren te vormen?",
+            "options": [
+              "Een spiraalstelsel",
+              "Een balkspiraalstelsel",
+              "Een onregelmatig stelsel",
+              "Een elliptisch stelsel"
+            ],
+            "correct": 3,
+            "explain": "Elliptische stelsels zijn ovale of ronde bollen van vooral oude, roodachtige sterren. Hun gas is grotendeels op of weggeblazen, dus nieuwe sterren ontstaan er nauwelijks."
+          },
+          "ama": {
+            "q": "Welk type uit de Hubble-classificatie bestaat overwegend uit oude, rode sterren met weinig gas en stof?",
+            "options": [
+              "E (elliptisch)",
+              "SBb (balkspiraal)",
+              "Sc (spiraal met open armen)",
+              "Irr (onregelmatig)"
             ],
             "correct": 0,
-            "explain": "Beide experimenten hebben tot nu toe geen signaal gezien en stellen alleen steeds strengere bovengrenzen. Dat sluit WIMPs niet uit, maar beperkt het parameterbereik."
+            "explain": "Elliptische stelsels (E0–E7) hebben weinig koud gas en vrijwel geen actieve stervorming. Spiralen en onregelmatige stelsels bevatten veel gas en jonge, blauwe sterren."
+          },
+          "pro": {
+            "q": "Waar liggen massieve elliptische stelsels doorgaans in het kleur-magnitudediagram van stelsels?",
+            "options": [
+              "Op de blauwe wolk (blue cloud) van stervormende stelsels",
+              "Op de rode reeks (red sequence)",
+              "Op de Tully-Fisher-relatie",
+              "Op de hoofdreeks van stervormende stelsels"
+            ],
+            "correct": 1,
+            "explain": "Early-type stelsels vormen een smalle rode reeks door hun oude sterren en uitgedoofde stervorming. De blauwe wolk en de stervormende hoofdreeks zijn juist de plek van schijfstelsels met actieve stervorming."
+          }
+        },
+        {
+          "id": "2026-W51-sterrenstelsels-4",
+          "beg": {
+            "q": "Hoe weten astronomen dat het Andromedastelsel naar ons toe beweegt?",
+            "options": [
+              "Het stelsel wordt elk jaar zichtbaar groter aan de hemel",
+              "Het stelsel verandert steeds van kleur van rood naar geel",
+              "We horen radiogeluid dat sterker wordt",
+              "Het licht ervan is iets blauwer dan verwacht"
+            ],
+            "correct": 3,
+            "explain": "Als een lichtbron naar ons toe beweegt, schuift het licht iets op naar blauw. Dat heet blauwverschuiving. Andromeda botst over ongeveer 4,5 miljard jaar met de Melkweg."
+          },
+          "ama": {
+            "q": "Welke waarneming laat zien dat Andromeda op de Melkweg afkomt?",
+            "options": [
+              "Een rodeverschuiving in het spectrum van Andromeda",
+              "Een afnemende helderheid van Andromeda over de jaren",
+              "Een steeds grotere diameter van de Melkweg",
+              "Een blauwverschuiving in het spectrum van Andromeda"
+            ],
+            "correct": 3,
+            "explain": "Andromeda, op ~2,5 miljoen lichtjaar, vertoont een blauwverschuiving door de Dopplerverschuiving: het nadert ons. De meeste andere stelsels laten juist een rodeverschuiving zien door de uitdijing van het heelal."
+          },
+          "pro": {
+            "q": "Andromeda heeft een heliocentrische radiale snelheid van ongeveer −300 km/s. Welke relatieve golflengteverschuiving Δλ/λ hoort daarbij ongeveer?",
+            "options": [
+              "−1×10⁻³",
+              "−1×10⁻⁶",
+              "−3×10⁻¹",
+              "+1×10⁻³"
+            ],
+            "correct": 0,
+            "explain": "Voor niet-relativistische snelheden geldt Δλ/λ ≈ v/c = −3×10⁵ m/s / 3×10⁸ m/s = −10⁻³. Het teken is negatief omdat de golflengte korter wordt: een blauwverschuiving."
+          }
+        },
+        {
+          "id": "2026-W51-sterrenstelsels-5",
+          "beg": {
+            "q": "Hoe kunnen astronomen aantonen dat er onzichtbare donkere materie is in een sterrenstelsel?",
+            "options": [
+              "Door te zien hoe de zwaartekracht ervan het licht van verre objecten buigt",
+              "Door het geluid ervan op te vangen met radiotelescopen",
+              "Door de warmte ervan te voelen met een thermometer",
+              "Door de donkere materie direct te fotograferen met een gewone telescoop"
+            ],
+            "correct": 0,
+            "explain": "Massa buigt licht af, ook als die massa onzichtbaar is. Zo ontstaan vervormde beelden van verre stelsels, die verraden dat er meer massa is dan we zien."
+          },
+          "ama": {
+            "q": "Welk effect gebruiken astronomen, naast rotatiesnelheden, om donkere materie onafhankelijk aan te tonen?",
+            "options": [
+              "Gravitationele lensing",
+              "De parallax van nabije sterren",
+              "Het Dopplereffect van pulsars",
+              "De Cepheïden-periode-lichtkrachtrelatie"
+            ],
+            "correct": 0,
+            "explain": "Bij gravitationele lensing buigt de totale massa van een cluster of stelsel het licht van achtergrondobjecten. De gemeten massa blijkt veel groter dan de zichtbare massa, wat wijst op donkere materie."
+          },
+          "pro": {
+            "q": "Wat is volgens de algemene relativiteitstheorie de afbuighoek van licht langs een puntmassa M bij impactparameter b?",
+            "options": [
+              "α = GM/(c²b)",
+              "α = 4GM/(c²b)",
+              "α = 4GM/(c b²)",
+              "α = 2GM/(c²b)"
+            ],
+            "correct": 1,
+            "explain": "De ART geeft α = 4GM/(c²b), tweemaal de Newtoniaanse waarde. Dit is de basis van weak en strong lensing, waarmee massaverdelingen inclusief donkere materie in kaart worden gebracht."
+          }
+        },
+        {
+          "id": "2026-W51-sterrenstelsels-6",
+          "beg": {
+            "q": "Wat gebeurde er met de donkere materie toen in de Bullet Cluster twee clusters van stelsels door elkaar heen gingen?",
+            "options": [
+              "De donkere materie verdween helemaal",
+              "De donkere materie vloog grotendeels door, terwijl het gas achterbleef",
+              "De donkere materie veranderde in sterren",
+              "De donkere materie bleef bij het hete gas achter"
+            ],
+            "correct": 1,
+            "explain": "Het hete gas botste en remde af, maar donkere materie reageert nauwelijks op zichzelf of op gas en ging bijna ongehinderd door. Daardoor liggen massa en gas op verschillende plekken."
+          },
+          "ama": {
+            "q": "Wat laat de Bullet Cluster (1E 0657-558) zien over de plaats van de meeste massa?",
+            "options": [
+              "De meeste massa ligt bij de sterren van de nabije Melkweg",
+              "Er is nergens meer massa dan het zichtbare gas",
+              "De meeste massa ligt buiten het gas, op plekken waar lensing sterke zwaartekracht aantoont",
+              "De meeste massa ligt in het hete röntgengas in het midden"
+            ],
+            "correct": 2,
+            "explain": "Lensing toont dat de massa zich bevindt bij de galactische componenten, gescheiden van het röntgengas. Dat gas is het grootste deel van de gewone (baryonische) materie. Dit bewijst dat er veel niet-lichtgevende massa is."
+          },
+          "pro": {
+            "q": "Waarom raken gas en donkere materie in de Bullet Cluster gescheiden?",
+            "options": [
+              "Gas ondervindt ram pressure en schokken, terwijl donkere materie vrijwel botsingsloos is",
+              "Donkere materie heeft een hogere temperatuur dan het gas",
+              "Donkere materie wordt door magnetische velden naar buiten gestuwd",
+              "Gas wordt volledig omgezet in donkere materie bij de botsing"
+            ],
+            "correct": 0,
+            "explain": "Het intraclustergas is botsend en wordt door ram pressure en schokken afgeremd, terwijl DM in goede benadering collisionless is. Deze scheiding tussen lensmassa en baryonen is moeilijk te verklaren met aangepaste zwaartekracht (MOND) alleen."
           }
         }
       ]
     },
     "kosmologie": {
-      "week": "2026-W50",
+      "week": "2026-W51",
       "vragen": [
         {
-          "id": "2026-W50-kosmologie-1",
+          "id": "2026-W51-kosmologie-1",
           "beg": {
-            "q": "Wat gebeurde er volgens de oerknaltheorie met het heelal sinds het begin?",
+            "q": "Ongeveer hoe oud is het heelal volgens de oerknaltheorie?",
             "options": [
-              "Het blijft precies even groot",
-              "Het draait als geheel rond een middelpunt",
-              "Het dijt uit en wordt steeds groter",
-              "Het krimpt langzaam in elkaar"
+              "Ongeveer 138 miljard jaar",
+              "Ongeveer 380.000 jaar",
+              "Ongeveer 13,8 miljard jaar",
+              "Ongeveer 4,6 miljard jaar"
             ],
             "correct": 2,
-            "explain": "Het heelal begon in een hete, dichte toestand en dijt sindsdien uit. Het is daarbij niet een explosie in een bestaande lege ruimte: de ruimte zelf wordt groter."
+            "explain": "Metingen van onder meer de satelliet Planck geven een leeftijd van ongeveer 13,8 miljard jaar. De aarde is met 4,6 miljard jaar veel jonger dan het heelal."
           },
           "ama": {
-            "q": "Welke waarneming van Hubble in 1929 vormde een belangrijke steun voor het uitdijende heelal?",
+            "q": "Welke leeftijd van het heelal volgt uit de Planck-metingen van 2018?",
             "options": [
-              "Alle sterrenstelsels bewegen even snel van ons weg",
-              "Alleen de dichtstbijzijnde sterren bewegen weg van ons",
-              "Sterrenstelsels bewegen alleen naar ons toe",
-              "Verre sterrenstelsels bewegen weg, en hoe verder weg ze staan, hoe sneller ze dat doen"
-            ],
-            "correct": 3,
-            "explain": "Hubble vond een verband tussen afstand en snelheid, v = H₀·d. Dit is precies wat je verwacht in een uitdijend heelal."
-          },
-          "pro": {
-            "q": "Welk verband tussen roodverschuiving z en schaalfactor a geldt voor licht dat met a_emissie is uitgezonden en nu (a = 1) wordt waargenomen?",
-            "options": [
-              "1 + z = a_emissie",
-              "1 + z = 1/a_emissie",
-              "1 + z = 1/a_emissie²",
-              "z = a_emissie²"
-            ],
-            "correct": 1,
-            "explain": "De golflengte rekt mee met de ruimte, dus λ_waargenomen/λ_emissie = 1/a_emissie = 1 + z. Bij z ≈ 1100 was het heelal dus ongeveer 1100 keer kleiner toen de CMB vrijkwam."
-          }
-        },
-        {
-          "id": "2026-W50-kosmologie-2",
-          "beg": {
-            "q": "Waaraan zie je dat verre sterrenstelsels van ons wegbewegen?",
-            "options": [
-              "Ze knipperen met vaste tussenpozen",
-              "Ze zenden alleen radiogolven uit",
-              "Hun licht is roder dan verwacht",
-              "Ze zijn altijd veel helderder dan nabije stelsels"
-            ],
-            "correct": 2,
-            "explain": "Door de uitdijing worden lichtgolven uitgerekt, waardoor het licht naar rood verschuift. Dat heet roodverschuiving."
-          },
-          "ama": {
-            "q": "Bij welke roodverschuiving ongeveer werd de kosmische achtergrondstraling uitgezonden?",
-            "options": [
-              "z ≈ 11",
-              "z ≈ 110.000",
-              "z ≈ 1100",
-              "z ≈ 0,1"
-            ],
-            "correct": 2,
-            "explain": "Rond 380.000 jaar na de oerknal werd het heelal doorzichtig, bij z ≈ 1100. Daardoor is de straling van toen, ooit ongeveer 3000 K, nu uitgerekt tot 2,7 K."
-          },
-          "pro": {
-            "q": "Hoe verhoudt de temperatuur van de CMB op roodverschuiving z zich tot de huidige temperatuur T₀?",
-            "options": [
-              "T = T₀(1 + z)²",
-              "T = T₀·z",
-              "T = T₀/(1 + z)",
-              "T = T₀(1 + z)"
-            ],
-            "correct": 3,
-            "explain": "Voor zwarte-lichaamsstraling in een uitdijend heelal schaalt de temperatuur omgekeerd met de schaalfactor. Bij z ≈ 1100 komt dat uit op ruwweg 3000 K."
-          }
-        },
-        {
-          "id": "2026-W50-kosmologie-3",
-          "beg": {
-            "q": "Waarom is de kosmische achtergrondstraling nu zo koud, ongeveer 2,7 graden boven het absolute nulpunt?",
-            "options": [
-              "De straling is door sterren opgeslokt",
-              "De straling is door de uitdijing van het heelal uitgerekt en afgekoeld",
-              "De straling is op weg gedoofd door donkere energie",
-              "Het heelal staat te ver van de zon af"
-            ],
-            "correct": 1,
-            "explain": "De straling was ooit zo heet als het oppervlak van een ster. Door de uitdijing is haar golflengte flink opgerekt, waardoor ze nu koud is en vooral als microgolven te meten valt."
-          },
-          "ama": {
-            "q": "Waarom werd het heelal ongeveer 380.000 jaar na de oerknal doorzichtig voor straling?",
-            "options": [
-              "Donkere energie nam het over van straling",
-              "Alle fotonen werden door zwarte gaten opgeslokt",
-              "Alle sterren waren inmiddels gevormd",
-              "Elektronen en protonen combineerden tot neutrale atomen"
-            ],
-            "correct": 3,
-            "explain": "Voor die tijd verstrooiden vrije elektronen steeds de fotonen. Na de recombinatie konden de fotonen vrij reizen, en die zien we nu als CMB."
-          },
-          "pro": {
-            "q": "Wat brengen de kleine temperatuurfluctuaties (ΔT/T ~ 10⁻⁵) in de CMB in kaart?",
-            "options": [
-              "Dichtheidsvariaties in het vroege heelal, de zaden van latere structuur",
-              "De rotatie van de Melkweg",
-              "Het huidige aantal sterrenstelsels in het zichtbare heelal",
-              "Metingen van storing door de aardatmosfeer"
+              "13,787 miljard jaar",
+              "4,57 miljard jaar",
+              "27,6 miljard jaar",
+              "1,38 miljard jaar"
             ],
             "correct": 0,
-            "explain": "De anisotropieën weerspiegelen primordiale dichtheidsvariaties en akoestische oscillaties in het foton-baryonplasma. Uit de pieken in het vermogensspectrum leid je parameters als Ω_b en Ω_c af."
+            "explain": "Planck 2018 geeft 13,787 ± 0,020 miljard jaar. Die nauwkeurigheid komt van de gedetailleerde analyse van de kosmische achtergrondstraling."
+          },
+          "pro": {
+            "q": "Welke waarnemingen leveren in het ΛCDM-model de leeftijd van het heelal van 13,787 ± 0,020 miljard jaar volgens Planck 2018?",
+            "options": [
+              "Het hoekvermogensspectrum van de CMB-anisotropieën, gefit met ΛCDM",
+              "De helderheid van Cepheïden in nabije stelsels",
+              "De rotatiecurves van sterrenstelsels",
+              "De metaalrijkdom van sterren in de Melkweg"
+            ],
+            "correct": 0,
+            "explain": "De leeftijd volgt uit een fit van het ΛCDM-model aan het CMB-hoekvermogensspectrum van Planck. Lokale afstandsladders geven een hogere H₀ en dus een iets jongere leeftijd."
           }
         },
         {
-          "id": "2026-W50-kosmologie-4",
+          "id": "2026-W51-kosmologie-2",
           "beg": {
-            "q": "Wat doet donkere energie waarschijnlijk met de uitdijing van het heelal?",
+            "q": "Waarom is het deel van het heelal dat wij kunnen zien niet oneindig groot?",
             "options": [
-              "Ze trekt alle sterrenstelsels samen tot één punt",
-              "Ze remt de uitdijing af tot stilstand",
-              "Ze laat de uitdijing steeds sneller gaan",
-              "Ze verandert niets aan de uitdijing"
-            ],
-            "correct": 2,
-            "explain": "Waarnemingen van verre supernova's tonen dat de uitdijing versnelt. Donkere energie is de naam voor de nog onbekende oorzaak daarvan."
-          },
-          "ama": {
-            "q": "Welke waarnemingen leidden eind jaren negentig tot de ontdekking van de versnelde uitdijing?",
-            "options": [
-              "Sterren in de Melkweg bleken sneller te draaien",
-              "Zwaartekrachtsgolven van botsende zwarte gaten",
-              "De CMB bleek plots warmer te zijn dan verwacht",
-              "Verre Type Ia-supernova's bleken zwakker dan verwacht"
+              "Ons zonnestelsel staat in een donker gebied",
+              "Het heelal houdt precies op bij de rand van wat we zien",
+              "Verre sterrenstelsels zijn te klein om te zien",
+              "Licht heeft maar een beperkte tijd gehad om ons te bereiken"
             ],
             "correct": 3,
-            "explain": "Type Ia-supernova's zijn standaardkaarsen. Hun zwakkere licht liet zien dat ze verder weg staan dan verwacht in een afremmend heelal; dit leverde in 2011 de Nobelprijs op."
+            "explain": "Licht reist met een eindige snelheid en het heelal is eindig oud. Wat verder weg ligt, kan ons nog niet bereikt hebben. Het zichtbare universum heeft een diameter van ongeveer 93 miljard lichtjaar."
+          },
+          "ama": {
+            "q": "Hoe kan het zichtbare universum een diameter van ongeveer 93 miljard lichtjaar hebben als het heelal maar 13,8 miljard jaar oud is?",
+            "options": [
+              "Licht reisde in het vroege heelal veel sneller dan nu",
+              "De leeftijd van het heelal is eigenlijk veel hoger",
+              "Sterrenstelsels bewegen door de ruimte sneller dan het licht",
+              "De ruimte zelf is tijdens de reis van het licht uitgedijd"
+            ],
+            "correct": 3,
+            "explain": "Het licht legde 13,8 miljard jaar af, maar de bronnen zijn intussen door de uitdijing van de ruimte veel verder weggeraakt. De lichtsnelheid blijft lokaal gelijk."
           },
           "pro": {
-            "q": "Welke waarde heeft de toestandsparameter w van een kosmologische constante Λ in de vergelijking p = wρc²?",
+            "q": "Wat is de betekenis van de diameter van ~93 miljard lichtjaar van het zichtbare universum?",
             "options": [
-              "w = +1/3",
-              "w = +1",
+              "Het is de meegevoerde (comoving) afstand tot de deeltjeshorizon, nu gemeten",
+              "Het is de Hubble-straal c/H₀ vermenigvuldigd met twee",
+              "Het is de afstand tot het oppervlak van laatste verstrooiing in het toenmalige heelal",
+              "Het is de afstand die licht sinds de oerknal heeft afgelegd zonder uitdijing"
+            ],
+            "correct": 0,
+            "explain": "De deeltjeshorizon is ongeveer 46,5 miljard lichtjaar in comoving afstand, dus een diameter van ~93 miljard. De Hubble-straal c/H₀ is veel kleiner, ongeveer 14 miljard lichtjaar."
+          }
+        },
+        {
+          "id": "2026-W51-kosmologie-3",
+          "beg": {
+            "q": "Hoe heet het oudste licht dat we kunnen waarnemen, dat overal aan de hemel te zien is?",
+            "options": [
+              "Sterrenlicht van de Melkweg",
+              "Zonlicht",
+              "Kosmische achtergrondstraling",
+              "Poollicht"
+            ],
+            "correct": 2,
+            "explain": "De kosmische achtergrondstraling is het nagloeien van het jonge, hete heelal. Het komt uit alle richtingen en wordt bijvoorbeeld met satellieten gemeten."
+          },
+          "ama": {
+            "q": "Ongeveer wanneer kwam de kosmische achtergrondstraling vrij?",
+            "options": [
+              "Zo'n 380.000 jaar na de oerknal",
+              "Eén seconde na de oerknal",
+              "Na ongeveer 1 miljard jaar, toen de eerste sterren ontstonden",
+              "Na 13 miljard jaar, vlak voor het ontstaan van de aarde"
+            ],
+            "correct": 0,
+            "explain": "Rond 380.000 jaar na de oerknal vormden zich neutrale atomen en kon het licht vrij door de ruimte reizen. Daarvoor was het heelal een ondoorzichtige plasmasoep."
+          },
+          "pro": {
+            "q": "Welk proces maakte het heelal doorzichtig op het moment van laatste verstrooiing (z ≈ 1100)?",
+            "options": [
+              "Het begin van inflatie",
+              "Recombinatie van elektronen en protonen tot neutraal waterstof",
+              "Annihilatie van elektronen en positronen",
+              "Kernfusie van waterstof tot helium"
+            ],
+            "correct": 1,
+            "explain": "Bij T ≈ 3000 K combineerden vrije elektronen met kernen, waardoor Thomson-verstrooiing sterk afnam en fotonen vrij konden reizen. Sindsdien zijn ze met een factor ~1100 in temperatuur gedaald."
+          }
+        },
+        {
+          "id": "2026-W51-kosmologie-4",
+          "beg": {
+            "q": "Welk deel van het heelal bestaat uit gewone materie, zoals sterren, planeten en wijzelf?",
+            "options": [
+              "Ongeveer 50 procent",
+              "Ongeveer 95 procent",
+              "Ongeveer 27 procent",
+              "Ongeveer 5 procent"
+            ],
+            "correct": 3,
+            "explain": "Slechts ongeveer 5 procent van het heelal is gewone materie. Donkere materie is ongeveer 27 procent en donkere energie ongeveer 68 procent."
+          },
+          "ama": {
+            "q": "Welke verdeling van de inhoud van het heelal past bij de Planck-metingen?",
+            "options": [
+              "~5% donkere energie, ~27% donkere materie, ~68% gewone materie",
+              "~68% donkere energie, ~27% donkere materie, ~5% gewone materie",
+              "~50% donkere energie, ~45% donkere materie, ~5% gewone materie",
+              "~27% donkere energie, ~68% donkere materie, ~5% gewone materie"
+            ],
+            "correct": 1,
+            "explain": "Donkere energie domineert het heelal met ongeveer 68%. Donkere materie is zo'n vijf keer zo talrijk als gewone materie."
+          },
+          "pro": {
+            "q": "Welke parameter is geschikt om in ΛCDM de bijdrage van donkere energie als kosmologische constante uit te drukken, bij een vlak heelal?",
+            "options": [
+              "Ω_Λ = Ω_m + Ω_b, ongeveer 0,32",
+              "Ω_Λ = 1 + Ω_m, ongeveer 1,32",
+              "Ω_Λ = Ω_b/Ω_c, ongeveer 0,19",
+              "Ω_Λ = 1 − Ω_m, ongeveer 0,68"
+            ],
+            "correct": 3,
+            "explain": "In een vlak heelal geldt Ω_tot = 1, en verwaarloosbare straling laat Ω_Λ = 1 − Ω_m over. Met Ω_m ≈ 0,32 volgt Ω_Λ ≈ 0,68."
+          }
+        },
+        {
+          "id": "2026-W51-kosmologie-5",
+          "beg": {
+            "q": "Wat is het bewijs dat donkere energie bestaat?",
+            "options": [
+              "Planeten draaien steeds sneller om hun ster",
+              "De uitdijing van het heelal gaat steeds sneller",
+              "Het heelal wordt steeds kouder",
+              "Sterren worden steeds helderder"
+            ],
+            "correct": 1,
+            "explain": "Waarnemingen van verre exploderende sterren toonden dat de uitdijing versnelt. Donkere energie is de naam voor de onbekende oorzaak daarvan."
+          },
+          "ama": {
+            "q": "Welke waarnemingen onthulden eind jaren 90 de versnelde uitdijing van het heelal?",
+            "options": [
+              "De temperatuur van de zon",
+              "Type Ia-supernova's op grote afstand",
+              "De rotatiesnelheid van de Melkweg",
+              "De baan van Mercurius"
+            ],
+            "correct": 1,
+            "explain": "Type Ia-supernova's werken als standaardkaarsen. Ze bleken zwakker dan verwacht in een afremmend heelal, dus de uitdijing versnelt. Dit leverde in 2011 de Nobelprijs voor Natuurkunde op."
+          },
+          "pro": {
+            "q": "Welke toestandsvergelijking w = p/(ρc²) hoort bij een kosmologische constante?",
+            "options": [
               "w = 0",
-              "w = −1"
-            ],
-            "correct": 3,
-            "explain": "Een kosmologische constante heeft een constante energiedichtheid, wat een negatieve druk p = −ρc² vereist. Dat veroorzaakt versnelde uitdijing; metingen geven w ≈ −1 binnen enkele procenten."
-          }
-        },
-        {
-          "id": "2026-W50-kosmologie-5",
-          "beg": {
-            "q": "Welke twee elementen werden vooral gevormd in de eerste minuten na de oerknal?",
-            "options": [
-              "Koolstof en zuurstof",
-              "Ijzer en nikkel",
-              "Waterstof en helium",
-              "Goud en zilver"
-            ],
-            "correct": 2,
-            "explain": "In de eerste minuten was het heelal heet en dicht genoeg voor kernfusie van lichte kernen. Zwaardere elementen ontstonden pas later in sterren en bij supernova's."
-          },
-          "ama": {
-            "q": "Wat is ongeveer het massapercentage van helium in het vroege heelal volgens de oernucleosynthese?",
-            "options": [
-              "Ongeveer 2 procent",
-              "Ongeveer 75 procent",
-              "Ongeveer 25 procent",
-              "Ongeveer 50 procent"
-            ],
-            "correct": 2,
-            "explain": "De H:He-massaverhouding van ongeveer 3:1 betekent dat helium ruwweg een kwart van de massa uitmaakt. Waarnemingen van onbewerkt gas komen hiermee overeen."
-          },
-          "pro": {
-            "q": "Welke parameter bepaalt in de oernucleosynthese vooral de voorspelde abundantie van deuterium?",
-            "options": [
-              "De baryon-foton-verhouding η",
-              "De massa van de zon",
-              "De Hubble-tijd bij het heden alleen",
-              "De spectraalindex n_s alleen"
-            ],
-            "correct": 0,
-            "explain": "Deuterium is zeer gevoelig voor de baryondichtheid, ofwel η ≈ 6×10⁻¹⁰. Het meten van D/H in verre gaswolken levert een Ω_b die consistent is met die uit de CMB."
-          }
-        },
-        {
-          "id": "2026-W50-kosmologie-6",
-          "beg": {
-            "q": "Welk probleem helpt inflatie op te lossen: waarom lijken tegenovergestelde kanten van het heelal bijna even warm?",
-            "options": [
-              "Het heelal is nooit uitgedijd",
-              "Het heelal was heel kort na de oerknal razendsnel uitgedijd uit een klein gebied dat in evenwicht was",
-              "Sterren hebben de ruimte gelijkmatig verwarmd",
-              "Donkere materie verdeelt de warmte"
+              "w = −1",
+              "w = +1",
+              "w = +1/3"
             ],
             "correct": 1,
-            "explain": "Zonder inflatie zouden die gebieden nooit contact hebben gehad om temperatuur uit te wisselen. Door een korte periode van razendsnelle uitdijing waren ze vroeger wel buren; dit heet het horizonprobleem."
-          },
-          "ama": {
-            "q": "Hoe lang duurde de inflatieperiode volgens de gangbare modellen ongeveer, en hoe groot werd de uitdijing?",
-            "options": [
-              "Ongeveer 380.000 jaar, met een factor 10",
-              "Precies één jaar, met een factor 1000",
-              "Enkele miljarden jaren, met een factor 2",
-              "Een fractie van een seconde, met een uitdijing van minstens een factor e⁶⁰"
-            ],
-            "correct": 3,
-            "explain": "Inflatie vond plaats in een minuscuul deel van de eerste seconde, bij t < 10⁻³² s. Voor het oplossen van het horizon- en vlakheidsprobleem is minstens ongeveer 60 e-vouwingen nodig."
-          },
-          "pro": {
-            "q": "Welke waarneming ondersteunt inflatie door een bijna schaalinvariant spectrum van primordiale fluctuaties?",
-            "options": [
-              "Een spectraalindex n_s = 3 exact",
-              "Een CMB-temperatuur van precies 0 K",
-              "Een Ω_tot van 0,5",
-              "Een spectraalindex n_s ≈ 0,965, iets onder 1"
-            ],
-            "correct": 3,
-            "explain": "Inflatie voorspelt een bijna, maar niet exact schaalinvariant spectrum, dus n_s iets kleiner dan 1. Planck 2018 vond n_s = 0,965 ± 0,004."
+            "explain": "Een kosmologische constante heeft een constante energiedichtheid en negatieve druk p = −ρc², dus w = −1. Materie heeft w = 0 en straling w = 1/3."
           }
         },
         {
-          "id": "2026-W50-kosmologie-7",
+          "id": "2026-W51-kosmologie-6",
           "beg": {
-            "q": "Wat is de bedoeling van het idee 'multiversum'?",
+            "q": "Wat is inflatie in de kosmologie?",
             "options": [
-              "Het suggereert dat er mogelijk nog meer universums bestaan naast het onze",
-              "Het zegt dat ons heelal uit meerdere zonnestelsels bestaat",
-              "Het is een bewezen kaart van alle sterrenstelsels",
-              "Het is de naam van het gebied rond de Melkweg"
+              "Het uitzetten van een ster tot een rode reus",
+              "Een extreem snelle uitdijing van het heelal vlak na het begin",
+              "Het samenklonteren van sterrenstelsels",
+              "Het langzaam afkoelen van het heelal"
             ],
-            "correct": 0,
-            "explain": "Een multiversum is een hypothese dat ons heelal één van vele is. Er is tot nu toe geen waarneming die dit bevestigt of weerlegt."
+            "correct": 1,
+            "explain": "Inflatie is een kort moment waarop het heelal enorm snel groeide, in een minuscuul deel van een seconde. Het idee verklaart waarom het heelal zo gelijkmatig is."
           },
           "ama": {
-            "q": "Waarom is het multiversum geen gevestigde wetenschappelijke theorie?",
+            "q": "Welke eigenschap van het heelal verklaart inflatie, naast de gelijke temperatuur van tegenovergestelde delen?",
             "options": [
-              "Het is al bewezen onjuist",
-              "Er is een foto van gemaakt",
-              "Het is vastgelegd in de wet van Hubble",
-              "Andere universums zijn niet waarneembaar en de hypothese is moeilijk toetsbaar"
+              "Dat de maan altijd dezelfde kant naar ons toe keert",
+              "Dat sterren draaien om de melkweg",
+              "Dat het heelal bijna vlak is",
+              "Dat zwarte gaten bestaan"
             ],
-            "correct": 3,
-            "explain": "Het idee volgt uit sommige inflatiemodellen en uit de snaartheorie, maar toetsbare voorspellingen ontbreken tot nu toe. Daarom noemen veel natuurkundigen het speculatief."
+            "correct": 2,
+            "explain": "Inflatie rekt de ruimte zo sterk op dat eventuele kromming vrijwel verdwijnt. Dat past bij de waarneming Ω_tot ≈ 1. Dit heet het vlakheidsprobleem."
           },
           "pro": {
-            "q": "In welk kader ontstaat een multiversum als natuurlijk gevolg van inflatie?",
+            "q": "Welke voorspelling van inflatie wordt bevestigd door CMB-metingen?",
             "options": [
-              "Eeuwige inflatie, waarin inflatie in sommige gebieden doorgaat terwijl andere gebieden stoppen",
-              "De algemene relativiteitstheorie van een statisch heelal",
-              "Het standaardmodel van de deeltjesfysica zonder inflatie",
-              "De wet van Hubble voor nabije sterrenstelsels"
+              "Een bijna schaalinvariant spectrum van adiabatische dichtheidsfluctuaties met n_s ≈ 0,965",
+              "Een sterk negatieve ruimtelijke kromming, Ω_k ≈ −0,3",
+              "Een overheersing van isocurvatuurfluctuaties",
+              "Een exact schaalinvariant spectrum met n_s = 1,000 en sterke niet-Gaussiteit"
             ],
             "correct": 0,
-            "explain": "In eeuwige inflatie blijft kwantumfluctuatie het inflatieveld in sommige gebieden omhoog duwen, waardoor steeds nieuwe 'zakuniversums' ontstaan. Het blijft een theoretische consequentie zonder directe empirische toetsing."
+            "explain": "Inflatie voorspelt bijna schaalinvariante, Gaussische adiabatische fluctuaties met n_s licht onder 1. Planck 2018 vond n_s = 0,965 ± 0,004 en geen significante niet-Gaussiteit."
+          }
+        },
+        {
+          "id": "2026-W51-kosmologie-7",
+          "beg": {
+            "q": "Wat laten de kleine verschillen in de kosmische achtergrondstraling ons zien?",
+            "options": [
+              "Waar zwarte gaten zijn ontstaan",
+              "De baan van de zon",
+              "De plaats van het centrum van het heelal",
+              "De zaadjes waaruit later sterrenstelsels groeiden"
+            ],
+            "correct": 3,
+            "explain": "De kleine temperatuurverschillen komen overeen met plekken die iets dichter waren. Door de zwaartekracht groeiden die uit tot sterren en sterrenstelsels."
+          },
+          "ama": {
+            "q": "Hoe groot zijn ongeveer de temperatuurverschillen in de CMB aan de hemel?",
+            "options": [
+              "Ongeveer 1 op 10",
+              "Ongeveer 1 op 1.000.000.000",
+              "Ongeveer 1 op 100.000",
+              "Ongeveer 1 op 2"
+            ],
+            "correct": 2,
+            "explain": "De temperatuurverschillen zijn slechts tientallen microkelvin bij 2,725 K, dus ongeveer 1 op 100.000. Toch zijn ze genoeg om structuur te laten groeien."
+          },
+          "pro": {
+            "q": "Wat vertelt de positie van de eerste akoestische piek in het CMB-hoekvermogensspectrum (l ≈ 220) ons vooral?",
+            "options": [
+              "De massa van het neutrino precies tot op 1 meV",
+              "De waarde van de fijnstructuurconstante",
+              "De rotatiesnelheid van de Melkweg",
+              "De ruimtelijke kromming van het heelal, die vrijwel vlak is"
+            ],
+            "correct": 3,
+            "explain": "De hoekgrootte van de akoestische horizon bij recombinatie hangt af van de geometrie. De piek bij l ≈ 220 past bij Ω_k ≈ 0, dus een vlak heelal."
           }
         }
       ]
     },
     "exoplaneten": {
-      "week": "2026-W50",
+      "week": "2026-W51",
       "vragen": [
         {
-          "id": "2026-W50-exoplaneten-1",
+          "id": "2026-W51-exoplaneten-1",
           "beg": {
-            "q": "Een planeet trekt aan zijn ster, waardoor de ster een klein beetje heen en weer beweegt: wat meten astronomen om dat op te merken?",
+            "q": "Wat gebeurt er met het licht van een ster als er een planeet voor langs trekt?",
             "options": [
-              "De ster zendt af en toe radiogolven uit",
-              "De ster wordt afwisselend groter en kleiner",
-              "De ster wordt om de zoveel tijd donkerder",
-              "De kleur van het sterlicht verschuift heel licht heen en weer"
+              "De ster wordt een klein beetje donkerder",
+              "De ster verandert van kleur naar groen",
+              "De ster wordt een stuk helderder",
+              "De ster verdwijnt helemaal even"
+            ],
+            "correct": 0,
+            "explain": "De planeet blokkeert een klein deel van het sterlicht, dus de ster lijkt even iets zwakker. Dat effect is zo klein dat je zeer nauwkeurige instrumenten nodig hebt, vaak minder dan 1% voor een planeet."
+          },
+          "ama": {
+            "q": "Een planeet met een straal van 10% van die van zijn ster trekt precies over het midden van de schijf. Hoeveel procent van het sterlicht wordt geblokkeerd?",
+            "options": [
+              "1%",
+              "20%",
+              "0,1%",
+              "10%"
+            ],
+            "correct": 0,
+            "explain": "De dip is (R_p/R_*)² = 0,1² = 0,01, dus 1%. Een Jupiter voor een zonachtige ster geeft ongeveer 1%, een Aarde slechts ongeveer 0,008%."
+          },
+          "pro": {
+            "q": "Een planeet met R_p = 0,05 R_* maakt een centrale transit. Wat is de transitdiepte ΔF/F bij verwaarlozing van randverduistering?",
+            "options": [
+              "5%",
+              "2,5%",
+              "0,25%",
+              "0,05%"
+            ],
+            "correct": 2,
+            "explain": "ΔF/F = (R_p/R_*)² = 0,05² = 0,0025, dus 0,25%. Randverduistering maakt de dip in de praktijk iets dieper in het midden van de transit en vervormt de lichtkromme."
+          }
+        },
+        {
+          "id": "2026-W51-exoplaneten-2",
+          "beg": {
+            "q": "Welke ruimtetelescoop zet de zoektocht naar planeten met de transitmethode voort na Kepler?",
+            "options": [
+              "TESS",
+              "Apollo",
+              "Voyager",
+              "Hubble"
+            ],
+            "correct": 0,
+            "explain": "TESS is in 2018 gelanceerd en kijkt naar heldere sterren aan de hele hemel. Daardoor zijn de gevonden planeten goed te vervolgen met andere telescopen."
+          },
+          "ama": {
+            "q": "Waarin verschilt TESS van Kepler in zijn waarnemingsstrategie?",
+            "options": [
+              "TESS kijkt maar naar één klein stukje hemel in het sterrenbeeld Zwaan",
+              "TESS meet alleen radiale snelheden",
+              "TESS werkt alleen met microlensing",
+              "TESS bekijkt grote delen van de hemel met vooral nabije, heldere sterren"
             ],
             "correct": 3,
-            "explain": "Beweegt de ster naar ons toe, dan wordt zijn licht iets blauwer. Beweegt hij van ons af, dan wordt het iets roder. Dit heet het dopplereffect en het is zo klein dat er een heel precieze spectrograaf voor nodig is."
-          },
-          "ama": {
-            "q": "Welke snelheid geeft Jupiter ongeveer aan de Zon doordat ze samen rond hun gemeenschappelijk zwaartepunt draaien?",
-            "options": [
-              "Ongeveer 12 m/s",
-              "Ongeveer 12 km/s",
-              "Ongeveer 120 km/s",
-              "Ongeveer 12 cm/s"
-            ],
-            "correct": 0,
-            "explain": "Jupiter laat de Zon met ongeveer 12 m/s heen en weer bewegen. De Aarde veroorzaakt maar zo'n 9 cm/s, en dat maakt aardachtige planeten met de radiale snelheidsmethode zo moeilijk te vinden."
+            "explain": "Kepler staarde jarenlang naar één veld in Zwaan en Lier met veel verre sterren. TESS scant sectoren van de hemel, elk ongeveer 27 dagen, en vindt zo planeten rond nabije sterren die makkelijker vervolgonderzoek toelaten."
           },
           "pro": {
-            "q": "Welke grootheid levert de radiale snelheidsmethode rechtstreeks op als de baanhelling i niet bekend is?",
+            "q": "Waarom zijn planeten rond heldere, nabije sterren, zoals die van TESS, bijzonder geschikt voor atmosfeeronderzoek?",
             "options": [
-              "De minimale massa M_p sin i",
-              "De ware massa M_p",
-              "De bulkdichtheid ρ_p",
-              "De planeetstraal R_p"
+              "Heldere sterren hebben geen stervlekken",
+              "De planeten hebben per definitie een grotere schaallengte H",
+              "Het signaal-ruisverhouding van de transmissiespectra is hoger door het grote aantal fotonen",
+              "Het transitsignaal wordt dan sterker dan (R_p/R_*)²"
             ],
-            "correct": 0,
-            "explain": "De amplitude K is evenredig met M_p sin i, dus alleen de ondergrens van de massa volgt eruit. Pas met een transitmeting, die i vastlegt, krijg je de ware massa, en samen met de straal ook de dichtheid."
+            "correct": 2,
+            "explain": "Atmosfeersignalen zijn vaak maar tientallen tot honderden ppm, dus het aantal ontvangen fotonen bepaalt de precisie. Heldere sterren leveren dat, terwijl de transitdiepte zelf alleen van de stralenverhouding afhangt."
           }
         },
         {
-          "id": "2026-W50-exoplaneten-2",
+          "id": "2026-W51-exoplaneten-3",
           "beg": {
-            "q": "Bij welke ster draait de dichtstbijzijnde bekende exoplaneet?",
+            "q": "Waarom zien we exoplaneten meestal niet direct met een telescoop?",
             "options": [
-              "Sirius",
-              "Betelgeuze",
-              "Proxima Centauri",
-              "Polaris"
-            ],
-            "correct": 2,
-            "explain": "Proxima Centauri staat op ongeveer 4,2 lichtjaar en is de dichtstbijzijnde ster na de Zon. Haar planeet Proxima b is daarmee ook de dichtstbijzijnde bekende exoplaneet."
-          },
-          "ama": {
-            "q": "Ongeveer hoe lang duurt een jaar op Proxima b?",
-            "options": [
-              "Ongeveer 11 dagen",
-              "Ongeveer 11 maanden",
-              "Ongeveer 11 jaar",
-              "Ongeveer 11 weken"
+              "Ze zijn erg ver weg en worden overstraald door hun ster",
+              "Ze zijn onzichtbaar omdat ze van gas zijn",
+              "Ze bewegen te langzaam",
+              "Ze geven zelf veel te veel licht"
             ],
             "correct": 0,
-            "explain": "Proxima b draait in zo'n 11 dagen rond zijn ster. De rode dwerg is zo zwak dat de bewoonbare zone heel dicht bij de ster ligt, en daar ligt ook deze planeet."
+            "explain": "Een planeet is miljarden keren zwakker dan zijn ster en staat er aan de hemel vlak naast. Directe foto's lukken daarom alleen bij grote, jonge planeten ver van hun ster, zoals bij HR 8799."
           },
-          "pro": {
-            "q": "Welke baanstraal volgt uit de derde wet van Kepler voor een omlooptijd van 11,2 dagen rond een ster van ongeveer 0,12 zonsmassa?",
+          "ama": {
+            "q": "Bij welke planeten lukt directe beeldvorming het best?",
             "options": [
-              "Ongeveer 0,005 AU",
-              "Ongeveer 0,2 AU",
-              "Ongeveer 0,5 AU",
-              "Ongeveer 0,05 AU"
+              "Kleine rotsplaneten dicht bij hun ster",
+              "Oude planeten die bijna geen warmte meer uitstralen",
+              "Planeten die precies voor hun ster langs trekken",
+              "Jonge, massieve planeten op grote afstand van hun ster"
             ],
             "correct": 3,
-            "explain": "In AU, jaren en zonsmassa's geldt a³ = M·P². Met P ≈ 0,031 jaar en M ≈ 0,12 komt a ≈ 0,05 AU uit. Dat is veel dichter bij de ster dan Mercurius bij de Zon (0,39 AU)."
+            "explain": "Jonge reuzenplaneten stralen nog restwarmte uit in het infrarood en staan ver genoeg van hun ster om het sterlicht te onderdrukken met een coronagraaf. HR 8799 is een bekend voorbeeld met meerdere planeten."
+          },
+          "pro": {
+            "q": "Welke grootheid bepaalt vooral de haalbaarheid van directe imaging, naast het contrast tussen planeet en ster?",
+            "options": [
+              "De excentriciteit van de baan in het zichtlijnvlak",
+              "De metalliciteit van de ster alleen",
+              "De hoekafstand tot de ster ten opzichte van de resolutie van de telescoop",
+              "De waarde van sin i"
+            ],
+            "correct": 2,
+            "explain": "De planeet moet boven de beperkende hoekscheiding (ongeveer λ/D) uitkomen en een haalbaar contrast hebben. Daarom werkt de methode bij brede banen en jonge, warme planeten."
           }
         },
         {
-          "id": "2026-W50-exoplaneten-3",
+          "id": "2026-W51-exoplaneten-4",
           "beg": {
-            "q": "Welk soort planeet komt rond andere sterren heel vaak voor, maar ontbreekt in ons zonnestelsel?",
+            "q": "Wat hebben astronomen met de Kepler-telescoop ontdekt over sterren zoals de onze?",
             "options": [
-              "Planeten kleiner dan Mercurius",
-              "Planeten groter dan Jupiter",
-              "Planeten groter dan de Aarde maar kleiner dan Neptunus",
-              "Planeten die om twee sterren tegelijk draaien"
-            ],
-            "correct": 2,
-            "explain": "Planeten tussen Aarde en Neptunus in grootte zijn volgens Kepler-gegevens een van de meest voorkomende typen. Ons zonnestelsel heeft er geen een."
-          },
-          "ama": {
-            "q": "Welk massabereik hoort bij een super-Aarde?",
-            "options": [
-              "Ongeveer 1 tot 10 aardmassa's",
-              "Ongeveer 300 tot 3000 aardmassa's",
-              "Ongeveer 0,01 tot 0,1 aardmassa",
-              "Ongeveer 10 tot 100 aardmassa's"
-            ],
-            "correct": 0,
-            "explain": "Een super-Aarde is zwaarder dan de Aarde maar lichter dan Neptunus (ongeveer 17 aardmassa's). De naam zegt dus alleen iets over de massa. Hij zegt niet of de planeet bewoonbaar of aardachtig is."
-          },
-          "pro": {
-            "q": "Wat laat de zogeheten radiusvallei (Fulton-gap) in de Kepler-gegevens zien?",
-            "options": [
-              "Een scherpe bovengrens van 1 aardstraal voor rotsachtige planeten",
-              "Een gelijkmatige verdeling van planeetstralen tussen 1 en 4 aardstralen",
-              "Een overschot aan planeten met precies 1 aardstraal",
-              "Een tekort aan planeten met een straal van ongeveer 1,5 tot 2 aardstralen"
+              "Alleen onze zon heeft planeten",
+              "Alle planeten zijn gasreuzen",
+              "Geen enkele ster heeft planeten",
+              "Een flink deel van de sterren heeft een planeet ter grootte van de Aarde"
             ],
             "correct": 3,
-            "explain": "De vallei scheidt rotsachtige super-Aardes van grotere sub-Neptunussen met een gasomhulsel. Waarschijnlijk is het een gevolg van massaverlies van de atmosfeer door sterstraling of door de warmte van de planeetkern."
-          }
-        },
-        {
-          "id": "2026-W50-exoplaneten-4",
-          "beg": {
-            "q": "Wat bedoelen astronomen met de bewoonbare zone van een ster?",
-            "options": [
-              "Het gebied waar mensen zonder ruimtepak kunnen ademen",
-              "Het gebied waar planeten rond de ster ontstaan",
-              "Het gebied waar water op het oppervlak van een planeet vloeibaar kan zijn",
-              "Het gebied waar de ster geen straling uitzendt"
-            ],
-            "correct": 2,
-            "explain": "Niet te warm en niet te koud: dan kan water vloeibaar blijven. Dat is een belangrijke voorwaarde voor leven zoals wij dat kennen. Het betekent niet dat een planeet in die zone ook echt bewoonbaar is."
+            "explain": "Kepler liet zien dat planeten vrijwel overal voorkomen en dat kleine planeten heel gewoon zijn. Schattingen voor Aarde-achtige planeten rond zonachtige sterren liggen rond de 20%, al is die waarde onzeker."
           },
           "ama": {
-            "q": "Een ster is vier keer zo lichtsterk als de Zon: hoe ver van die ster ligt ongeveer het midden van de bewoonbare zone, vergeleken met de Zon?",
+            "q": "Wat zegt de Kepler-statistiek over het aantal planeten in onze Melkweg?",
             "options": [
-              "Vier keer zo ver",
-              "Even ver",
-              "Twee keer zo ver",
-              "Twee keer zo dichtbij"
-            ],
-            "correct": 2,
-            "explain": "De stralingsstroom neemt af met het kwadraat van de afstand. Voor dezelfde stralingsstroom moet de afstand dus meegroeien met de wortel van de lichtkracht: √4 = 2."
-          },
-          "pro": {
-            "q": "Welk proces bepaalt volgens klimaatmodellen de binnenrand van de bewoonbare zone?",
-            "options": [
-              "Een moist- of runaway-broeikaseffect waarbij oceanen verdampen en waterstof ontsnapt",
-              "Het volledig verdwijnen van de zonnewind",
-              "Het getijdenslot van de planeet",
-              "Het bevriezen van CO₂ aan de polen"
+              "Er zijn vermoedelijk miljarden planeten ter grootte van de Aarde",
+              "Planeten komen alleen voor in dubbelstersystemen",
+              "Er zijn minder planeten dan sterren",
+              "Aarde-achtige planeten zijn uiterst zeldzaam"
             ],
             "correct": 0,
-            "explain": "Bij te veel instraling raakt de atmosfeer verzadigd met waterdamp. Het broeikaseffect loopt dan uit de hand en waterdamp wordt in de bovenste lagen door UV gesplitst. Waterstof ontsnapt, waardoor de planeet zijn water verliest."
+            "explain": "Met honderden miljarden sterren en een flink percentage met een kleine planeet komt men op miljarden Aarde-achtige planeten. Dat gaat nog niet over bewoonbaarheid, alleen over grootte en baan."
+          },
+          "pro": {
+            "q": "Welke correctie is nodig om van gevonden transitplaneten naar een planeetfrequentie te komen?",
+            "options": [
+              "Correctie voor de geometrische transitkans (ongeveer R_*/a) en de detectie-efficiëntie",
+              "Een correctie voor het aantal maanden in een jaar",
+              "Alleen een correctie voor de afstand tot de Aarde",
+              "Geen, het aantal ontdekte planeten is de frequentie"
+            ],
+            "correct": 0,
+            "explain": "Alleen planeten waarvan de baan toevallig langs onze zichtlijn ligt, transiteren; die kans is ongeveer R_*/a. Samen met de detectiegrens en het ruisniveau levert dit de intrinsieke frequentie van planeten op."
           }
         },
         {
-          "id": "2026-W50-exoplaneten-5",
+          "id": "2026-W51-exoplaneten-5",
           "beg": {
-            "q": "Hoe kunnen astronomen aan sterlicht zien welke gassen in de dampkring van een exoplaneet zitten?",
+            "q": "Wat is een Super-Aarde?",
             "options": [
-              "Ze meten het geluid dat de planeet maakt",
-              "Elk gas haalt bepaalde kleuren uit het sterlicht weg, als een vingerafdruk",
-              "Ze wegen de planeet en rekenen uit welk gas erbij hoort",
-              "Ze fotograferen de wolken van de planeet met een gewone camera"
+              "Een planeet die alleen uit water bestaat",
+              "Een planeet die groter is dan de Aarde maar kleiner dan Neptunus",
+              "Een planeet groter dan Jupiter",
+              "Een planeet met precies hetzelfde leven als de Aarde"
             ],
             "correct": 1,
-            "explain": "Als een planeet voor zijn ster langs gaat, schijnt een beetje sterlicht door de dunne rand van zijn atmosfeer. Daar halen de gassen specifieke kleuren uit, en die ontbrekende kleuren verraden welke gassen er zijn."
+            "explain": "De term gaat over de massa of grootte, niet over bewoonbaarheid. Een Super-Aarde kan een rotsplaneet zijn, maar ook een kleine gasrijke planeet. Ons zonnestelsel heeft er geen."
           },
           "ama": {
-            "q": "Waarom is JWST, die in het infrarood waarneemt, zo geschikt voor atmosfeeronderzoek van exoplaneten?",
+            "q": "Hoe bepalen astronomen of een Super-Aarde vooral rotsachtig of juist gasrijk is?",
             "options": [
-              "Omdat moleculen als H₂O, CO₂ en CH₄ sterke absorptiebanden in het infrarood hebben",
-              "Omdat infrarood licht sneller reist dan zichtbaar licht",
-              "Omdat sterren alleen infrarood licht uitzenden",
-              "Omdat infrarood licht dwars door de planeet heen gaat"
+              "Door te kijken naar de kleur van de ster",
+              "Door alleen de afstand tot de Aarde te meten",
+              "Door de omlooptijd te delen door twee",
+              "Door de straal (transit) en massa (radiale snelheid) te combineren tot een dichtheid"
             ],
-            "correct": 0,
-            "explain": "Veel belangrijke moleculen laten in het infrarood sterke absorptiebanden zien. JWST detecteerde in 2022 zo CO₂ in de atmosfeer van WASP-39b. Dat was een van de eerste duidelijke detecties van dit gas bij een exoplaneet."
+            "correct": 3,
+            "explain": "De transitmethode geeft de straal en de radiale snelheid de massa. Samen volgt de gemiddelde dichtheid: ongeveer 5,5 g/cm³ voor een aardachtige rotsplaneet, veel lager bij een dikke gasomhulling."
           },
           "pro": {
-            "q": "Hoeveel groter is de atmosferische schaallengte H = kT/(μg) ongeveer voor een waterstofrijke atmosfeer (μ ≈ 2,3) dan voor een CO₂-rijke (μ ≈ 44) bij gelijke T en g?",
+            "q": "Welke bijzonderheid vertonen planeetstralen volgens Kepler-data rond 1,5 à 2 aardstralen?",
             "options": [
-              "Ongeveer 2 keer",
-              "Ongeveer 100 keer",
-              "Ongeveer 19 keer",
-              "Even groot"
+              "Een absolute bovengrens voor alle planeten",
+              "Een piek waar alle planeten uit ijzer bestaan",
+              "Een dal in de stralenverdeling (radius valley) dat rotsplaneten scheidt van planeten met een gasomhulling",
+              "Een gebied met uitsluitend gasreuzen"
             ],
             "correct": 2,
-            "explain": "H is omgekeerd evenredig met de gemiddelde molecuulmassa, dus 44/2,3 ≈ 19. Het transmissiesignaal groeit mee met H, daarom zijn opgeblazen waterstofrijke gasreuzen veel makkelijker te onderzoeken dan compacte rotsplaneten met zware gassen."
+            "explain": "De radius valley wordt meestal verklaard door fotoverdamping of kernverwarming van de atmosfeer. Kleine planeten verliezen hun waterstofomhulling en blijven als rotsige kern over."
           }
         },
         {
-          "id": "2026-W50-exoplaneten-6",
+          "id": "2026-W51-exoplaneten-6",
           "beg": {
-            "q": "Waarom zoeken astronomen bij voorkeur naar een combinatie van gassen in plaats van naar één gas als teken van leven?",
+            "q": "Welke methode gebruiken astronomen ook om planeten te vinden, naast het kijken naar het donker worden van een ster?",
             "options": [
-              "Omdat één gas niet zichtbaar is",
-              "Omdat leven altijd precies twee gassen maakt",
-              "Omdat telescopen maar twee gassen tegelijk kunnen meten",
-              "Omdat een enkel gas ook zonder leven gemaakt kan worden"
+              "Luisteren naar radiogeluid van de planeet",
+              "Met een gewone verrekijker zoeken",
+              "De planeet wegen met een weegschaal",
+              "Meten hoe een ster door een planeet heen en weer wordt getrokken"
             ],
             "correct": 3,
-            "explain": "Veel gassen ontstaan ook door vulkanen, chemische reacties of straling. Een passend geheel van gassen, samen met de omstandigheden op de planeet, is een sterkere aanwijzing voor leven."
+            "explain": "Een planeet laat zijn ster een klein beetje wiebelen. Dat is te meten aan kleine verschuivingen in het sterlicht. Zo vond men ook 51 Pegasi b."
           },
           "ama": {
-            "q": "Waarom is de combinatie van zuurstof én methaan in dezelfde atmosfeer een interessante biosignatuur?",
+            "q": "Wat levert de combinatie van transit- en radiale-snelheidsmetingen op die één methode alleen niet geeft?",
             "options": [
-              "Ze hebben dezelfde kleur in het spectrum",
-              "Ze zijn alleen te maken door vulkanen",
-              "Ze reageren snel met elkaar, dus er moet voortdurend nieuw van allebei bijkomen",
-              "Ze komen alleen voor op planeten met oceanen"
-            ],
-            "correct": 2,
-            "explain": "Methaan wordt in een zuurstofrijke atmosfeer binnen enkele jaren tot eeuwen afgebroken. Beide gassen tegelijk wijzen dus op een chemisch onevenwicht, zoals het leven op Aarde dat in stand houdt."
-          },
-          "pro": {
-            "q": "Welk abiotisch proces kan een vals-positieve O₂-biosignatuur opleveren?",
-            "options": [
-              "Fotodissociatie van H₂O gevolgd door het ontsnappen van waterstof",
-              "Condensatie van stikstof aan de polen",
-              "Kernfusie in de planeetkern",
-              "Getijdenverwarming van het binnenste"
+              "Zowel de echte massa als de straal, dus de dichtheid",
+              "De kleur van de planeet",
+              "De leeftijd van de ster",
+              "Alleen de temperatuur van de planeet"
             ],
             "correct": 0,
-            "explain": "UV-straling splitst waterdamp en het lichte waterstof ontsnapt, terwijl zuurstof achterblijft. Dit is vooral denkbaar bij planeten rond actieve rode dwergen, daarom moet de context van de planeet altijd meegewogen worden."
+            "explain": "De radiale snelheidsmethode geeft M_p sin i, maar bij een transit ligt i dicht bij 90°, zodat sin i ≈ 1. Met de straal uit de transit volgt de dichtheid."
+          },
+          "pro": {
+            "q": "Wat is bij radiale-snelheidsmetingen de onzekerheid in de massa als i onbekend is?",
+            "options": [
+              "De massa is exact bekend",
+              "Alleen de massa van de ster is bekend",
+              "De massa is altijd het dubbele",
+              "Alleen een ondergrens M_p sin i wordt bepaald"
+            ],
+            "correct": 3,
+            "explain": "De amplitude K schaalt met M_p sin i, dus de ware massa is minstens de gemeten waarde. Een transit of astrometrie levert i en daarmee de echte massa."
           }
         },
         {
-          "id": "2026-W50-exoplaneten-7",
+          "id": "2026-W51-exoplaneten-7",
           "beg": {
-            "q": "Wat was zo verrassend aan 51 Pegasi b, de eerste planeet die in 1995 rond een zonachtige ster werd ontdekt?",
+            "q": "Wat wil de bewoonbare zone van een ster zeggen over een planeet daarin?",
             "options": [
-              "Het was een planeet die rond een neutronenster draaide",
-              "Het was een planeet die verder van zijn ster stond dan Neptunus van de Zon",
-              "Het was een kleine rotsplaneet zonder atmosfeer",
-              "Het was een gasreus die zeer dicht bij zijn ster draaide"
-            ],
-            "correct": 3,
-            "explain": "Men verwachtte gasreuzen alleen ver van hun ster, zoals Jupiter. 51 Peg b is ongeveer een halve Jupitermassa en draait in een paar dagen rond zijn ster. Zulke planeten heten hete Jupiters."
-          },
-          "ama": {
-            "q": "Ongeveer hoe lang doet 51 Pegasi b over één omloop rond zijn ster?",
-            "options": [
-              "Ongeveer 4 dagen",
-              "Ongeveer 4 maanden",
-              "Ongeveer 4 jaar",
-              "Ongeveer 40 jaar"
+              "Vloeibaar water op het oppervlak is er mogelijk",
+              "Er is geen lucht",
+              "De planeet is groter dan Jupiter",
+              "Er woont zeker leven"
             ],
             "correct": 0,
-            "explain": "De omlooptijd is ongeveer 4,2 dagen. Michel Mayor en Didier Queloz ontdekten de planeet met de radiale snelheidsmethode en kregen daarvoor in 2019 de Nobelprijs voor de Natuurkunde."
+            "explain": "De zone ligt op de juiste afstand: niet te heet en niet te koud. Een planeet in de zone heeft nog geen garantie op water of leven, want de atmosfeer en andere eigenschappen spelen ook mee."
+          },
+          "ama": {
+            "q": "Hoe verschuift de bewoonbare zone bij een kleine rode dwerg, vergeleken met de zon?",
+            "options": [
+              "Hij is er niet",
+              "Hij ligt veel verder van de ster",
+              "Hij ligt veel dichter bij de ster",
+              "Hij is precies even groot"
+            ],
+            "correct": 2,
+            "explain": "Rode dwergen zijn veel zwakker dan de zon, dus een planeet moet er dichtbij staan om voldoende warmte te krijgen. Zulke planeten hebben vaak een gebonden rotatie en worden getroffen door flares."
           },
           "pro": {
-            "q": "Waarom werden hete Jupiters als eerste met de radiale snelheidsmethode ontdekt?",
+            "q": "Welke hoeveelheid bepaalt in de eerste orde de afstand van de bewoonbare zone tot de ster?",
             "options": [
-              "Omdat K groter wordt bij langere omlooptijden",
-              "Omdat K onafhankelijk is van de omlooptijd",
-              "Omdat hete Jupiters verreweg de meeste planeten zijn",
-              "Omdat K groter is bij een grote M_p en korte omlooptijd P (K ∝ M_p P^(−1/3))"
+              "De ster zijn magnetische veld alleen",
+              "De omlooptijd van de Aarde",
+              "De baanexcentriciteit van de ster",
+              "De sterlichtkracht L, met d ∝ √L"
             ],
             "correct": 3,
-            "explain": "Een zware planeet op een krappe baan veroorzaakt de grootste sterbeweging en dus het grootste, makkelijkst meetbare signaal. Hete Jupiters zijn eigenlijk zeldzaam; hun vroege ontdekking is een selectie-effect."
+            "explain": "De instraling schaalt met L/d², dus bij gelijke instraling geldt d ∝ √L. Moderne modellen (Kopparapu e.a.) voegen daar spectrale en klimaateffecten aan toe."
           }
         }
       ]
     },
     "ruimtevaart": {
-      "week": "2026-W50",
+      "week": "2026-W51",
       "vragen": [
         {
-          "id": "2026-W50-ruimtevaart-1",
+          "id": "2026-W51-ruimtevaart-1",
           "beg": {
-            "q": "Waarom blijft het ISS rond de Aarde draaien in plaats van naar beneden te storten?",
+            "q": "Wat moet een ruimtevaartuig in een baan om de Aarde doen om lager te gaan vliegen?",
             "options": [
-              "Er is op die hoogte geen zwaartekracht meer",
-              "Het valt constant, maar beweegt zo snel zijwaarts dat de Aarde onder het station wegbuigt",
-              "De raketmotoren van het ISS staan altijd aan",
-              "Het station wordt door de Maan omhooggetrokken"
+              "Recht naar beneden schieten met de motor",
+              "Stoppen met draaien om de eigen as",
+              "Even afremmen met de motor",
+              "Even extra gas geven in de vliegrichting"
+            ],
+            "correct": 2,
+            "explain": "Door af te remmen daalt de baan. Het voelt tegenstrijdig, maar met minder snelheid kan de zwaartekracht het ruimtevaartuig lager trekken."
+          },
+          "ama": {
+            "q": "Wat gebeurt er met de baanhoogte aan de overkant van de baan als je een ruimtevaartuig in een cirkelbaan even afremt?",
+            "options": [
+              "De baan blijft precies hetzelfde",
+              "Het tegenoverliggende punt van de baan komt lager te liggen",
+              "Het tegenoverliggende punt van de baan komt hoger te liggen",
+              "De baan blijft precies cirkelvormig maar wordt groter"
             ],
             "correct": 1,
-            "explain": "Het ISS valt voortdurend richting de Aarde, maar door zijn enorme zijwaartse snelheid mist het de Aarde steeds. Op 400 km hoogte is de zwaartekracht nog ongeveer 90% van die op de grond."
-          },
-          "ama": {
-            "q": "Welke snelheid heeft een satelliet in een lage cirkelvormige baan om de Aarde ongeveer?",
-            "options": [
-              "Ongeveer 11,2 km/s",
-              "Ongeveer 30 km/s",
-              "Ongeveer 7,9 km/s",
-              "Ongeveer 3,0 km/s"
-            ],
-            "correct": 2,
-            "explain": "De eerste kosmische snelheid is v = √(GM/r) ≈ 7,9 km/s. De waarde 11,2 km/s is de ontsnappingssnelheid, die een factor √2 groter is."
+            "explain": "Een remburst verlaagt het punt aan de andere kant van de baan, het perigeum. De baan wordt dan een ellips. Een tweede burst kan de baan weer cirkelvormig maken."
           },
           "pro": {
-            "q": "Wat is de ontsnappingssnelheid vanaf een cirkelbaan in verhouding tot de cirkelsnelheid op dezelfde afstand r van het centrale lichaam?",
+            "q": "Wat is het gevolg van een kleine retrograde Δv-burst in een cirkelbaan voor de excentriciteit en de halve lange as a?",
             "options": [
-              "v_esc = v_c / √2",
-              "v_esc = v_c²",
-              "v_esc = 2 · v_c",
-              "v_esc = √2 · v_c"
+              "a neemt af en de baan wordt elliptisch met het burstpunt als apogeum",
+              "a blijft gelijk en alleen de inclinatie verandert",
+              "a neemt toe en het burstpunt wordt perigeum",
+              "a neemt af en de baan blijft cirkelvormig"
+            ],
+            "correct": 0,
+            "explain": "Volgens de vis-viva-vergelijking verlaagt een lagere snelheid de energie en dus a. Het burstpunt blijft op dezelfde afstand en wordt het apogeum van de nieuwe ellips."
+          }
+        },
+        {
+          "id": "2026-W51-ruimtevaart-2",
+          "beg": {
+            "q": "Waarom is het voor het ISS belangrijk dat het zo snel zijwaarts vliegt?",
+            "options": [
+              "Zo wordt de zwaartekracht uitgeschakeld",
+              "Zo blijft de zon altijd op de zonnepanelen schijnen",
+              "Zo valt het continu om de Aarde heen in plaats van erop",
+              "Zo ontsnapt het aan de zwaartekracht van de Aarde"
+            ],
+            "correct": 2,
+            "explain": "Het ISS valt voortdurend, maar de Aarde buigt weg onder het station. Zwaartekracht is er op 400 km hoogte nog bijna net zo sterk als op de grond."
+          },
+          "ama": {
+            "q": "Ongeveer hoe sterk is de zwaartekracht op de hoogte van het ISS (400 km) vergeleken met die aan het aardoppervlak?",
+            "options": [
+              "Ongeveer 50%",
+              "Ongeveer 10%",
+              "Praktisch nul",
+              "Ongeveer 90%"
             ],
             "correct": 3,
-            "explain": "Met v_c = √(GM/r) en v_esc = √(2GM/r) volgt v_esc = √2 · v_c. Dit volgt uit energiebehoud: bij ontsnapping is de totale energie nul."
-          }
-        },
-        {
-          "id": "2026-W50-ruimtevaart-2",
-          "beg": {
-            "q": "Waarom gebruiken raketten brandstof in meerdere trappen die worden afgeworpen?",
-            "options": [
-              "Lege trappen zouden anders ontploffen",
-              "In de ruimte mogen tanks niet blijven zitten",
-              "Lege tanks zijn dode massa; door ze af te werpen hoeft de raket minder gewicht te versnellen",
-              "Het ziet er veiliger uit voor het publiek"
-            ],
-            "correct": 2,
-            "explain": "Lege tanks en motoren zorgen voor onnodig gewicht. Door ze af te werpen kan de rest van de raket met dezelfde brandstof sneller worden."
-          },
-          "ama": {
-            "q": "Wat zegt de raketformule van Tsiolkovsky over de snelheidswinst Δv van een raket?",
-            "options": [
-              "Δv is evenredig met de uitlaatsnelheid en de natuurlijke logaritme van de massaverhouding",
-              "Δv groeit lineair met de hoeveelheid brandstof",
-              "Δv is onafhankelijk van de uitlaatsnelheid",
-              "Δv is evenredig met de massa van de raket"
-            ],
-            "correct": 0,
-            "explain": "De formule is Δv = v_e · ln(m₀/m_f). Doordat de logaritme langzaam groeit, levert extra brandstof steeds minder extra snelheid op."
+            "explain": "De aardstraal is ongeveer 6371 km, dus het ISS staat maar iets verder van het middelpunt. De zwaartekracht neemt kwadratisch af en is daar nog zo'n 90%. Astronauten zweven door vrije val, niet door afwezigheid van zwaartekracht."
           },
           "pro": {
-            "q": "Een ionenmotor heeft een specifieke impuls van 3.000 s en een chemische motor ongeveer 450 s. Wat betekent dit voor het brandstofverbruik bij gelijke Δv?",
+            "q": "Wat is bij benadering de baansnelheid in een cirkelbaan op 400 km hoogte, met GM = 3,986×10^14 m³/s² en R = 6371 km?",
             "options": [
-              "De ionenmotor heeft veel minder drijfgas nodig, maar levert een veel lagere stuwkracht",
-              "Beide gebruiken evenveel drijfgas",
-              "De ionenmotor werkt alleen in de atmosfeer",
-              "De ionenmotor heeft meer drijfgas nodig, maar levert hogere stuwkracht"
+              "7,7 km/s",
+              "3,9 km/s",
+              "9,8 km/s",
+              "11,2 km/s"
             ],
             "correct": 0,
-            "explain": "Een hogere Isp betekent een hogere uitlaatsnelheid (v_e = Isp·g₀) en dus veel minder drijfgas volgens Tsiolkovsky. De stuwkracht is echter klein, dus de manoeuvres duren maanden."
+            "explain": "v = √(GM/r) met r ≈ 6771 km geeft ongeveer 7,67 km/s. Dat is lager dan de 7,9 km/s van een baan vlak boven het oppervlak, omdat v afneemt met r."
           }
         },
         {
-          "id": "2026-W50-ruimtevaart-3",
+          "id": "2026-W51-ruimtevaart-3",
           "beg": {
-            "q": "Hoe lang duurt het ongeveer voor het ISS om één keer rond de Aarde te vliegen?",
+            "q": "Wat is een gravitatieslinger bij een ruimtesonde?",
             "options": [
-              "Ongeveer 24 uur",
-              "Ongeveer anderhalf uur",
-              "Ongeveer een week",
-              "Ongeveer 10 minuten"
+              "Een manier om snelheid te winnen door langs een planeet te scheren",
+              "Een motor die werkt op zwaartekracht",
+              "Een katapult op de grond die de sonde lanceert",
+              "Een methode om de sonde te laten stoppen in de ruimte"
+            ],
+            "correct": 0,
+            "explain": "De sonde gebruikt de beweging en zwaartekracht van een planeet om sneller te worden zonder veel brandstof. Voyager 2 deed dit bij meerdere reuzenplaneten."
+          },
+          "ama": {
+            "q": "Welke sondes gebruikten gravitatieslingers langs reuzenplaneten om het buitenste zonnestelsel te bereiken?",
+            "options": [
+              "Apollo 11",
+              "Hubble",
+              "De Voyagers",
+              "Sputnik 1"
+            ],
+            "correct": 2,
+            "explain": "Voyager 1 en 2 werden in 1977 gelanceerd en gebruikten Jupiter en Saturnus om door te vliegen naar verder weg. Voyager 2 bezocht ook Uranus en Neptunus."
+          },
+          "pro": {
+            "q": "Wat geldt bij een gravitatieslinger voor de hyperbolische aankomstsnelheid |v_∞| ten opzichte van de planeet?",
+            "options": [
+              "Die is voor en na de passage gelijk in grootte",
+              "Die neemt na de passage af met de planeetsnelheid",
+              "Die neemt na de passage toe met de planeetsnelheid",
+              "Die is na de passage altijd nul"
+            ],
+            "correct": 0,
+            "explain": "In het planeetstelsel is de ontmoeting een elastische verstrooiing, dus |v_∞| blijft behouden en alleen de richting draait. In het heliocentrische stelsel verandert de snelheid door het draaien van v_∞ ten opzichte van de planeetsnelheid."
+          }
+        },
+        {
+          "id": "2026-W51-ruimtevaart-4",
+          "beg": {
+            "q": "Wat is de grootste uitdaging voor astronauten bij een lange reis naar Mars?",
+            "options": [
+              "Straling en lange tijd in een kleine ruimte",
+              "Te veel zuurstof",
+              "Te veel zwaartekracht onderweg",
+              "Lucht die te dik is"
+            ],
+            "correct": 0,
+            "explain": "Buiten het aardmagneetveld is er meer kosmische straling. De reis duurt maanden en de bemanning zit al die tijd samen in een beperkte ruimte."
+          },
+          "ama": {
+            "q": "Wat is een belangrijke reden dat een bemande Marsreis een groter stralingsrisico heeft dan een verblijf op het ISS?",
+            "options": [
+              "Het ISS wordt deels beschermd door het aardmagneetveld",
+              "Mars straalt zelf veel röntgenstraling uit",
+              "De ruimte rond Mars is warmer",
+              "Het ISS draait buiten de zonnewind"
+            ],
+            "correct": 0,
+            "explain": "Het ISS zit in de lage baan binnen de bescherming van de magnetosfeer. Onderweg naar Mars ontbreekt die bescherming, waardoor kosmische straling en zonnestormen meer invloed hebben."
+          },
+          "pro": {
+            "q": "Welke stralingsbron levert tijdens een interplanetaire reis een continue achtergronddosis die moeilijk af te schermen is?",
+            "options": [
+              "Radiogolven van pulsars",
+              "Alleen UV-straling van de Zon",
+              "Galactische kosmische straling met hoogenergetische kernen",
+              "Infraroodstraling van Mars"
+            ],
+            "correct": 2,
+            "explain": "Galactic cosmic rays (GCR) bestaan uit hoogenergetische protonen en zwaardere kernen. Dikke afscherming veroorzaakt secundaire deeltjes en is daarom beperkt effectief."
+          }
+        },
+        {
+          "id": "2026-W51-ruimtevaart-5",
+          "beg": {
+            "q": "Hoe ver ligt Mars minimaal van de Aarde?",
+            "options": [
+              "Ongeveer 5 miljoen km",
+              "Ongeveer 55 miljoen km",
+              "Ongeveer 1 miljard km",
+              "Ongeveer 400 duizend km"
             ],
             "correct": 1,
-            "explain": "Het ISS doet er ongeveer 92 minuten over. Astronauten zien daardoor ongeveer 16 zonsopgangen en zonsondergangen per dag."
+            "explain": "Dat is de kleinste afstand tussen beide planeten, als ze aan dezelfde kant van de Zon staan. Meestal is de afstand veel groter."
           },
           "ama": {
-            "q": "Hoe verandert de omlooptijd van een satelliet als de baanhoogte toeneemt?",
+            "q": "Ongeveer hoe lang duurt een reis naar Mars met een energiezuinige transferbaan?",
             "options": [
-              "De omlooptijd wordt korter",
-              "De omlooptijd blijft gelijk",
-              "De omlooptijd wordt eerst korter en dan langer",
-              "De omlooptijd wordt langer"
+              "Zes tot negen maanden",
+              "Twee jaar",
+              "Twee weken",
+              "Drie dagen"
             ],
-            "correct": 3,
-            "explain": "Volgens de derde wet van Kepler geldt T² ∝ a³. Een hogere baan is dus groter en wordt ook langzamer doorlopen, zodat de omlooptijd stijgt."
+            "correct": 0,
+            "explain": "De Hohmann-achtige banen naar Mars duren zo'n zes tot negen maanden. Snellere banen kosten meer brandstof."
           },
           "pro": {
-            "q": "Welke perturbatie veroorzaakt door de afplatting van de Aarde zorgt voor nodaalprecessie van lage banen en vereist correcties van satellieten?",
+            "q": "Welke eigenschap heeft een Hohmann-transferbaan tussen twee coplanaire cirkelbanen?",
             "options": [
-              "De J2-term van het zwaartekrachtveld",
-              "De Hill-sfeer van de Maan",
-              "Getijdenwrijving in de ionosfeer",
-              "Zonnewind-druk op de aardkern"
-            ],
-            "correct": 0,
-            "explain": "De J2-term beschrijft de equatoriale uitstulping van de Aarde. Deze laat het baanvlak draaien, wat benut wordt bij zonsynchrone banen."
-          }
-        },
-        {
-          "id": "2026-W50-ruimtevaart-4",
-          "beg": {
-            "q": "Wat gebeurt er met het lichaam van astronauten als ze maandenlang in gewichtloosheid leven?",
-            "options": [
-              "Spieren en botten worden zwakker als ze niet trainen",
-              "Ze worden sterker door het zweven",
-              "Ze worden permanent kleiner",
-              "Hun hart stopt met kloppen"
-            ],
-            "correct": 0,
-            "explain": "Zonder het dragen van het eigen gewicht verliezen botten en spieren massa. Daarom trainen astronauten dagelijks ongeveer twee uur."
-          },
-          "ama": {
-            "q": "Welk gezondheidsrisico geldt voor astronauten buiten het beschermende magnetisch veld van de Aarde, zoals op weg naar Mars?",
-            "options": [
-              "Te veel zuurstof in de lucht",
-              "Te hoge luchtdruk",
-              "Hogere blootstelling aan kosmische straling",
-              "Door te sterke zwaartekracht"
-            ],
-            "correct": 2,
-            "explain": "De magnetosfeer van de Aarde schermt veel geladen deeltjes af. Het ISS ligt er nog grotendeels binnen, maar een reis naar Mars niet."
-          },
-          "pro": {
-            "q": "Welk effect van langdurige microzwaartekracht is bij ISS-astronauten gedocumenteerd?",
-            "options": [
-              "Verschuiving van lichaamsvloeistoffen naar het hoofd met oogveranderingen (SANS)",
-              "Verdubbeling van de spiermassa",
-              "Volledig herstel van botdichtheid tijdens de missie",
-              "Groei van het longvolume met 50%"
-            ],
-            "correct": 0,
-            "explain": "Het Spaceflight Associated Neuro-ocular Syndrome hangt samen met een verschuiving van vloeistoffen naar het hoofd. Het kan het zicht beïnvloeden en is een belangrijk aandachtspunt bij lange missies."
-          }
-        },
-        {
-          "id": "2026-W50-ruimtevaart-5",
-          "beg": {
-            "q": "Hoe lang duurde de reis van Apollo 11 naar de Maan ongeveer?",
-            "options": [
-              "Ongeveer drie weken",
-              "Ongeveer drie maanden",
-              "Ongeveer drie dagen",
-              "Ongeveer drie uur"
-            ],
-            "correct": 2,
-            "explain": "Apollo 11 deed er ongeveer 3 dagen, 3 uur en 49 minuten over om in een baan om de Maan te komen. Dat is veel korter dan een reis naar Mars."
-          },
-          "ama": {
-            "q": "Hoe heette het onderdeel van Apollo 11 waarmee Armstrong en Aldrin op de Maan landden?",
-            "options": [
-              "Columbia",
-              "Eagle",
-              "Challenger",
-              "Saturnus V"
+              "Een baan die de Hill-sfeer verlaat",
+              "Twee impulsieve burns en minimale Δv voor een tweeburnovergang",
+              "Eén continue lage-thrust burn",
+              "Drie burns met minimale reistijd"
             ],
             "correct": 1,
-            "explain": "De maanlander heette Eagle en het commandomodule Columbia bleef in een baan met Michael Collins aan boord. Saturnus V was de raket."
-          },
-          "pro": {
-            "q": "Welke methode gebruikten de Apollo-missies voor de vlucht naar de Maan, met een Maanbaanrendez-vous?",
-            "options": [
-              "Lunar Orbit Rendezvous met een aparte maanlander",
-              "Aardbaan-rendez-vous met een tankstation",
-              "Directe landing van het volledige ruimtevaartuig",
-              "Landing met een enorme parachute op de Maan"
-            ],
-            "correct": 0,
-            "explain": "Bij Lunar Orbit Rendezvous daalde alleen een lichte lander af, terwijl het commandomodule in een baan bleef. Dit bespaarde veel massa en brandstof en werd daarom gekozen."
+            "explain": "De Hohmann-overgang gebruikt twee tangentiële burns en is de energiezuinigste tweeburnovergang tussen coplanaire cirkelbanen. Ze is niet de snelste."
           }
         },
         {
-          "id": "2026-W50-ruimtevaart-6",
+          "id": "2026-W51-ruimtevaart-6",
           "beg": {
-            "q": "Waarom kunnen we niet zomaar op elk moment naar Mars vliegen?",
+            "q": "Wat is een voordeel van ionenaandrijving ten opzichte van een gewone chemische raketmotor?",
             "options": [
-              "Aarde en Mars staan maar eens in de ruim twee jaar gunstig ten opzichte van elkaar",
-              "Raketten werken alleen in de zomer",
-              "De zwaartekracht van de Zon is dan te zwak",
-              "Mars is soms uit het zicht verdwenen"
+              "Ze geeft veel meer kracht bij de lancering",
+              "Ze heeft geen enkele energie nodig",
+              "Ze werkt vooral in de atmosfeer van de Aarde",
+              "Ze gebruikt veel minder brandstof voor dezelfde snelheidswinst"
             ],
-            "correct": 0,
-            "explain": "Voor een zuinige reis moet Mars op het juiste moment op de juiste plek staan. Zulke lanceervensters komen ongeveer elke 26 maanden voor."
+            "correct": 3,
+            "explain": "Een ionenmotor stoot deeltjes uit met zeer hoge snelheid, waardoor hij zuinig is. De kracht is wel klein, dus hij werkt alleen in de ruimte en over lange tijd."
           },
           "ama": {
-            "q": "Hoe lang duurt een reis naar Mars met huidige chemische raketten ongeveer?",
+            "q": "Waarom kan een ionenmotor niet worden gebruikt om vanaf het aardoppervlak te lanceren?",
             "options": [
-              "Ongeveer 3 dagen",
-              "Ongeveer 2 weken",
-              "Ongeveer 5 jaar",
-              "Ongeveer 6 tot 9 maanden"
+              "Hij werkt alleen op vloeibare waterstof",
+              "Hij werkt alleen in de buurt van de Zon",
+              "Zijn stuwkracht is veel te klein",
+              "Hij kan niet worden aangezet"
             ],
-            "correct": 3,
-            "explain": "Met zuinige transferbanen duurt een reis ongeveer een half jaar tot negen maanden. De minimale afstand tot Mars is ongeveer 55 miljoen km, maar de reisbaan is veel langer."
+            "correct": 2,
+            "explain": "Ionenmotoren leveren slechts milli- tot decinewtons stuwkracht. Dat is veel minder dan het gewicht van een raket, maar over maanden bouwt de snelheid op."
           },
           "pro": {
-            "q": "Welke transferbaan wordt gewoonlijk voor Marsmissies gekozen om Δv te minimaliseren?",
+            "q": "Wat geldt bij de raketvergelijking Δv = v_e ln(m₀/m_f) voor motoren met hoge Isp?",
             "options": [
-              "Een rechte lijn naar Mars",
-              "Een retrograde baan rond de Zon",
-              "Een baan eerst naar Jupiter",
-              "Een Hohmann-achtige transfer in een lanceervenster van ongeveer 26 maanden"
+              "De Δv neemt af naarmate Isp toeneemt",
+              "Er is altijd evenveel brandstof nodig",
+              "De Δv is onafhankelijk van v_e",
+              "Voor gelijke Δv is een kleinere brandstofmassafractie nodig"
             ],
             "correct": 3,
-            "explain": "De Hohmann-transfer is energetisch het zuinigst en vereist een bepaalde fasehoek tussen Aarde en Mars. De synodische periode van ongeveer 26 maanden bepaalt de lanceervensters."
+            "explain": "v_e = Isp·g₀, dus hogere Isp geeft meer Δv per kilogram brandstof. De massaverhouding m₀/m_f kan kleiner zijn voor dezelfde Δv."
+          }
+        },
+        {
+          "id": "2026-W51-ruimtevaart-7",
+          "beg": {
+            "q": "Waar staat de James Webb-telescoop in de ruimte?",
+            "options": [
+              "Op ongeveer 1,5 miljoen km van de Aarde bij punt L2",
+              "Op de Maan",
+              "In een lage baan om de Aarde zoals het ISS",
+              "In een baan om Mars"
+            ],
+            "correct": 0,
+            "explain": "Bij L2 blijft de telescoop mee draaien met de Aarde om de Zon. Zon, Aarde en Maan staan daar steeds aan dezelfde kant, wat afscherming makkelijker maakt."
+          },
+          "ama": {
+            "q": "Waarom is L2 een geschikte plek voor telescopen zoals JWST?",
+            "options": [
+              "Er is geen zwaartekracht van de Zon",
+              "Zon, Aarde en Maan staan er steeds in dezelfde richting",
+              "De Maan blokkeert er de zon",
+              "De baan is erg dicht bij de Aarde"
+            ],
+            "correct": 1,
+            "explain": "Door de vaste richting kan één zonneschild de hitte van alle drie afschermen. Het blijft ook koel genoeg voor infraroodwaarnemingen."
+          },
+          "pro": {
+            "q": "Wat geldt voor de collineaire Lagrangepunten zoals L2 in het Zon-Aarde-systeem?",
+            "options": [
+              "Ze zijn dynamisch instabiel, dus station-keeping is nodig",
+              "Ze liggen binnen de Hill-sfeer van de Maan",
+              "Ze zijn alleen stabiel voor lage Isp",
+              "Ze zijn stabiel zoals L4 en L5"
+            ],
+            "correct": 0,
+            "explain": "L1, L2 en L3 zijn zadelpunten: kleine afwijkingen groeien exponentieel. Ruimtevaartuigen in halo-banen rond L2 hebben daarom af en toe kleine correcties nodig."
           }
         }
       ]
     }
   },
   "dagvragen": [
+    {
+      "datum": "2026-12-14",
+      "slug": "apod-2026-december-14-wings-of-the-seagull-nebula",
+      "titel": "Diepe opname toont dat de Meeuwnevel twee paar vleugels heeft",
+      "beg": {
+        "q": "Waarom gloeien de grote vleugels van de Meeuwnevel op de foto rood?",
+        "options": [
+          "Het gas in de nevel is waterstof, dat rood licht uitzendt als energierijke straling het opwindt",
+          "De nevel beweegt zo snel van ons af dat al het licht rood wordt",
+          "Het stof in de nevel wordt rood doordat het langs de aardatmosfeer schuurt",
+          "De vleugels bestaan uit rode sterren die dicht op elkaar staan"
+        ],
+        "correct": 0,
+        "explain": "Waterstofatomen die energie opnemen van straling, sturen die weer uit als licht in een karakteristieke dieprode kleur. Zulke gloeiende waterstofwolken zijn de bekendste rode nevels aan de hemel."
+      },
+      "ama": {
+        "q": "Welk proces geeft de rode vleugels hun kleur, en bij welke golflengte ligt die straling?",
+        "options": [
+          "Zuurstofemissie bij ongeveer 501 nanometer, wat groenblauw licht geeft",
+          "Warmtestraling van stof bij ongeveer 10 micrometer, wat infrarood is",
+          "Waterstofemissie (H-alfa) bij ongeveer 656 nanometer",
+          "Weerkaatst sterlicht aan stofkorrels, wat vooral blauw licht geeft"
+        ],
+        "correct": 2,
+        "explain": "De rode kleur komt van de H-alfa-lijn van waterstof bij 656,3 nm. Die lijn valt precies in het rood, en daarom zijn veel emissienevels op foto's rood. Zuurstof geeft groenblauw, weerkaatsend stof geeft blauw, en warmtestraling van stof is voor ons oog onzichtbaar."
+      },
+      "pro": {
+        "q": "Welke waterstofovergang levert de dieprode emissielijn waarmee zulke nevelstructuren worden afgebeeld?",
+        "options": [
+          "De hyperfijnovergang van de grondtoestand bij 21 cm",
+          "De Balmer-alfa-overgang van n=3 naar n=2 bij 656,3 nm",
+          "De Lyman-alfa-overgang van n=2 naar n=1 bij 121,6 nm",
+          "De Balmer-bèta-overgang van n=4 naar n=2 bij 486,1 nm"
+        ],
+        "correct": 1,
+        "explain": "H-alfa is de overgang van n=3 naar n=2 (Balmer-reeks) bij 656,3 nm. In ioniserende gebieden ontstaat hij vooral doordat ionen en elektronen recombineren en het elektron via lagere niveaus naar beneden valt. Lyman-alfa ligt in het ultraviolet, H-bèta is blauwgroen en de 21 cm-lijn is radiostraling."
+      }
+    },
     {
       "datum": "2026-12-13",
       "slug": "apod-2026-december-13-geminid-meteors-over-magic-telescopes",
@@ -1930,45 +2004,7 @@
         "correct": 2,
         "explain": "De werkzame doorsnede bij Rayleigh-verstrooiing is evenredig met λ^-4, dus (650/450)^4 ≈ 4,3. Over de lange weg door de atmosfeer bij een lage zon telt dat verschil zwaar op, waardoor het licht dat de bergtop bereikt sterk is verrood."
       }
-    },
-    {
-      "datum": "2026-11-29",
-      "slug": "apod-2026-november-29-barnard-68-dark-molecular-cloud",
-      "titel": "Barnard 68: het donkere 'gat' in de hemel waar een nieuwe ster kan ontstaan",
-      "beg": {
-        "q": "Waarom kunnen astronomen met een infraroodcamera wel door een donkere wolk als Barnard 68 heen kijken, terwijl dat met het blote oog niet lukt?",
-        "options": [
-          "Infraroodlicht is sneller dan zichtbaar licht en schiet daardoor door de wolk",
-          "Infraroodcamera's maken de wolk zelf lichter door hem te verwarmen",
-          "Infraroodlicht heeft een langere golflengte en wordt veel minder door stofdeeltjes tegengehouden",
-          "In infrarood is de wolk doorzichtig omdat hij daarin zelf geen stof bevat"
-        ],
-        "correct": 2,
-        "explain": "Stofdeeltjes houden licht met een korte golflengte, zoals zichtbaar licht, veel beter tegen dan infraroodlicht met een langere golflengte. Daarom kijkt bijvoorbeeld de James Webb-telescoop met infrarood dwars door stofwolken heen. Alle soorten licht reizen in vacuüm even snel."
-      },
-      "ama": {
-        "q": "Waarom wordt het licht van achtergrondsterren door het stof in Barnard 68 sterk verzwakt in zichtbaar licht, maar veel minder in nabij-infrarood?",
-        "options": [
-          "Het moleculaire gas zendt in infrarood juist extra licht uit dat de verzwakking opheft",
-          "Stofdeeltjes verstrooien en absorberen korte golflengtes veel efficiënter dan lange golflengtes",
-          "Sterren zenden achter een wolk bij voorkeur infraroodlicht uit",
-          "Infraroodstraling wordt door de zwaartekracht van de wolk naar ons toe gebogen"
-        ],
-        "correct": 1,
-        "explain": "De extinctie door stof neemt sterk af met toenemende golflengte, omdat de stofkorrels klein zijn, ongeveer van de orde van de golflengte van zichtbaar licht. Daardoor schijnt een ster in het infrarood veel minder verzwakt door de wolk. Door die verzwakking te meten kunnen astronomen ook de stofverdeling in de wolk in kaart brengen."
-      },
-      "pro": {
-        "q": "Welke eigenschap van interstellair stof verklaart dat de extinctie A_λ in een donkere wolk als Barnard 68 sterk afneemt van optisch naar nabij-infrarood?",
-        "options": [
-          "Het stof is bij infrarode golflengtes volledig geïoniseerd en daardoor transparant",
-          "Het stof koelt af tot onder de 3 K, waardoor het infrarood niet meer absorbeert",
-          "De Doppler-roodverschuiving door de wolk verplaatst het licht uit het absorberende bereik",
-          "De korrelgrootte is vergelijkbaar met of kleiner dan optische golflengtes, waardoor de extinctiedoorsnede bij langere golflengtes afneemt"
-        ],
-        "correct": 3,
-        "explain": "Voor korrels met een grootte rond of onder de golflengte neemt de extinctiedoorsnede sterk af met toenemende golflengte, ruwweg als een afnemende machtswet. Daardoor is A_K maar een klein deel van A_V, en lichten achtergrondsterren in nabij-infrarood wel door de wolk heen. De kleurverandering van die sterren wordt gebruikt om de kolomdichtheid van het stof te meten."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-13T07:28:57.301Z"
+  "bijgewerkt": "2026-12-14T07:29:17.169Z"
 }
