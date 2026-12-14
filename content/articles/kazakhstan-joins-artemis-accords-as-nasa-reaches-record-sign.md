@@ -4,13 +4,13 @@ excerpt: "Kazachstan is als 79e land toegetreden tot de Artemis Accords, de inte
 category: "missies"
 author: "Redactie NightGazer"
 publishedAt: "2026-12-14T07:18:47.029Z"
-featured: false
+featured: "false"
 tags: []
 source: "NASA"
 sourceUrl: "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
-imageUrl: ""
-imageAlt: ""
-imageCredit: ""
+imageUrl: "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004.jpg"
+imageAlt: "Kazachstan tekent Artemis Accords: recordjaar met twintig nieuwe landen"
+imageCredit: "NASA"
 kernpunten: ["Kazachstan is als 79e land toegetreden tot de Artemis Accords, de afspraken voor veilige en transparante ruimteverkenning.","Met twintig nieuwe ondertekenaars is 2026 een recordjaar voor de in 2020 gestarte afspraken.","De ondertekening bouwt voort op ruim dertig jaar samenwerking via de lanceerbasis Bajkonoer."]
 kerncijfers: [{"waarde":"79e","eenheid":"","label":"land dat Accords tekent"},{"waarde":"26","eenheid":"jaar","label":"ISS onafgebroken bemand"}]
 citaat: {"tekst":"Kazachstan staat vanaf het allereerste begin centraal in de reis van de mensheid naar de ruimte","wie":"Jared Isaacman, NASA-administrator"}
