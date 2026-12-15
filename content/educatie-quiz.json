@@ -1474,6 +1474,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-12-15",
+      "slug": "apod-2026-december-12-phaethons-brood",
+      "titel": "Phaethon en zijn 'kroost': de planetoïde achter de Geminiden",
+      "beg": {
+        "q": "Waarom lijken de vallende sterren van een meteorenzwerm als de Geminiden allemaal vanuit hetzelfde punt aan de hemel te komen?",
+        "options": [
+          "Omdat de deeltjes van de zwerm in vrijwel dezelfde richting door de ruimte bewegen",
+          "Omdat de maan de deeltjes naar één plek in de lucht trekt",
+          "Omdat onze ogen vanzelf naar het helderste punt aan de hemel kijken",
+          "Omdat alle vallende sterren echt uit één ster in de Tweelingen worden weggeschoten"
+        ],
+        "correct": 0,
+        "explain": "Alle deeltjes van een zwerm bewegen ongeveer evenwijdig. Net als bij rails die in de verte samenkomen, lijken hun sporen daardoor vanuit één punt te komen, de radiant. Dat punt ligt bij de Geminiden in het sterrenbeeld Tweelingen."
+      },
+      "ama": {
+        "q": "Wat verklaart waarom de meteoorsporen van de Geminiden terugwijzen naar één radiant in de Tweelingen?",
+        "options": [
+          "De aarde draait zo dat alle meteoren vanaf het zuidelijke halfrond worden aangetrokken",
+          "De meteoroïden bewegen vrijwel evenwijdig, en het perspectief laat die banen vanuit één punt lijken uit te waaieren",
+          "De deeltjes komen werkelijk uit de sterren van de Tweelingen, op enkele lichtjaren afstand",
+          "Het magnetische veld van de aarde buigt de deeltjes naar de Tweelingen"
+        ],
+        "correct": 1,
+        "explain": "De meteoroïden van de stroom van Phaethon trekken in vrijwel dezelfde richting door de ruimte. Door perspectief lijken evenwijdige banen vanuit één verdwijnpunt te komen. Meteoren zijn dus lokale verschijnselen in onze atmosfeer en hebben niets met de sterren erachter te maken."
+      },
+      "pro": {
+        "q": "Waarom convergeren de geometrisch bijna evenwijdige banen van Geminiden-meteoroïden op de hemelbol in één radiant?",
+        "options": [
+          "Perspectief: bijna parallelle snelheidsvectoren hebben een gemeenschappelijk verdwijnpunt op de hemelbol, de radiant",
+          "De aardse atmosfeer breekt het binnenkomende licht zodat alle sporen naar één punt buigen",
+          "Alle meteoroïden hebben exact dezelfde snelheid en dus dezelfde ingangshoek in elke plaats op aarde",
+          "De deeltjes worden door stralingsdruk van de zon vanuit één punt uitgestoten"
+        ],
+        "correct": 0,
+        "explain": "Bij vrijwel gelijke heliocentrische snelheidsvectoren geldt dat de banen, vanaf de aarde gezien, naar hetzelfde verdwijnpunt wijzen: de radiant. Die ligt in de richting waaruit de stroom komt, hier in de Tweelingen. De plaats van de radiant volgt dus uit de baan van de moederplaneetoïde Phaethon en de baan van de aarde."
+      }
+    },
+    {
       "datum": "2026-12-14",
       "slug": "apod-2026-december-14-wings-of-the-seagull-nebula",
       "titel": "Diepe opname toont dat de Meeuwnevel twee paar vleugels heeft",
@@ -1966,45 +2004,7 @@
         "correct": 1,
         "explain": "In het nabije infrarood volgt de extinctie ongeveer een machtswet met index rond -1,7. De extinctie in de K-band is daardoor slechts ongeveer 10% van die in de V-band. Door de roodverkleuring van achtergrondsterren in meerdere banden te meten, kun je de kolomdichtheid van het stof in kaart brengen."
       }
-    },
-    {
-      "datum": "2026-11-30",
-      "slug": "alpenglow-bathes-himalayas-in-gold",
-      "titel": "Astronaut fotografeert gouden alpengloed op de Himalaya vanuit het ISS",
-      "beg": {
-        "q": "Waarom zorgt een laag sneeuw ervoor dat alpengloed op een berg beter te zien is dan op kale rots?",
-        "options": [
-          "Sneeuw trekt het blauwe licht uit de lucht naar zich toe",
-          "Sneeuw geeft zelf warmte en licht af in de schemering",
-          "Sneeuw maakt de lucht boven de berg dunner",
-          "Sneeuw kaatst veel meer zonlicht terug dan kale rots"
-        ],
-        "correct": 3,
-        "explain": "Sneeuw is wit en weerkaatst veel meer zichtbaar licht dan donkere rotsen of begroeiing. Daardoor vangt jouw oog of camera meer van het laatste gouden zonlicht op. Dat is ook de reden dat verse sneeuw zo fel kan schitteren in de zon."
-      },
-      "ama": {
-        "q": "Waarom verandert het zonlicht in de avond van wit naar geel, oranje en rood als de zon dicht bij de horizon staat?",
-        "options": [
-          "Het licht legt een langere weg door de lucht af, waardoor blauw grotendeels wordt weggestrooid",
-          "Stofdeeltjes in de lucht zetten blauw licht om in rood licht",
-          "De aarde draait ssneller waardoor de golflengte van het licht langer wordt",
-          "De zon zelf koelt af en straalt daardoor minder blauw licht uit"
-        ],
-        "correct": 0,
-        "explain": "Bij een lage zon doorkruist het licht veel meer atmosfeer, en gasmoleculen strooien vooral de korte, blauwe golflengten weg uit de lichtbundel. Wat overblijft is geel, oranje en rood. De zon zelf verandert daarbij niet van temperatuur."
-      },
-      "pro": {
-        "q": "Met welke factor wordt blauw licht van 450 nm door Rayleigh-verstrooiing ongeveer sterker verstrooid dan rood licht van 650 nm?",
-        "options": [
-          "Ongeveer 1,4 keer",
-          "Ongeveer 2,1 keer",
-          "Ongeveer 4,3 keer",
-          "Ongeveer 18 keer"
-        ],
-        "correct": 2,
-        "explain": "De werkzame doorsnede bij Rayleigh-verstrooiing is evenredig met λ^-4, dus (650/450)^4 ≈ 4,3. Over de lange weg door de atmosfeer bij een lage zon telt dat verschil zwaar op, waardoor het licht dat de bergtop bereikt sterk is verrood."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-14T07:29:17.169Z"
+  "bijgewerkt": "2026-12-15T03:49:22.379Z"
 }
