@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-14T07:44:18.649Z",
+    "lastUpdated": "2026-12-15T04:02:03.860Z",
     "autoUpdated": [
-      "ussf-xxx-th-4"
+      "blacksky-gen-3-6"
     ]
   },
   "missions": [
@@ -3805,25 +3805,25 @@
       "name": "BlackSky Gen-3 6",
       "agency": "Rocket Lab",
       "agencyColor": "#c080ff",
-      "status": "gepland",
+      "status": "voltooid",
       "soort": "lancering",
       "launched": "14 dec 2026",
       "objective": "Lancering van BlackSky Gen-3-aardobservatiesatellieten naar een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 14 dec 2026",
+      "highlight": "Gelanceerd op 14 dec 2026 met Electron",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
       "description": "Rocket Lab zet met de Electron-raket een nieuwe generatie BlackSky Gen-3-aardobservatiesatellieten in een lage baan om de aarde. De Gen-3-satellieten vertegenwoordigen de nieuwste lichting in BlackSky's commerciële beeldvormingsconstellatie en bieden verbeterde resolutie en revisitfrequentie ten opzichte van hun voorgangers. BlackSky levert realtime geospatiale inlichtingen aan overheids- en commerciële klanten wereldwijd. De missie onderstreept opnieuw de rol van Rocket Lab als een van de meest actieve kleine lanceerders voor commerciële aardobservatiebedrijven.",
       "vehicle": "Electron",
-      "launchSite": "Unknown Pad",
+      "launchSite": "Rocket Lab Launch Complex 1A",
       "duration": "Onbekend",
       "distanceKm": "Onbekend",
       "missionUrl": "https://www.blacksky.com/",
       "timeline": [
         {
           "date": "14 dec 2026",
-          "event": "Geplande lancering van BlackSky Gen-3 6"
+          "event": "Gelanceerd"
         }
       ],
       "facts": [],
@@ -4285,10 +4285,10 @@
       "agencyColor": "#c080ff",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "15 dec 2026",
+      "launched": "16 dec 2026",
       "objective": "Suborbital testvlucht onder het HASTE-programma van Rocket Lab.",
       "body": "Aardeomloopbaan",
-      "highlight": "Lancering gepland: 15 dec 2026",
+      "highlight": "Lancering gepland: 16 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
@@ -4300,7 +4300,7 @@
       "missionUrl": "",
       "timeline": [
         {
-          "date": "15 dec 2026",
+          "date": "16 dec 2026",
           "event": "Geplande lancering van HASTE | Leidos-3"
         }
       ],
@@ -5338,7 +5338,7 @@
         "aardeomloopbaan"
       ],
       "_lastClaudeAttempt": {
-        "at": "2026-11-14T14:29:37.998Z",
+        "at": "2026-12-15T04:02:03.855Z",
         "reden": "geen-beschrijving"
       }
     },
@@ -5377,7 +5377,7 @@
         "aardeomloopbaan"
       ],
       "_lastClaudeAttempt": {
-        "at": "2026-11-14T14:29:37.998Z",
+        "at": "2026-12-15T04:02:03.855Z",
         "reden": "geen-beschrijving"
       }
     },
@@ -6681,11 +6681,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
-      "launchPrecision": "Month",
+      "launched": "20 dec 2026",
+      "launchPrecision": "Minute",
       "objective": "Lancering van Starlink-satellieten naar Low Earth Orbit met de Starship-raket.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: december 2026",
+      "highlight": "Lancering gepland: 20 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -6697,7 +6697,7 @@
       "missionUrl": "https://www.spacex.com/",
       "timeline": [
         {
-          "date": "december 2026",
+          "date": "20 dec 2026",
           "event": "Geplande lancering van Starlink Group 31-3 (Starship Flight 16)"
         }
       ],
