@@ -1474,6 +1474,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-12-16",
+      "slug": "apod-2026-december-14-wings-of-the-seagull-nebula",
+      "titel": "Diepe opname toont dat de Meeuwnevel twee paar vleugels heeft",
+      "beg": {
+        "q": "Waarom kan een explosie van een zware ster ervoor zorgen dat er later nieuwe sterren ontstaan?",
+        "options": [
+          "De schokgolf drukt gaswolken samen, waardoor dichte klonten kunnen ontstaan die onder hun eigen zwaartekracht ineenstorten",
+          "De schokgolf blaast al het gas weg, zodat er ruimte vrijkomt voor nieuwe sterren",
+          "De explosie maakt het gas in de omgeving koud en weegt het gas daardoor minder",
+          "De explosie slaat stukken uit de ster die direct als nieuwe sterren verder vliegen"
+        ],
+        "correct": 0,
+        "explain": "Een schokgolf van een supernova perst gas samen. Op de dichtste plekken wint de zwaartekracht het van de druk, waardoor het gas ineenstort tot nieuwe sterren. Zo zet de dood van de ene generatie sterren de geboorte van de volgende in gang."
+      },
+      "ama": {
+        "q": "Wat is de rol van een supernova-schokgolf bij het ontstaan van nieuwe sterren in een gaswolk zoals de Meeuwnevel?",
+        "options": [
+          "De schokgolf verhit het gas zo sterk dat het niet meer kan samenklonteren en sterren dus voorkomt",
+          "De schokgolf laat het gas sneller draaien, waardoor het in één keer een ster vormt",
+          "De schokgolf drukt het gas samen, waardoor dichte klonten onder hun eigen zwaartekracht kunnen instorten",
+          "De schokgolf splitst waterstofatomen in protonen en neutronen, die daarna sterren vormen"
+        ],
+        "correct": 2,
+        "explain": "Door compressie van het gas ontstaan dichte gebieden waar de zwaartekracht de gasdruk kan overwinnen, waarna instorting en stervorming volgen. Dit proces heet getriggerde stervorming en wordt in veel nevels gezien."
+      },
+      "pro": {
+        "q": "Welk mechanisme maakt dat een supernova-schokgolf die een bestaande gaswand raakt stervorming kan aanzwengelen?",
+        "options": [
+          "Compressie vergroot de dichtheid en verlaagt de kritieke Jeans-massa, zodat klonten gravitationeel instabiel kunnen worden",
+          "De schokgolf ioniseert al het waterstof, waardoor de gasdruk verdwijnt en het gas vrij valt",
+          "De schokgolf voegt magnetische velden toe die de zwaartekracht in het gas opheffen",
+          "De schokgolf verhoogt de temperatuur zodat de Jeans-massa toeneemt en grotere wolken sneller instorten"
+        ],
+        "correct": 0,
+        "explain": "De Jeans-massa schaalt ruwweg met T^(3/2) en ρ^(-1/2). Sterke compressie, zeker met efficiënte koeling, verlaagt die massa, waardoor klonten gravitationeel instabiel worden en kunnen instorten tot sterren."
+      }
+    },
+    {
       "datum": "2026-12-15",
       "slug": "apod-2026-december-12-phaethons-brood",
       "titel": "Phaethon en zijn 'kroost': de planetoïde achter de Geminiden",
@@ -1966,45 +2004,7 @@
         "correct": 1,
         "explain": "Rayleigh-verstrooiing aan deeltjes veel kleiner dan de golflengte is evenredig met λ⁻⁴. Blauw wordt daardoor ruwweg een factor 5 tot 6 sterker verstrooid dan rood. Bij een lange weg door de lucht, zoals bij lage zonnestand, blijft het directe licht daardoor rood."
       }
-    },
-    {
-      "datum": "2026-12-02",
-      "slug": "apod-2026-november-29-barnard-68-dark-molecular-cloud",
-      "titel": "Barnard 68: het donkere 'gat' in de hemel waar een nieuwe ster kan ontstaan",
-      "beg": {
-        "q": "Waarom kunnen infraroodcamera's wel door een donkere stofwolk heen kijken, terwijl onze ogen dat niet kunnen?",
-        "options": [
-          "Infraroodlicht heeft een langere golflengte en wordt veel minder door stofdeeltjes tegengehouden.",
-          "Infraroodlicht is veel feller dan zichtbaar licht en overstemt het stof.",
-          "Infraroodcamera's maken de sterren achter de wolk groter, zodat ze door het stof heen breken.",
-          "Infraroodcamera's zenden zelf een sterke straal uit die het stof wegblaast."
-        ],
-        "correct": 0,
-        "explain": "Stofdeeltjes houden zichtbaar licht goed tegen, maar licht met een langere golflengte, zoals infrarood, gaat er grotendeels doorheen. Daarom ziet de James Webb-telescoop sterren en planeten ontstaan in wolken die er in zichtbaar licht pikzwart uitzien."
-      },
-      "ama": {
-        "q": "Waarom lijkt Barnard 68 in zichtbaar licht een zwart gat in de sterrenhemel, terwijl de achtergrondsterren in het infrarood wel zichtbaar zijn?",
-        "options": [
-          "Het stof verzwakt zichtbaar licht sterk, maar infraroodlicht met zijn langere golflengte veel minder.",
-          "Infraroodcamera's filteren de wolk er digitaal uit, waardoor alleen de sterren overblijven.",
-          "De wolk zendt zelf infraroodstraling uit die de achtergrondsterren oplicht, maar geen zichtbaar licht.",
-          "In het infrarood bevindt de wolk zich op een andere afstand dan in zichtbaar licht."
-        ],
-        "correct": 0,
-        "explain": "Stofkorrels van ongeveer de grootte van de golflengte van zichtbaar licht absorberen en verstrooien dat licht erg effectief. Infraroodlicht heeft een langere golflengte en wordt veel minder verzwakt. Hoeveel het sterlicht in het infrarood verzwakt, laat bovendien zien hoeveel stof er in de wolk zit."
-      },
-      "pro": {
-        "q": "Hoe verloopt de interstellaire extinctie in het nabije infrarood ruwweg als functie van de golflengte, waardoor extinctiemetingen in meerdere banden de stofkolomdichtheid van een wolk als Barnard 68 kunnen bepalen?",
-        "options": [
-          "Ze is onafhankelijk van de golflengte (grijze extinctie), dus alleen de totale hoeveelheid stof telt.",
-          "Ze neemt af met ongeveer λ^-1,7, zodat A_K ruwweg een tiende van A_V is.",
-          "Ze neemt toe met de golflengte, zodat infrarood sterker verzwakt wordt dan zichtbaar licht.",
-          "Ze neemt af met ongeveer λ^-4, zoals bij Rayleigh-verstrooiing door gasmoleculen."
-        ],
-        "correct": 1,
-        "explain": "In het nabije infrarood volgt de extinctie ongeveer een machtswet met index rond -1,7. De extinctie in de K-band is daardoor slechts ongeveer 10% van die in de V-band. Door de roodverkleuring van achtergrondsterren in meerdere banden te meten, kun je de kolomdichtheid van het stof in kaart brengen."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-15T03:49:22.379Z"
+  "bijgewerkt": "2026-12-16T03:41:00.190Z"
 }
