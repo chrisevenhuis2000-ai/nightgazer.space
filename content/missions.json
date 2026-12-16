@@ -1,9 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-15T04:02:03.860Z",
-    "autoUpdated": [
-      "blacksky-gen-3-6"
-    ]
+    "lastUpdated": "2026-12-16T03:10:26.705Z",
+    "autoUpdated": []
   },
   "missions": [
     {
@@ -1639,10 +1637,10 @@
       "agencyColor": "#c080ff",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "21 dec 2026",
       "objective": "Demonstratie van een volledig cryogeen vloeistofbeheersysteem in een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 21 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
@@ -1654,7 +1652,7 @@
       "missionUrl": "",
       "timeline": [
         {
-          "date": "2026",
+          "date": "21 dec 2026",
           "event": "Geplande lancering van LOXSAT 1"
         }
       ],
@@ -1674,7 +1672,7 @@
         "photon-leo"
       ],
       "_lastClaudeUpdate": "2026-09-28T16:14:46.815Z",
-      "launchPrecision": "Year"
+      "launchPrecision": "Minute"
     },
     {
       "id": "mtg-i2",
