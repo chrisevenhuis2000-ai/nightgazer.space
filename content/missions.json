@@ -1,7 +1,9 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-16T03:10:26.705Z",
-    "autoUpdated": []
+    "lastUpdated": "2026-12-17T07:44:08.125Z",
+    "autoUpdated": [
+      "ussf-xxx-r-8"
+    ]
   },
   "missions": [
     {
@@ -4313,7 +4315,7 @@
         "suborbital",
         "leidos"
       ],
-      "launchPrecision": "Hour",
+      "launchPrecision": "Minute",
       "_lastClaudeUpdate": "2026-12-09T22:44:48.411Z"
     },
     {
@@ -6715,13 +6717,13 @@
       "name": "USSF-xxx (\"R-8\")",
       "agency": "SpaceX",
       "agencyColor": "#3dcfdf",
-      "status": "gepland",
+      "status": "actief",
       "soort": "lancering",
       "launched": "17 dec 2026",
-      "launchPrecision": "Minute",
+      "launchPrecision": "Second",
       "objective": "Lancering van een batch geclassificeerde Starshield-satellieten voor het SDN Backbone-programma.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 17 dec 2026",
+      "highlight": "Gelanceerd op 17 dec 2026 — missie in bedrijf",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -6734,7 +6736,7 @@
       "timeline": [
         {
           "date": "17 dec 2026",
-          "event": "Geplande lancering van USSF-xxx (\"R-8\")"
+          "event": "Gelanceerd"
         }
       ],
       "facts": [],
