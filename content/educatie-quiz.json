@@ -1474,6 +1474,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-12-17",
+      "slug": "apod-2026-december-17-geminids-between-winter-walnut-trees",
+      "titel": "Geminiden schieten tussen kale walnotenbomen door",
+      "beg": {
+        "q": "Waarom lijken alle vallende sterren van een meteorenzwerm uit één punt aan de hemel te komen?",
+        "options": [
+          "Alle stofdeeltjes ontstaan echt op één plek, vlak boven de aarde",
+          "De camera of het oog vervormt het beeld naar het midden toe",
+          "De sterren in Tweelingen schieten zelf stof naar de aarde",
+          "Het is een perspectiefeffect: de stofdeeltjes bewegen in bijna parallelle banen, net als sneeuwvlokken in een autolamp"
+        ],
+        "correct": 3,
+        "explain": "Parallelle banen lijken door perspectief vanuit één punt te komen, zoals sneeuwvlokken of regendruppels voor een rijdende auto. Dat punt heet het radiant en geeft de zwerm zijn naam, zoals de Geminiden uit Tweelingen (Gemini)."
+      },
+      "ama": {
+        "q": "Wat is het bijzondere aan de herkomst van de Geminiden, vergeleken met de meeste meteorenzwermen?",
+        "options": [
+          "Het stof komt van de planetoïde 3200 Phaethon in plaats van van een komeet",
+          "Het stof komt van de Zon zelf",
+          "Het stof komt van een maan van Jupiter",
+          "Het stof is afkomstig van een exploderende ster"
+        ],
+        "correct": 0,
+        "explain": "De meeste zwermen ontstaan als de aarde door het stofspoor van een komeet trekt. De Geminiden komen van de planetoïde 3200 Phaethon, wat laat zien dat de grens tussen planetoïden en kometen vager is dan gedacht."
+      },
+      "pro": {
+        "q": "Waarom is een meteorenzwerm met als bron de planetoïde 3200 Phaethon wetenschappelijk opvallend?",
+        "options": [
+          "Meteoroïden van planetoïden verbranden nooit in de dampkring",
+          "Een zwerm kan alleen ontstaan uit materiaal van buiten het zonnestelsel",
+          "Planetoïden gelden doorgaans niet als bron van meteoroïdenstromen, omdat die meestal ontstaan door gasuitstoot van kometen",
+          "Planetoïden hebben een baan die nooit de baan van de aarde kruist, dus een zwerm is onmogelijk"
+        ],
+        "correct": 2,
+        "explain": "Meteoroïdenstromen ontstaan meestal doordat een komeet bij zonsnadering stof meevoert met zijn uitgestoten gas. Phaethon is geclassificeerd als planetoïde maar laat toch een stofspoor achter, wat wijst op een vloeiende overgang tussen planetoïden en kometen."
+      }
+    },
+    {
       "datum": "2026-12-16",
       "slug": "apod-2026-december-14-wings-of-the-seagull-nebula",
       "titel": "Diepe opname toont dat de Meeuwnevel twee paar vleugels heeft",
@@ -1966,45 +2004,7 @@
         "correct": 1,
         "explain": "Door de vrijwel verwaarloosbare obliquiteit komt de zon bij hoge breedtegraden nooit boven de kraterrand uit, dus blijft de bodem in permanente schaduw. Omdat Mercurius vrijwel geen atmosfeer heeft, wordt er ook geen warmte aangevoerd. Mercurius zit trouwens in een 3:2-resonantie, geen 1:1."
       }
-    },
-    {
-      "datum": "2026-12-03",
-      "slug": "alpenglow-bathes-himalayas-in-gold",
-      "titel": "Astronaut fotografeert gouden alpengloed op de Himalaya vanuit het ISS",
-      "beg": {
-        "q": "Waarom kleuren bergtoppen vlak voor zonsondergang goudkleurig of oranje?",
-        "options": [
-          "Het gesteente van de toppen bevat goud dat het zonlicht weerkaatst",
-          "De maan beschijnt de toppen en geeft ze een gouden kleur",
-          "Het zonlicht legt een lange weg door de lucht af, waardoor vooral gele, oranje en rode lichtkleuren overblijven",
-          "De bergen verwarmen overdag zo sterk dat ze 's avonds zelf goud gaan gloeien"
-        ],
-        "correct": 2,
-        "explain": "Als de zon laag staat, moet het licht veel meer lucht door. Blauw licht wordt onderweg weggestrooid en de gele, oranje en rode kleuren blijven over. Dat is ook de reden dat de avondzon bij ons rood kleurt."
-      },
-      "ama": {
-        "q": "Welk proces zorgt ervoor dat zonlicht bij een lage zonnestand geel tot rood lijkt?",
-        "options": [
-          "Gasmoleculen verstrooien de korte, blauwe golflengten sterker, zodat vooral lange golflengten overblijven",
-          "Het licht wordt door de ozonlaag omgezet in infrarood licht",
-          "De atmosfeer absorbeert alle groene en gele golflengten volledig",
-          "De golflengte van het zonlicht wordt langer doordat de aarde draait"
-        ],
-        "correct": 0,
-        "explain": "Bij een lage zonnestand legt het licht een lang pad door de atmosfeer af. Moleculen verstrooien blauw licht veel sterker dan rood licht. Hetzelfde effect maakt de lucht overdag blauw."
-      },
-      "pro": {
-        "q": "Welke afhankelijkheid van de verstrooiing verklaart de roodverkleuring van zonlicht langs een lang pad door de atmosfeer?",
-        "options": [
-          "De brekingsindex van lucht is voor rood licht hoger, waardoor rood langer door de dampkring reist",
-          "Rayleigh-verstrooiing aan moleculen neemt toe met λ⁻⁴, zodat blauw licht sterker uit de bundel wordt verstrooid dan rood",
-          "Rayleigh-verstrooiing neemt toe met λ⁴, zodat rood licht het sterkst uit de bundel verdwijnt",
-          "Comptonverstrooiing aan vrije elektronen verlaagt de energie van fotonen tot het rode bereik"
-        ],
-        "correct": 1,
-        "explain": "Rayleigh-verstrooiing aan deeltjes veel kleiner dan de golflengte is evenredig met λ⁻⁴. Blauw wordt daardoor ruwweg een factor 5 tot 6 sterker verstrooid dan rood. Bij een lange weg door de lucht, zoals bij lage zonnestand, blijft het directe licht daardoor rood."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-16T03:41:00.190Z"
+  "bijgewerkt": "2026-12-17T07:30:00.004Z"
 }
