@@ -4,15 +4,15 @@ excerpt: "SpaceX heeft Super Heavy-booster 24 vanuit de nieuwe Gigabay bij Kenne
 category: "missies"
 author: "Redactie NightGazer"
 publishedAt: "2026-12-17T07:19:29.914Z"
-featured: false
+featured: "false"
 tags: []
 source: "starshipdesk.com"
 sourceUrl: "https://starshipdesk.com/s/gigabay-fl/"
 tipSource: "SpaceflightNow"
 tipUrl: "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
-imageUrl: ""
-imageAlt: ""
-imageCredit: ""
+imageUrl: "https://images-assets.nasa.gov/image/ACD25-0156-021/ACD25-0156-021~large.jpg"
+imageAlt: "Starship-booster 24 rolt in Florida naar het lanceerplatform voor de eerste tanktests"
+imageCredit: "NASA/Brandon Torres / MSFC"
 kernpunten: ["Super Heavy-booster 24 is op 17 december vanuit de Gigabay aan Roberts Road vertrokken naar lanceercomplex 39A in Florida.","Daar wordt voor het eerst stuwstof geladen op het nieuw gebouwde Starship-platform.","SpaceX wil Starship ook vanuit Florida lanceren; eerder werd Flight 16 genoemd als eerste kandidaat voor LC-39A."]
 kerncijfers: [{"waarde":"24","eenheid":"","label":"nummer van de booster"},{"waarde":"39A","eenheid":"","label":"lanceercomplex Kennedy Space Center"},{"waarde":"16","eenheid":"","label":"geplande Starship-vlucht vanaf 39A"}]
 ---
