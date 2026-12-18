@@ -1,9 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-17T07:44:08.125Z",
-    "autoUpdated": [
-      "ussf-xxx-r-8"
-    ]
+    "lastUpdated": "2026-12-18T07:44:17.276Z",
+    "autoUpdated": []
   },
   "missions": [
     {
@@ -1639,10 +1637,10 @@
       "agencyColor": "#c080ff",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "21 dec 2026",
+      "launched": "22 dec 2026",
       "objective": "Demonstratie van een volledig cryogeen vloeistofbeheersysteem in een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 21 dec 2026",
+      "highlight": "Lancering gepland: 22 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
@@ -1654,7 +1652,7 @@
       "missionUrl": "",
       "timeline": [
         {
-          "date": "21 dec 2026",
+          "date": "22 dec 2026",
           "event": "Geplande lancering van LOXSAT 1"
         }
       ],
@@ -2952,7 +2950,7 @@
       "agencyColor": "#ffa040",
       "status": "gepland",
       "soort": "missie",
-      "launched": "18 dec 2026",
+      "launched": "19 dec 2026",
       "objective": "Lancering van de tweede Metop-SG B-weersatelliet van EUMETSAT in een zonsynchrone baan.",
       "body": "Sun-Synchronous Orbit",
       "highlight": "Gepland voor 18 december 2026",
@@ -2967,7 +2965,7 @@
       "missionUrl": "https://www.eumetsat.int/",
       "timeline": [
         {
-          "date": "18 dec 2026",
+          "date": "19 dec 2026",
           "event": "Geplande lancering van Metop-SG B1"
         }
       ],
@@ -2991,7 +2989,7 @@
         "arianespace"
       ],
       "_lastClaudeUpdate": "2026-11-28T16:23:31.766Z",
-      "launchPrecision": "Minute"
+      "launchPrecision": "Second"
     },
     {
       "id": "cas500-2-others",
@@ -5503,11 +5501,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "19 dec 2026",
+      "launched": "20 dec 2026",
       "launchPrecision": "Minute",
       "objective": "Lancering van 27 Starlink-satellieten naar een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 19 dec 2026",
+      "highlight": "Lancering gepland: 20 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -5519,7 +5517,7 @@
       "missionUrl": "https://www.spacex.com/",
       "timeline": [
         {
-          "date": "19 dec 2026",
+          "date": "20 dec 2026",
           "event": "Geplande lancering van Starlink Group 15-21"
         }
       ],
