@@ -1474,6 +1474,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-12-18",
+      "slug": "apod-2026-december-18-candidate-grb-lens-pair",
+      "titel": "Twee gammaflitsen, één bron? Burgerwetenschapper vindt mogelijk eerste gelensde gammaflits",
+      "beg": {
+        "q": "Waarom zou je dezelfde gammaflits twee keer kunnen zien als er een zwaar sterrenstelsel tussen de flits en ons in staat?",
+        "options": [
+          "Het zwaartekrachtveld van het stelsel buigt het licht, zodat het via verschillende routes bij ons aankomt.",
+          "De aarde draait rond en kijkt daardoor twee keer naar dezelfde plek.",
+          "Het stelsel kopieert de flits door hem op te slaan en opnieuw uit te zenden.",
+          "Het stelsel maakt de flits zo helder dat hij twee keer zo lang duurt."
+        ],
+        "correct": 0,
+        "explain": "Een zware massa buigt de ruimte en dus ook het licht. Daardoor kan licht langs meerdere wegen naar ons toe komen, die niet even lang zijn. Zo zien we dezelfde gebeurtenis met een tijdsverschil meerdere keren."
+      },
+      "ama": {
+        "q": "Waarom zien we bij zwaartekrachtlenswerking hetzelfde verschijnsel meerdere keren met een tijdsverschil ertussen?",
+        "options": [
+          "De gammastraling wordt in het sterrenstelsel eerst een tijdlang vastgehouden en dan pas losgelaten.",
+          "Het licht reist langs de ene route sneller dan de lichtsnelheid.",
+          "De lichtroutes hebben verschillende lengtes, waardoor het licht op verschillende momenten aankomt.",
+          "De satellieten Fermi en Swift meten elke flits standaard twee keer."
+        ],
+        "correct": 2,
+        "explain": "Licht dat via verschillende routes langs de lenzende massa gaat, legt verschillende afstanden af en komt op verschillende tijden aan. Het tijdsverschil hangt af van de afstanden en de massaverdeling, en dus van de kosmologie. De lichtsnelheid blijft overal gelijk."
+      },
+      "pro": {
+        "q": "Waarom kan het tijdsverschil tussen de beelden van een gelensde gammaflits informatie geven over de uitdijingssnelheid van het heelal?",
+        "options": [
+          "De roodverschuiving van de flits verandert door de lens met een vaste factor per beeld.",
+          "Het tijdsverschil is gelijk aan de Hubble-tijd van de flits.",
+          "Het tijdsverschil hangt af van de padlengteverschillen en de potentiaal van de lens, en daarmee van afstanden en kosmologische parameters.",
+          "Het tijdsverschil is onafhankelijk van afstanden en alleen bepaald door de duur van de flits."
+        ],
+        "correct": 2,
+        "explain": "De tijdvertraging bestaat uit een geometrisch deel (verschil in padlengte) en een Shapiro-deel (potentiaal van de lens). Beide schalen met de hoekdiameterafstanden, die van de kosmologie afhangen. Doordat gammaflitsen kort en scherp zijn, is het tijdsverschil nauwkeurig te meten."
+      }
+    },
+    {
       "datum": "2026-12-17",
       "slug": "apod-2026-december-17-geminids-between-winter-walnut-trees",
       "titel": "Geminiden schieten tussen kale walnotenbomen door",
@@ -1966,45 +2004,7 @@
         "correct": 1,
         "explain": "1/58,6 − 1/88 ≈ 0,01706 − 0,01136 = 0,00570 per dag, dus P_zon ≈ 175–176 dagen. Dat komt door de 3:2 spin-baanresonantie: de zonnedag is precies twee Mercuriusjaren, passend bij de 176 aardse dagen uit het artikel."
       }
-    },
-    {
-      "datum": "2026-12-04",
-      "slug": "apod-2026-december-4-northern-mercury-from-bepicolombo",
-      "titel": "BepiColombo in een baan om Mercurius: selfie toont ijskoude kraters bij de noordpool",
-      "beg": {
-        "q": "Waarom kan het in sommige kraters op Mercurius, de planeet die het dichtst bij de zon staat, extreem koud zijn?",
-        "options": [
-          "De zon schijnt er nooit op Mercurius, want die staat aan de nachtkant.",
-          "De kraters zijn zo diep dat ze door het binnenste van de planeet worden gekoeld.",
-          "Mercurius heeft een dikke ijslaag die alle warmte weerkaatst.",
-          "De kraterwanden houden het zonlicht tegen, dus de bodem blijft altijd in de schaduw."
-        ],
-        "correct": 3,
-        "explain": "Bij de polen staat de zon altijd laag, dus de hoge kraterranden werpen schaduw op de bodem. Zonlicht komt daar nooit binnen, waardoor het er ijskoud blijft, ondanks de nabijheid van de zon."
-      },
-      "ama": {
-        "q": "Welke eigenschap van Mercurius zorgt ervoor dat de zon bij de polen altijd laag boven de horizon blijft, zodat kraterbodems permanent in de schaduw liggen?",
-        "options": [
-          "Ze draait precies één keer rond haar as per omloop om de zon.",
-          "Haar baan rond de zon is bijna een perfecte cirkel.",
-          "Ze heeft een sterk magnetisch veld dat zonlicht afbuigt.",
-          "Haar rotatie-as staat bijna loodrecht op haar baanvlak."
-        ],
-        "correct": 3,
-        "explain": "Mercurius heeft een axiale helling van slechts ongeveer 0,03 graad, dus de zon komt bij de polen nooit hoog boven de horizon. Daardoor blijven de bodems van diepe poolkraters altijd in de schaduw. Ze zijn zo koud genoeg om ijs vast te houden."
-      },
-      "pro": {
-        "q": "Welke combinatie verklaart het best dat de bodems van poolkraters op Mercurius stabiele koudevallen zijn?",
-        "options": [
-          "Een retrograde rotatie laat de polen in de schaduw van de planeet liggen, en een stoflaag reflecteert alle warmte.",
-          "Een obliquiteit van ongeveer 0,03° houdt de zon bij de polen op de horizon, en zonder atmosfeer is er geen warmtetransport.",
-          "Een 1:1 spin-baanresonantie houdt de polen permanent van de zon afgekeerd, en een dikke atmosfeer koelt de bodems.",
-          "Een grote baanexcentriciteit zorgt voor lange nachten bij de polen, en het magnetisch veld schermt het zonlicht af."
-        ],
-        "correct": 1,
-        "explain": "Door de vrijwel verwaarloosbare obliquiteit komt de zon bij hoge breedtegraden nooit boven de kraterrand uit, dus blijft de bodem in permanente schaduw. Omdat Mercurius vrijwel geen atmosfeer heeft, wordt er ook geen warmte aangevoerd. Mercurius zit trouwens in een 3:2-resonantie, geen 1:1."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-17T07:30:00.004Z"
+  "bijgewerkt": "2026-12-18T13:53:17.843Z"
 }
