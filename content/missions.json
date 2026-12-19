@@ -1,7 +1,10 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T07:44:17.276Z",
-    "autoUpdated": []
+    "lastUpdated": "2026-12-19T07:44:32.738Z",
+    "autoUpdated": [
+      "haste-leidos-3",
+      "ussf-494"
+    ]
   },
   "missions": [
     {
@@ -1637,10 +1640,10 @@
       "agencyColor": "#c080ff",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "22 dec 2026",
+      "launched": "31 dec 2026",
       "objective": "Demonstratie van een volledig cryogeen vloeistofbeheersysteem in een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 22 dec 2026",
+      "highlight": "Lancering gepland: december 2026",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
@@ -1652,7 +1655,7 @@
       "missionUrl": "",
       "timeline": [
         {
-          "date": "22 dec 2026",
+          "date": "december 2026",
           "event": "Geplande lancering van LOXSAT 1"
         }
       ],
@@ -1672,7 +1675,7 @@
         "photon-leo"
       ],
       "_lastClaudeUpdate": "2026-09-28T16:14:46.815Z",
-      "launchPrecision": "Minute"
+      "launchPrecision": "Month"
     },
     {
       "id": "mtg-i2",
@@ -1813,10 +1816,10 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "30 jun 2027",
       "objective": "Lancering van 21 militaire satellieten voor een veerkrachtig datanetwerk met lage latentie in een lage aardbaan.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: Q4 2026",
+      "highlight": "Lancering gepland: 1e helft 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -1828,7 +1831,7 @@
       "missionUrl": "https://www.sda.mil/",
       "timeline": [
         {
-          "date": "Q4 2026",
+          "date": "1e helft 2027",
           "event": "Geplande lancering van SDA Tranche 1 Tracking Layer A"
         }
       ],
@@ -1852,7 +1855,7 @@
         "militaire satellieten"
       ],
       "_lastClaudeUpdate": "2026-09-28T16:13:24.218Z",
-      "launchPrecision": "Quarter 4"
+      "launchPrecision": "Year Half 1"
     },
     {
       "id": "sda-tranche-1-tracking-layer-c",
@@ -1862,10 +1865,10 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "30 jun 2027",
       "objective": "Lancering van satellieten voor wereldwijde tracking en vroegtijdige waarschuwing van hypersonische raketdreigingen.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: Q4 2026",
+      "highlight": "Lancering gepland: 1e helft 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -1877,7 +1880,7 @@
       "missionUrl": "https://www.sda.mil/",
       "timeline": [
         {
-          "date": "Q4 2026",
+          "date": "1e helft 2027",
           "event": "Geplande lancering van SDA Tranche 1 Tracking Layer C"
         }
       ],
@@ -1899,7 +1902,7 @@
         "rakettracering"
       ],
       "_lastClaudeUpdate": "2026-09-28T16:14:00.579Z",
-      "launchPrecision": "Quarter 4"
+      "launchPrecision": "Year Half 1"
     },
     {
       "id": "sda-tranche-1-tracking-layer-e",
@@ -1994,10 +1997,10 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "30 jun 2027",
       "objective": "SpaceX lanceert militaire satellieten voor het Amerikaanse PWSA Tranche 1 Transport Layer-netwerk.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: Q4 2026",
+      "highlight": "Lancering gepland: 1e helft 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -2009,7 +2012,7 @@
       "missionUrl": "https://www.sda.mil/",
       "timeline": [
         {
-          "date": "Q4 2026",
+          "date": "1e helft 2027",
           "event": "Geplande lancering van SDA Tranche 1 Transport Layer D"
         }
       ],
@@ -2033,7 +2036,7 @@
         "us space force"
       ],
       "_lastClaudeUpdate": "2026-09-28T16:14:15.764Z",
-      "launchPrecision": "Quarter 4"
+      "launchPrecision": "Year Half 1"
     },
     {
       "id": "sda-tranche-1-transport-layer-e",
@@ -2089,10 +2092,10 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "30 jun 2027",
       "objective": "Lancering van militaire satellietcluster voor wereldwijde dataconnectiviteit met lage latentie vanuit LEO.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: Q4 2026",
+      "highlight": "Lancering gepland: 1e helft 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -2104,7 +2107,7 @@
       "missionUrl": "https://www.sda.mil/",
       "timeline": [
         {
-          "date": "Q4 2026",
+          "date": "1e helft 2027",
           "event": "Geplande lancering van SDA Tranche 1 Transport Layer F"
         }
       ],
@@ -2126,7 +2129,7 @@
         "spacex falcon 9"
       ],
       "_lastClaudeUpdate": "2026-09-28T16:14:23.945Z",
-      "launchPrecision": "Quarter 4"
+      "launchPrecision": "Year Half 1"
     },
     {
       "id": "victus-haze-puma",
@@ -2950,7 +2953,7 @@
       "agencyColor": "#ffa040",
       "status": "gepland",
       "soort": "missie",
-      "launched": "19 dec 2026",
+      "launched": "20 dec 2026",
       "objective": "Lancering van de tweede Metop-SG B-weersatelliet van EUMETSAT in een zonsynchrone baan.",
       "body": "Sun-Synchronous Orbit",
       "highlight": "Gepland voor 18 december 2026",
@@ -2965,7 +2968,7 @@
       "missionUrl": "https://www.eumetsat.int/",
       "timeline": [
         {
-          "date": "19 dec 2026",
+          "date": "20 dec 2026",
           "event": "Geplande lancering van Metop-SG B1"
         }
       ],
@@ -2989,7 +2992,7 @@
         "arianespace"
       ],
       "_lastClaudeUpdate": "2026-11-28T16:23:31.766Z",
-      "launchPrecision": "Second"
+      "launchPrecision": "Minute"
     },
     {
       "id": "cas500-2-others",
@@ -4281,12 +4284,12 @@
       "name": "HASTE | Leidos-3",
       "agency": "Rocket Lab",
       "agencyColor": "#c080ff",
-      "status": "gepland",
+      "status": "voltooid",
       "soort": "lancering",
       "launched": "16 dec 2026",
       "objective": "Suborbital testvlucht onder het HASTE-programma van Rocket Lab.",
       "body": "Aardeomloopbaan",
-      "highlight": "Lancering gepland: 16 dec 2026",
+      "highlight": "Gelanceerd op 16 dec 2026 met Electron",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
@@ -4299,7 +4302,7 @@
       "timeline": [
         {
           "date": "16 dec 2026",
-          "event": "Geplande lancering van HASTE | Leidos-3"
+          "event": "Gelanceerd"
         }
       ],
       "facts": [],
@@ -4766,11 +4769,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
-      "launchPrecision": "Month",
+      "launched": "31 mrt 2027",
+      "launchPrecision": "Quarter 1",
       "objective": "Negen Globalstar-satellieten van de tweede generatie lanceren naar een baan op 1410 km hoogte.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: december 2026",
+      "highlight": "Lancering gepland: Q1 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -4782,7 +4785,7 @@
       "missionUrl": "https://en.wikipedia.org/wiki/Globalstar",
       "timeline": [
         {
-          "date": "december 2026",
+          "date": "Q1 2027",
           "event": "Geplande lancering van Globalstar 2-R Mission 2 (x 9)"
         }
       ],
@@ -5463,11 +5466,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
-      "launchPrecision": "Month",
+      "launched": "3 jan 2027",
+      "launchPrecision": "Minute",
       "objective": "Lancering van de vijftiende groep satellieten voor een verkenningsconstellatie van de NRO.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: december 2026",
+      "highlight": "Lancering gepland: 3 jan 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -5479,7 +5482,7 @@
       "missionUrl": "https://www.nro.gov/",
       "timeline": [
         {
-          "date": "december 2026",
+          "date": "3 jan 2027",
           "event": "Geplande lancering van NROL-195"
         }
       ],
@@ -5539,11 +5542,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
-      "launchPrecision": "Quarter 4",
+      "launched": "30 jun 2027",
+      "launchPrecision": "Year Half 1",
       "objective": "Lancering van satellieten voor wereldwijde detectie en tracking van geavanceerde raketdreigingen.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: Q4 2026",
+      "highlight": "Lancering gepland: 1e helft 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -5555,7 +5558,7 @@
       "missionUrl": "https://www.sda.mil/",
       "timeline": [
         {
-          "date": "Q4 2026",
+          "date": "1e helft 2027",
           "event": "Geplande lancering van SDA Tranche 1 Tracking Layer D"
         }
       ],
@@ -6793,11 +6796,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "22 dec 2026",
+      "launched": "23 dec 2026",
       "launchPrecision": "Minute",
       "objective": "Lancering van 27 Starlink-satellieten naar een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 22 dec 2026",
+      "highlight": "Lancering gepland: 23 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -6809,7 +6812,7 @@
       "missionUrl": "https://www.spacex.com/",
       "timeline": [
         {
-          "date": "22 dec 2026",
+          "date": "23 dec 2026",
           "event": "Geplande lancering van Starlink Group 15-19"
         }
       ],
@@ -6822,6 +6825,44 @@
         "satellietinternet"
       ],
       "_lastClaudeUpdate": "2026-12-09T22:44:54.244Z"
+    },
+    {
+      "id": "ussf-494",
+      "_ll2Id": "0825dab9-0f0f-4855-818e-3e88038d5799",
+      "name": "USSF-494",
+      "agency": "SpaceX",
+      "agencyColor": "#3dcfdf",
+      "status": "gepland",
+      "soort": "lancering",
+      "launched": "28 dec 2026",
+      "launchPrecision": "Minute",
+      "objective": "SpaceX lanceert een batch Starshield-satellieten voor het SDN Backbone-programma van de Amerikaanse Space Force.",
+      "body": "Low Earth Orbit",
+      "highlight": "Lancering gepland: 28 dec 2026",
+      "icon": "🚀",
+      "bgFrom": "#040e14",
+      "bgTo": "#0a2030",
+      "description": "USSF-494 is een geclassificeerde missie van SpaceX in opdracht van de United States Space Force. De Falcon 9 brengt een reeks Starshield-satellieten naar een lage aardbaan als onderdeel van het Space Data Network Backbone-programma. Dit netwerk moet robuust, veerkrachtig en laaglatent datatransport bieden voor de gezamenlijke strijdkrachten, en werkt samen met de Transport Layer van het Space Development Agency.",
+      "vehicle": "Falcon 9",
+      "launchSite": "Space Launch Complex 4E",
+      "duration": "Onbekend",
+      "distanceKm": "Onbekend",
+      "missionUrl": "https://www.spaceforce.mil/",
+      "timeline": [
+        {
+          "date": "28 dec 2026",
+          "event": "Geplande lancering van USSF-494"
+        }
+      ],
+      "facts": [],
+      "relatedTags": [
+        "spacex",
+        "falcon 9",
+        "ussf",
+        "starshield",
+        "low earth orbit"
+      ],
+      "_lastClaudeUpdate": "2026-12-19T07:44:27.279Z"
     }
   ]
 }
