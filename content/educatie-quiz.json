@@ -1474,6 +1474,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-12-19",
+      "slug": "apod-2026-december-19-pinhole-panorama-solargraph",
+      "titel": "Eén belichting van bijna een jaar: zonnebanen boven Sint-Petersburg vastgelegd met een gaatjescamera",
+      "beg": {
+        "q": "Waarom staat de zon in de winter veel lager aan de hemel dan in de zomer?",
+        "options": [
+          "De zon draait in de winter een stuk langzamer rond de aarde",
+          "De wolken in de winter drukken de zon omlaag",
+          "De aarde staat in de winter veel verder van de zon af",
+          "De aardas staat scheef ten opzichte van de baan om de zon"
+        ],
+        "correct": 3,
+        "explain": "De scheve stand van de aardas bepaalt hoe hoog de zon boven de horizon komt, en dus de seizoenen en de daglengte. De afstand tot de zon speelt hierbij nauwelijks een rol: op het noordelijk halfrond staat de aarde in januari zelfs iets dichter bij de zon."
+      },
+      "ama": {
+        "q": "Op een solargraaf van Sint-Petersburg ligt de zonnebaan het dichtst bij het zenit; bij welk moment hoort die baan?",
+        "options": [
+          "De winterzonnewende, wanneer de zon het laagst staat",
+          "De herfst-equinox, wanneer de zon precies in het oosten opkomt",
+          "De lente-equinox, wanneer dag en nacht even lang zijn",
+          "De zomerzonnewende, wanneer de zon het hoogst staat"
+        ],
+        "correct": 3,
+        "explain": "Bij de zomerzonnewende bereikt de zon op het noordelijk halfrond haar hoogste stand, dus ligt die baan het dichtst bij het zenit. De baan langs de horizon hoort bij de winterzonnewende. Dat de zon nooit helemaal in het zenit komt, komt doordat Sint-Petersburg op ongeveer 60 graden noorderbreedte ligt."
+      },
+      "pro": {
+        "q": "Wat is de hoogte van de zon boven de horizon op het middaguur bij de zomerzonnewende op noorderbreedte φ, met aardasHelling ε ≈ 23,4°?",
+        "options": [
+          "90° − φ − ε",
+          "φ + ε",
+          "90° − φ",
+          "90° − φ + ε"
+        ],
+        "correct": 3,
+        "explain": "De zon staat bij de zomerzonnewende op declinatie +ε, dus is de culminatiehoogte h = 90° − φ + ε. Bij de winterzonnewende is het 90° − φ − ε. Voor Sint-Petersburg (φ ≈ 60°) is het verschil tussen beide extremen dus 2ε ≈ 47°."
+      }
+    },
+    {
       "datum": "2026-12-18",
       "slug": "apod-2026-december-18-candidate-grb-lens-pair",
       "titel": "Twee gammaflitsen, één bron? Burgerwetenschapper vindt mogelijk eerste gelensde gammaflits",
@@ -1966,45 +2004,7 @@
         "correct": 3,
         "explain": "De zonnewind is een zeer ijl, geïoniseerd plasma waarin gewone geluidsvoortplanting nauwelijks mogelijk is. Wel zijn er plasma-oscillaties, whistler-golven en dispersieve golven in de velden en deeltjesmetingen, en die kunnen als signaal naar hoorbare frequenties worden omgezet."
       }
-    },
-    {
-      "datum": "2026-12-05",
-      "slug": "apod-2026-december-5-messengers-first-day",
-      "titel": "MESSENGER bracht Mercurius in één Mercuriusdag vrijwel volledig in kaart",
-      "beg": {
-        "q": "Waarom duurt een dag van middag tot middag op Mercurius veel langer dan op aarde?",
-        "options": [
-          "Mercurius staat zo dicht bij de zon dat de zon er langzamer lijkt te bewegen",
-          "Mercurius heeft een dikke atmosfeer die het daglicht vertraagt",
-          "Mercurius draait heel langzaam om zijn as terwijl hij snel om de zon beweegt",
-          "Mercurius draait juist heel snel om zijn as, waardoor de zon langzaam opkomt"
-        ],
-        "correct": 2,
-        "explain": "Mercurius draait langzaam om zijn as en gaat intussen snel rond de zon. Daardoor duurt het maanden voordat de zon weer op hetzelfde punt aan de hemel staat. Een zonnedag op Mercurius duurt ongeveer 176 aardse dagen."
-      },
-      "ama": {
-        "q": "Hoe lang duurt een zonnedag op Mercurius ongeveer, en waardoor komt dat?",
-        "options": [
-          "Ongeveer 88 aardse dagen, doordat de rotatie precies gelijk is aan de omlooptijd",
-          "Ongeveer 59 aardse dagen, doordat de planeet geen vaste rotatie heeft",
-          "Ongeveer 24 aardse dagen, doordat de zon er sneller beweegt dan op aarde",
-          "Ongeveer 176 aardse dagen, door de combinatie van trage rotatie en snelle omloop om de zon"
-        ],
-        "correct": 3,
-        "explain": "Mercurius draait langzaam om zijn as en loopt snel om de zon, waardoor een zonnedag ongeveer 176 aardse dagen duurt. Dat is twee Mercuriusjaren van elk 88 dagen. De planeet draait in 59 dagen om zijn as (siderische rotatie), dus dat is niet de lengte van een zonnedag."
-      },
-      "pro": {
-        "q": "Mercurius heeft een siderische rotatieperiode van circa 58,6 dagen en een omlooptijd van circa 88 dagen. Wat is de zonnedag volgens 1/P_zon = 1/P_rot − 1/P_orb?",
-        "options": [
-          "Ongeveer 88 dagen",
-          "Ongeveer 176 dagen",
-          "Ongeveer 30 dagen",
-          "Ongeveer 146 dagen"
-        ],
-        "correct": 1,
-        "explain": "1/58,6 − 1/88 ≈ 0,01706 − 0,01136 = 0,00570 per dag, dus P_zon ≈ 175–176 dagen. Dat komt door de 3:2 spin-baanresonantie: de zonnedag is precies twee Mercuriusjaren, passend bij de 176 aardse dagen uit het artikel."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-18T13:53:17.843Z"
+  "bijgewerkt": "2026-12-19T07:29:01.869Z"
 }
