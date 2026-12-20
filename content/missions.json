@@ -1,9 +1,9 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-19T07:44:32.738Z",
+    "lastUpdated": "2026-12-20T07:44:14.785Z",
     "autoUpdated": [
-      "haste-leidos-3",
-      "ussf-494"
+      "amazon-leo-lf-04",
+      "amazon-leo-lf-06"
     ]
   },
   "missions": [
@@ -1640,10 +1640,10 @@
       "agencyColor": "#c080ff",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "22 dec 2026",
       "objective": "Demonstratie van een volledig cryogeen vloeistofbeheersysteem in een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: december 2026",
+      "highlight": "Lancering gepland: 22 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
@@ -1652,10 +1652,10 @@
       "launchSite": "Unknown Pad",
       "duration": "Onbekend",
       "distanceKm": "Onbekend",
-      "missionUrl": "",
+      "missionUrl": "https://www.nasa.gov",
       "timeline": [
         {
-          "date": "december 2026",
+          "date": "22 dec 2026",
           "event": "Geplande lancering van LOXSAT 1"
         }
       ],
@@ -1675,7 +1675,7 @@
         "photon-leo"
       ],
       "_lastClaudeUpdate": "2026-09-28T16:14:46.815Z",
-      "launchPrecision": "Month"
+      "launchPrecision": "Minute"
     },
     {
       "id": "mtg-i2",
@@ -2953,7 +2953,7 @@
       "agencyColor": "#ffa040",
       "status": "gepland",
       "soort": "missie",
-      "launched": "20 dec 2026",
+      "launched": "22 dec 2026",
       "objective": "Lancering van de tweede Metop-SG B-weersatelliet van EUMETSAT in een zonsynchrone baan.",
       "body": "Sun-Synchronous Orbit",
       "highlight": "Gepland voor 18 december 2026",
@@ -2968,7 +2968,7 @@
       "missionUrl": "https://www.eumetsat.int/",
       "timeline": [
         {
-          "date": "20 dec 2026",
+          "date": "22 dec 2026",
           "event": "Geplande lancering van Metop-SG B1"
         }
       ],
@@ -5505,7 +5505,7 @@
       "status": "gepland",
       "soort": "lancering",
       "launched": "20 dec 2026",
-      "launchPrecision": "Minute",
+      "launchPrecision": "Second",
       "objective": "Lancering van 27 Starlink-satellieten naar een lage aardbaan.",
       "body": "Low Earth Orbit",
       "highlight": "Lancering gepland: 20 dec 2026",
@@ -6338,13 +6338,13 @@
       "name": "Amazon Leo (LF-04)",
       "agency": "SpaceX",
       "agencyColor": "#3dcfdf",
-      "status": "gepland",
+      "status": "voltooid",
       "soort": "lancering",
       "launched": "19 dec 2026",
       "launchPrecision": "Minute",
       "objective": "Lancering van satellieten voor het Amazon Leo-megaconstellation in een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 19 dec 2026",
+      "highlight": "Gelanceerd op 19 dec 2026 met Falcon 9",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -6357,7 +6357,7 @@
       "timeline": [
         {
           "date": "19 dec 2026",
-          "event": "Geplande lancering van Amazon Leo (LF-04)"
+          "event": "Gelanceerd"
         }
       ],
       "facts": [],
@@ -6540,7 +6540,7 @@
       "bgTo": "#0a2030",
       "description": "Amazon Leo, voorheen bekend als Project Kuiper, is een megaconstellatie van satellieten in een lage aardbaan, beheerd door Kuiper Systems LLC, een dochteronderneming van Amazon. De constellatie is gepland om te bestaan uit 3.276 satellieten, verdeeld over 98 orbitale vlakken in drie lagen op hoogtes van 590, 610 en 630 kilometer. Deze vlucht, aangeduid als LF-05, wordt uitgevoerd door SpaceX met een Falcon 9-raket.",
       "vehicle": "Falcon 9",
-      "launchSite": "Unknown Pad",
+      "launchSite": "Space Launch Complex 40",
       "duration": "Onbekend",
       "distanceKm": "Onbekend",
       "missionUrl": "https://leo.amazon.com/",
@@ -6863,6 +6863,44 @@
         "low earth orbit"
       ],
       "_lastClaudeUpdate": "2026-12-19T07:44:27.279Z"
+    },
+    {
+      "id": "amazon-leo-lf-06",
+      "_ll2Id": "602dd99f-c8da-43cb-b984-424ce57a50de",
+      "name": "Amazon Leo (LF-06)",
+      "agency": "SpaceX",
+      "agencyColor": "#3dcfdf",
+      "status": "gepland",
+      "soort": "lancering",
+      "launched": "31 jan 2027",
+      "launchPrecision": "Month",
+      "objective": "Lancering van satellieten voor het Amazon Leo-megaconstellatie in een lage aardbaan.",
+      "body": "Low Earth Orbit",
+      "highlight": "Lancering gepland: januari 2027",
+      "icon": "🚀",
+      "bgFrom": "#040e14",
+      "bgTo": "#0a2030",
+      "description": "Amazon Leo, voorheen bekend als Project Kuiper, is een megaconstellatie van satellieten in een lage aardbaan, beheerd door Kuiper Systems LLC, een dochteronderneming van Amazon. De constellatie is gepland uit 3.276 satellieten te bestaan, verdeeld over 98 orbitale vlakken in drie lagen op hoogtes van 590, 610 en 630 kilometer. Deze vlucht, aangeduid als LF-06, wordt uitgevoerd met een Falcon 9 van SpaceX.",
+      "vehicle": "Falcon 9",
+      "launchSite": "Space Launch Complex 40",
+      "duration": "Onbekend",
+      "distanceKm": "Onbekend",
+      "missionUrl": "https://leo.amazon.com/",
+      "timeline": [
+        {
+          "date": "januari 2027",
+          "event": "Geplande lancering van Amazon Leo (LF-06)"
+        }
+      ],
+      "facts": [],
+      "relatedTags": [
+        "amazon leo",
+        "project kuiper",
+        "spacex",
+        "falcon 9",
+        "low earth orbit"
+      ],
+      "_lastClaudeUpdate": "2026-12-20T07:44:08.887Z"
     }
   ]
 }
