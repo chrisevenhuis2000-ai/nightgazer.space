@@ -1474,6 +1474,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-12-20",
+      "slug": "apod-2026-december-20-solstice-a-year-of-california-sunsets",
+      "titel": "Zonnewende in beeld: een jaar lang zonsondergangen boven Californië",
+      "beg": {
+        "q": "Waarom gaat de zon in de winter op een andere plek onder dan in de zomer?",
+        "options": [
+          "Omdat de zon in de winter dichter bij de aarde staat",
+          "Omdat de maan de zon in de winter naar het zuiden duwt",
+          "Omdat de aardas scheef staat ten opzichte van de baan om de zon",
+          "Omdat de aarde in de winter sneller om haar as draait"
+        ],
+        "correct": 2,
+        "explain": "De scheve stand van de aardas zorgt ervoor dat de zon door het jaar heen een andere boog langs de hemel beschrijft. Daardoor schuift het ondergangspunt heen en weer tussen zuidwest en noordwest. Die scheefstand veroorzaakt ook de seizoenen."
+      },
+      "ama": {
+        "q": "Wat gebeurt er met het ondergangspunt van de zon rond de decemberzonnewende, gezien vanaf het noordelijk halfrond?",
+        "options": [
+          "Het ligt het verst ten zuiden van het westpunt",
+          "Het ligt precies in het zuiden",
+          "Het ligt het verst ten noorden van het westpunt",
+          "Het ligt precies in het westen"
+        ],
+        "correct": 0,
+        "explain": "Rond de decemberzonnewende staat de zon op haar zuidelijkste stand en gaat ze in het zuidwesten onder. Alleen rond de equinoxen (maart en september) gaat de zon vrijwel precies in het westen onder. Hoe noordelijker je woont, hoe groter het verschil tussen winter en zomer."
+      },
+      "pro": {
+        "q": "Welke oorzaak ligt ten grondslag aan het jaarlijks heen en weer schuiven van het ondergangspunt van de zon langs de horizon?",
+        "options": [
+          "De excentriciteit van de aardbaan, waardoor de afstand tot de zon varieert",
+          "De nutatie van de aardas door de aantrekking van de maan",
+          "De precessie van de aardas met een periode van ongeveer 26.000 jaar",
+          "De variatie van de declinatie van de zon tussen ongeveer −23,4° en +23,4° door de helling van de aardas"
+        ],
+        "correct": 3,
+        "explain": "De declinatie van de zon varieert door de obliquiteit van de ecliptica (ongeveer 23,4°) tussen de zonnewenden. Het azimut van op- en ondergang hangt af van die declinatie en van de geografische breedte. Precessie werkt veel te langzaam en de excentriciteit verandert alleen de afstand, niet de richting van het ondergangspunt."
+      }
+    },
+    {
       "datum": "2026-12-19",
       "slug": "apod-2026-december-19-pinhole-panorama-solargraph",
       "titel": "Eén belichting van bijna een jaar: zonnebanen boven Sint-Petersburg vastgelegd met een gaatjescamera",
@@ -1966,45 +2004,7 @@
         "correct": 2,
         "explain": "De weerstandskracht is F = ½·C_D·ρ·A·v², dus evenredig met de neutrale gasdichtheid ρ. Als de thermosfeer opzwelt, neemt ρ op een vaste hoogte toe en dus ook de afremming. Daarom richt onderzoek zich op het beter voorspellen van de neutrale gasdichtheid."
       }
-    },
-    {
-      "datum": "2026-12-06",
-      "slug": "apod-2026-december-6-parker-sounds-of-the-solar-wind",
-      "titel": "Zo klinkt de zonnewind: Parker Solar Probe maakt plasma hoorbaar",
-      "beg": {
-        "q": "Waarom kan NASA de zonnewind toch hoorbaar maken, terwijl geluid zich in de bijna lege ruimte nauwelijks voortplant?",
-        "options": [
-          "Omdat de zonnewind zo hard waait dat hij ook in de lege ruimte hoorbaar is",
-          "Omdat radiogolven van de zon eigenlijk gewoon geluid zijn",
-          "Omdat microfoons op de sonde het geluid van de zon rechtstreeks opvangen",
-          "Omdat NASA metingen van deeltjes en elektrische en magnetische velden omzet in hoorbare geluiden"
-        ],
-        "correct": 3,
-        "explain": "De sonde meet inslagen van deeltjes en schommelingen in elektrische en magnetische velden. Die gegevens worden omgezet naar hoorbare frequenties, een techniek die sonificatie heet."
-      },
-      "ama": {
-        "q": "Wat gebeurt er bij sonificatie van Parker-gegevens met de metingen van de zonnewind?",
-        "options": [
-          "De luchttrillingen rond de sonde worden versterkt met een microfoon",
-          "De radiosignalen van de sonde worden vertraagd tot ze als geluid klinken",
-          "De zonnewind wordt in een laboratorium op aarde nagebootst en opgenomen",
-          "De schommelingen in de metingen worden omgezet naar hoorbare frequenties"
-        ],
-        "correct": 3,
-        "explain": "Parker meet deeltjesinslagen en variaties in elektrische en magnetische velden. Die schommelingen worden naar het hoorbare bereik vertaald, en het oor pikt patronen soms makkelijker op dan het oog in een grafiek."
-      },
-      "pro": {
-        "q": "Waarom is er bij de Parker-opnamen geen sprake van gewone geluidsgolven, maar levert sonificatie wel een geluidsspoor op?",
-        "options": [
-          "De zonnewind is een vacuüm, dus er valt niets te meten en de geluiden zijn gesimuleerd",
-          "De sonde meet drukgolven met microfoons, die daarna worden vertraagd",
-          "De zonnewind bestaat uit neutrale deeltjes die in de sonde trillingen veroorzaken",
-          "De zonnewind is te ijl voor akoestische golven; plasmagolven en veldfluctuaties worden in het hoorbare bereik gebracht"
-        ],
-        "correct": 3,
-        "explain": "De zonnewind is een zeer ijl, geïoniseerd plasma waarin gewone geluidsvoortplanting nauwelijks mogelijk is. Wel zijn er plasma-oscillaties, whistler-golven en dispersieve golven in de velden en deeltjesmetingen, en die kunnen als signaal naar hoorbare frequenties worden omgezet."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-19T07:29:01.869Z"
+  "bijgewerkt": "2026-12-20T07:28:58.150Z"
 }
