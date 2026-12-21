@@ -1,4 +1,4 @@
-/* De zwermgidsen: /gidsen/leoniden en /gidsen/geminiden.
+/* De zwermgidsen: /gidsen/leoniden, /gidsen/geminiden en /gidsen/quadrantiden.
 
    Eén pagina per zwerm die mensen op Google zoeken ("Leoniden 2026",
    "Geminiden 2026"), met het antwoord bovenaan: wanneer, hoe laat, hoeveel.
@@ -12,12 +12,17 @@
    - Zon, maan en de hoogte van de radiant per uur: berekend met
      astronomy-engine voor Utrecht (52,09 N; 5,12 O). Radiant Leoniden
      RA 152°, dec +22°; Geminiden RA 112°, dec +33°.
+   - Quadrantiden 2027 (ook Boötiden genoemd): hemel.waarnemen.com/
+     meteoorzwermen/Bootiden_2027.html (bijgewerkt 13-09-2026) voor piek
+     (±05:45), aantallen en beste moment; de IMO-kalender 2027 zet de piek op
+     03:25 UT (04:25 onze tijd), met een marge van zo'n 2,5 uur. Radiant
+     RA 230°, dec +49°. Zon, maan en radiant berekend voor Utrecht.
    Een volgend jaar betekent nieuwe getallen: werk dan dit bestand bij. */
 
 export type Uur = { uur: number; radiant: number }
 
 export type Zwermgids = {
-  slug: 'leoniden' | 'geminiden'
+  slug: 'leoniden' | 'geminiden' | 'quadrantiden'
   naam: string
   jaar: number
   /** De zin die in Google en bovenaan de pagina staat. */
@@ -37,7 +42,9 @@ export type Zwermgids = {
   richting: string
   stappen: { titel: string; tekst: string }[]
   bewolkt: string
-  andere: 'leoniden' | 'geminiden'
+  andere: 'leoniden' | 'geminiden' | 'quadrantiden'
+  /** Paginanaam op hemel.waarnemen.com als die afwijkt van `${naam}_${jaar}`. */
+  bron?: string
   /** Laatste dag (YYYY-MM-DD) waarop de gids nog vooruitkijkt. Daarna staat
    *  hij op /gidsen als terugblik, onder de zwerm die nog komt. */
   tot: string
@@ -140,7 +147,57 @@ export const ZWERMGIDSEN: Record<Zwermgids['slug'], Zwermgids> = {
     bewolkt:
       'Geminiden zijn langzaam, zo’n 35 km/s, vaak helder en geelachtig. Ze komen niet van een komeet maar van de planetoïde Phaethon. ' +
       'De piek is kort: een dag ervoor of erna zie je nog maar een vijfde. Is het die nacht bewolkt, kijk dan de avond ervoor of erna, maar verwacht minder.',
-    andere: 'leoniden',
+    andere: 'quadrantiden',
+  },
+
+  quadrantiden: {
+    slug: 'quadrantiden',
+    naam: 'Quadrantiden',
+    jaar: 2027,
+    bron: 'Bootiden_2027',
+    tot: '2027-01-04',
+    terugblik: 'De piek is voorbij. De Quadrantiden pieken maar een paar uur; de volgende zwerm van betekenis zijn de Lyriden in april.',
+    kop: 'Quadrantiden 2027: vallende sterren in de vroege ochtend van maandag 4 januari',
+    lede:
+      'De eerste meteorenzwerm van het jaar is in 2027 meteen een van de beste. De Quadrantiden pieken in de vroege ochtend van maandag 4 januari. ' +
+      'Onder een donkere hemel zie je tussen 5 en half 7 zo’n 75 tot 105 meteoren per uur. De maan is een smal sikkeltje en komt pas om 06:25 op.',
+    kaart: 'De eerste zwerm van het jaar, met dit keer een donkere hemel. Het meest zie je maandagochtend 4 januari tussen 5 en half 7.',
+    beeld: {
+      nasaId: 'NHQ202108110001',
+      titel: 'Een meteoor in een opname van 30 seconden, tijdens de Perseïden van 2021 in West Virginia',
+      credit: 'NASA/Bill Ingalls',
+    },
+    specs: [
+      { label: 'Beste nacht',   waarde: 'zo 3 op ma 4 jan' },
+      { label: 'Beste moment',  waarde: 'ma 4 jan, 05:00 tot 06:30' },
+      { label: 'Per uur',       waarde: '75 tot 105' },
+      { label: 'Maan op',       waarde: '06:25, 12% verlicht' },
+      { label: 'Snelheid',      waarde: '41 km/s' },
+      { label: 'Actief',        waarde: '28 dec tot 12 jan' },
+    ],
+    nacht: [
+      { uur: 18, radiant: 19 }, { uur: 19, radiant: 15 }, { uur: 20, radiant: 12 }, { uur: 21, radiant: 11 },
+      { uur: 22, radiant: 12 }, { uur: 23, radiant: 14 }, { uur: 24, radiant: 18 }, { uur: 25, radiant: 23 },
+      { uur: 26, radiant: 29 }, { uur: 27, radiant: 36 }, { uur: 28, radiant: 44 }, { uur: 29, radiant: 52 },
+      { uur: 30, radiant: 61 }, { uur: 31, radiant: 70 },
+    ],
+    donker: { van: '18:45', tot: '06:42' },
+    maan: { op: '06:25', verlicht: 12 },
+    best: { uur: 30.25, tekst: '06:15 · radiant 62° hoog' },
+    piekTekst: 'Piek rond 05:45',
+    richting: 'De radiant staat dan hoog in het oosten, tussen de steel van de Grote Beer en het sterrenbeeld Ossenhoeder.',
+    stappen: [
+      { titel: 'Zet je wekker op half 5', tekst: 'De piek is kort en valt in de laatste donkere uren. Tussen 5 uur en half 7 zie je de meeste. Om 06:42 begint de schemering, de zon komt om 08:47 op.' },
+      { titel: 'Kies deze ene ochtend', tekst: 'Bij de Quadrantiden duurt de piek maar een paar uur. Een dag eerder of later zie je er nog maar een handvol. De avond ervoor heeft ook weinig zin: dan staat de radiant nog laag in het noorden.' },
+      { titel: 'Zoek het donker op', tekst: 'Weg van straatlantaarns en de gloed van de stad. Onder een donkere hemel zie je ongeveer drie keer zoveel meteoren als in een grote stad.' },
+      { titel: 'Geef je ogen twintig minuten', tekst: 'Kijk niet op je telefoon, of zet hem op rood licht. Pas na een kwartier tot twintig minuten zie je ook de zwakkere meteoren.' },
+      { titel: 'Kleed je als voor een winternacht', tekst: 'Je zit een uur stil in januari. Een ligstoel, een slaapzak, muts en handschoenen, en iets warms te drinken. Een verrekijker heb je niet nodig.' },
+    ],
+    bewolkt:
+      'De Quadrantiden heten ook wel Boötiden, naar het sterrenbeeld Ossenhoeder (Boötes). Hun naam komt van Muurkwadrant, een sterrenbeeld dat niet meer bestaat. ' +
+      'Ze zijn middelsnel, zo’n 41 km/s, en geven af en toe een heldere vuurbol. Het precieze uur van de piek is onzeker: de internationale meteorenorganisatie IMO verwacht hem al rond half 5. ' +
+      'Begin daarom gerust wat eerder. Is het bewolkt, dan is er helaas weinig aan te doen: een dag later is de zwerm vrijwel voorbij.',
+    andere: 'geminiden',
   },
 }
 

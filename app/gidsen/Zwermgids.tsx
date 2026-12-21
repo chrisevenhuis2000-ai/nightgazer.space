@@ -1,7 +1,7 @@
 'use client'
 
 /* ══════════════════════════════════════════════════════════════════════════
-   Zwermgids — /gidsen/leoniden en /gidsen/geminiden
+   Zwermgids — /gidsen/leoniden, /gidsen/geminiden en /gidsen/quadrantiden
 
    Een leespagina die één zoekvraag beantwoordt: wanneer en hoe laat kijk ik.
    Het antwoord staat in de kop en de lede; daaronder één beeld met een taak,
@@ -81,7 +81,7 @@ function Nachtbalk({ g }: { g: Gids }) {
         <span className="pl-zg__hoogte pl-label pl-num" style={{ top: `${(y(30) / 220) * 100}%` }} aria-hidden="true">30°</span>
         <span className="pl-zg__hoogte pl-label pl-num" style={{ top: `${(200 / 220) * 100}%` }} aria-hidden="true">horizon</span>
         {piekOpBalk && (
-          <span className="pl-zg__piektekst pl-label" style={{ left: pct(piekUur!) }} aria-hidden="true">{g.piekTekst}</span>
+          <span className="pl-zg__piektekst pl-label" style={piekUur! > 28 ? { left: pct(piekUur!), transform: 'translateX(calc(-100% - 12px))' } : { left: pct(piekUur!) }} aria-hidden="true">{g.piekTekst}</span>
         )}
         <span
           className="pl-zg__best"
@@ -100,6 +100,7 @@ function Nachtbalk({ g }: { g: Gids }) {
         <span><i className="pl-zg__l pl-zg__l--lijn" aria-hidden="true" />Hoogte van de radiant: hoe hoger, hoe meer meteoren</span>
         <span><i className="pl-zg__l pl-zg__l--donker" aria-hidden="true" />Echt donker, {g.donker.van} tot {g.donker.tot}</span>
         {g.maan.onder && <span><i className="pl-zg__l pl-zg__l--maan" aria-hidden="true" />Maan boven de horizon tot {g.maan.onder}</span>}
+        {!g.maan.onder && g.maan.op && <span className="pl-zg__l-tekst">Maan komt pas om {g.maan.op} op, {g.maan.verlicht}% verlicht</span>}
         {!piekOpBalk && <span className="pl-zg__l-tekst">{g.piekTekst}</span>}
       </figcaption>
       <p className="sr-only">
@@ -198,7 +199,7 @@ export default function Zwermgids({ slug }: { slug: Gids['slug'] }) {
           <Steun />
           <p className="pl-body-s pl-zg__bron">
             Gegevens: piek, aantallen en beste moment van{' '}
-            <a href={`https://hemel.waarnemen.com/meteoorzwermen/${g.naam}_${g.jaar}.html`} target="_blank" rel="noopener" className="pl-voorw__a">hemel.waarnemen.com</a>,
+            <a href={`https://hemel.waarnemen.com/meteoorzwermen/${g.bron ?? `${g.naam}_${g.jaar}`}.html`} target="_blank" rel="noopener" className="pl-voorw__a">hemel.waarnemen.com</a>,
             actieve periode van de <a href="https://www.imo.net/calendar/" target="_blank" rel="noopener" className="pl-voorw__a">IMO</a>.
             Zon, maan en radiant zelf berekend voor Utrecht.
           </p>

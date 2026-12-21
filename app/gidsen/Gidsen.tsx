@@ -77,7 +77,9 @@ const GIDSEN: Gids[] = [
    ochtend voorbij is (persona-rapport 19-11-2026). */
 const zwermen = (vandaag: string): Gids[] => Object.values(ZWERMGIDSEN)
   .map(z => ({ z, voorbij: vandaag > z.tot }))
-  .sort((a, b) => Number(a.voorbij) - Number(b.voorbij))
+  // Wat nog komt eerst; van de terugblikken de recentste. Twee kaarten vullen de rij.
+  .sort((a, b) => Number(a.voorbij) - Number(b.voorbij) || (a.voorbij ? b.z.tot.localeCompare(a.z.tot) : a.z.tot.localeCompare(b.z.tot)))
+  .slice(0, 2)
   .map(({ z, voorbij }) => ({
   href: `/gidsen/${z.slug}/`, soort: voorbij ? `Terugblik · ${z.naam} ${z.jaar}` : 'Meteorenzwerm', kop: voorbij ? `${z.naam} ${z.jaar}: hoe laat en waar je keek` : z.kop,
   tekst: voorbij ? z.terugblik : z.kaart,
@@ -193,7 +195,7 @@ export default function Gidsen() {
         <section className="pl-wrap" aria-labelledby="pl-gidsen-zwermen">
           <div className="pl-band">
             <div className="pl-band__t">
-              <h2 id="pl-gidsen-zwermen" className="pl-h2">Vallende sterren dit najaar</h2>
+              <h2 id="pl-gidsen-zwermen" className="pl-h2">Vallende sterren deze winter</h2>
               <span className="pl-label">Wanneer en hoe laat je kijkt</span>
             </div>
           </div>

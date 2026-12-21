@@ -523,8 +523,8 @@ export function GidsenVerwijzing({ tekst, onClick }: { tekst: string; onClick?: 
 export type Gidstip = { href: string; label: string; tekst: string }
 
 const GIDS_METEOREN: Gidstip = {
-  href: '/gidsen/geminiden/',
-  label: 'Geminiden: vallende sterren kijken op 13-14 december',
+  href: '/gidsen/quadrantiden/',
+  label: 'Quadrantiden: vallende sterren kijken op maandagochtend 4 januari',
   tekst: 'Zelf vallende sterren zien? Hoe laat je kijkt, waar en hoeveel je er ziet, voor heel Nederland.',
 }
 const GIDS_NOORDERLICHT: Gidstip = {
