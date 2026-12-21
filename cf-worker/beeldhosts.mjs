@@ -6,7 +6,9 @@
 //
 //   artikelen (RSS / og:image)  i0.wp.com, images-assets.nasa.gov,
 //                               assets.science.nasa.gov, www.nasa.gov,
-//                               www.esa.int, spacenews.com, science.nasa.gov
+//                               www.esa.int, media.esa.int (ESA-beeldbank,
+//                               sinds december 2026 in hun og:image),
+//                               spacenews.com, science.nasa.gov
 //   overige RSS-bronnen         spaceflightnow.com, www.jpl.nasa.gov,
 //   (scripts/fetch-articles.js) www.planetary.org, i1–i3.wp.com (Jetpack-CDN
 //                               naast i0, zelfde WordPress-sites)
@@ -24,6 +26,7 @@ export const BEELD_HOSTS = new Set([
   'www.nasa.gov',
   'www.jpl.nasa.gov',
   'www.esa.int',
+  'media.esa.int',
   'i0.wp.com', 'i1.wp.com', 'i2.wp.com', 'i3.wp.com',
   'spacenews.com',
   'spaceflightnow.com',
