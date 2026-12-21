@@ -1,7 +1,84 @@
 [
   {
+    "datum": "2026-12-27",
+    "tijd": "12:30",
+    "slug": "wat-ziet-de-satelliet-achter-het-weerbericht",
+    "hook": "Wat ziet de satelliet achter jouw weerbericht?",
+    "vraag": "Hoe ziet één satelliet de hele aarde?"
+  },
+  {
+    "datum": "2026-12-27",
+    "tijd": "07:30",
+    "slug": "hoe-lang-duurt-een-rondje-van-de-zon",
+    "hook": "Hoe lang duurt één rondje van de zon?",
+    "vraag": "Hoe snel reist ons zonnestelsel door de Melkweg?"
+  },
+  {
+    "datum": "2026-12-26",
+    "tijd": "12:30",
+    "slug": "heeft-europa-meer-water-dan-de-aarde",
+    "hook": "Heeft ijsmaan Europa meer water dan de aarde?",
+    "vraag": "Hoe kan een maan die een kwart zo breed is meer water hebben?"
+  },
+  {
+    "datum": "2026-12-26",
+    "tijd": "07:30",
+    "slug": "is-de-aarde-een-appel-hoe-dun-is-de-lucht",
+    "hook": "Is de aarde een appel, dan is de lucht…",
+    "vraag": "Hoe dik is de laag lucht om de aarde eigenlijk?"
+  },
+  {
+    "datum": "2026-12-25",
+    "tijd": "12:30",
+    "slug": "hoe-groot-is-een-zonnevlek",
+    "hook": "Dat donkere stipje op de zon: hoe groot is het?",
+    "vraag": "Waarom is een zonnevlek donker, en past de aarde erin?"
+  },
+  {
+    "datum": "2026-12-24",
+    "tijd": "07:30",
+    "slug": "hoe-heet-en-koud-wordt-het-op-de-maan",
+    "hook": "Hoe heet en hoe koud wordt het op de maan?",
+    "vraag": "Waarom wordt het op de maan zo veel heter en kouder dan op aarde?"
+  },
+  {
+    "datum": "2026-12-23",
+    "tijd": "12:30",
+    "slug": "zonsverduistering-op-een-planetoide",
+    "hook": "Een zonsverduistering op een planetoïde",
+    "vraag": "Hoe werpt een maantje van 151 meter een schaduw op zijn grote buur?"
+  },
+  {
+    "datum": "2026-12-23",
+    "tijd": "07:30",
+    "slug": "hoeveel-keer-past-mars-in-de-aarde",
+    "hook": "Hoeveel keer past Mars in de aarde?",
+    "vraag": "Waarom past een planeet die half zo breed is er zes keer in?"
+  },
+  {
+    "datum": "2026-12-22",
+    "tijd": "12:30",
+    "slug": "kan-een-ster-feller-zijn-dan-een-sterrenstelsel",
+    "hook": "Eén ster zo fel als een heel sterrenstelsel?",
+    "vraag": "Hoe meet een ontploffende ster de afstand in het heelal?"
+  },
+  {
+    "datum": "2026-12-21",
+    "tijd": "12:30",
+    "slug": "waarom-is-de-ruimte-zwart",
+    "hook": "Waarom is de lucht blauw maar de ruimte zwart?",
+    "vraag": "Waarom is het in de ruimte donker, terwijl de zon er gewoon schijnt?"
+  },
+  {
     "datum": "2026-12-21",
     "tijd": "07:30",
+    "slug": "waarom-is-de-zon-niet-geel",
+    "hook": "De zon is helemaal niet geel",
+    "vraag": "Waarom zie je bij zonsondergang dan toch een gele en oranje zon?"
+  },
+  {
+    "datum": "2026-12-20",
+    "tijd": "12:30",
     "slug": "hoe-lang-duurt-de-langste-nacht",
     "hook": "Maandag de langste nacht van het jaar. Hoe lang?",
     "vraag": "Hoeveel uur zit er in Nederland tussen zonsondergang en zonsopkomst?"
@@ -9,9 +86,9 @@
   {
     "datum": "2026-12-20",
     "tijd": "07:30",
-    "slug": "waarom-twinkelen-sterren",
-    "hook": "Waarom twinkelen sterren?",
-    "vraag": "En waarom doet een planeet dat bijna niet?"
+    "slug": "waarom-is-venus-heter-dan-mercurius",
+    "hook": "Mercurius staat dichter bij de zon. Waarom is Venus heter?",
+    "vraag": "Hoe kan een planeet verder van de zon toch heter zijn?"
   },
   {
     "datum": "2026-12-19",
