@@ -135,6 +135,7 @@ export default function Vandaag({ items, reels = [], nieuwste, gebouwd }: {
             <div className="pl-band">
               <div className="pl-band__t">
                 <h2 id="pl-vdg-reels" className="pl-h2">{reel ? 'Uitleg bij eerdere reels' : 'Uitleg bij onze reels'}</h2>
+                <Link href="/uitleg/" className="pl-label">Alle uitleg</Link>
               </div>
             </div>
             <ol className="pl-vdg__lijst">

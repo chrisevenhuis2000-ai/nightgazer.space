@@ -16,9 +16,8 @@
      2027 en de AMS op 4 januari 03:25 UT (04:25 onze tijd), marge zo'n
      2,5 uur; ZHR 80 (60 tot 200). hemel.waarnemen.com (Bootiden_2027) zet de
      piek op ±05:45 en rekent met 75 tot 105 per uur; dat is het gunstigste
-     geval. Wij noemen 25 tot 50: ZHR 80 maal de hoogte van de radiant
-     (45 tot 60°), gehalveerd voor een gewone donkere Nederlandse hemel; de
-     AMS noemt 25 per uur. Radiant RA 230°, dec +49°. Zon, maan en radiant
+     geval. Wij noemen het getal van de AMS (amsmeteors.org): rond de 25 per
+     uur onder een donkere hemel. Radiant RA 230°, dec +49°. Zon, maan en radiant
      berekend voor Utrecht.
    Een volgend jaar betekent nieuwe getallen: werk dan dit bestand bij. */
 
@@ -157,13 +156,13 @@ export const ZWERMGIDSEN: Record<Zwermgids['slug'], Zwermgids> = {
     slug: 'quadrantiden',
     naam: 'Quadrantiden',
     jaar: 2027,
-    bronTekst: 'Gegevens: piek en actieve periode van de internationale meteorenorganisatie IMO (kalender 2027). Het aantal per uur is onze eigen, voorzichtige schatting op basis van hun cijfers. Zon, maan en radiant zelf berekend voor Utrecht.',
+    bronTekst: 'Gegevens: piek en actieve periode van de internationale meteorenorganisatie IMO (kalender 2027). Het aantal per uur onder een donkere hemel komt van de American Meteor Society. Zon, maan en radiant zelf berekend voor Utrecht.',
     tot: '2027-01-04',
     terugblik: 'De piek is voorbij. De Quadrantiden pieken maar een paar uur; de volgende zwerm van betekenis zijn de Lyriden in april.',
     kop: 'Quadrantiden 2027: vallende sterren in de vroege ochtend van maandag 4 januari',
     lede:
       'De eerste meteorenzwerm van het jaar is in 2027 meteen een van de beste. De Quadrantiden pieken in de vroege ochtend van maandag 4 januari. ' +
-      'Onder een donkere hemel zie je tussen half 5 en half 7 zo’n 25 tot 50 meteoren per uur, in een goed jaar meer. De maan is een smal sikkeltje en komt pas om 06:25 op.',
+      'Onder een donkere hemel zie je tussen half 5 en half 7 rond de 25 meteoren per uur, in een goed jaar meer. De maan is een smal sikkeltje en komt pas om 06:25 op.',
     kaart: 'De eerste zwerm van het jaar, met dit keer een donkere hemel. Het meest zie je maandagochtend 4 januari tussen half 5 en half 7.',
     beeld: {
       nasaId: 'NHQ202108110001',
@@ -173,7 +172,7 @@ export const ZWERMGIDSEN: Record<Zwermgids['slug'], Zwermgids> = {
     specs: [
       { label: 'Beste nacht',   waarde: 'zo 3 op ma 4 jan' },
       { label: 'Beste moment',  waarde: 'ma 4 jan, 04:30 tot 06:30' },
-      { label: 'Per uur',       waarde: '25 tot 50' },
+      { label: 'Per uur',       waarde: 'rond de 25' },
       { label: 'Maan op',       waarde: '06:25, 12% verlicht' },
       { label: 'Snelheid',      waarde: '41 km/s' },
       { label: 'Actief',        waarde: '28 dec tot 12 jan' },

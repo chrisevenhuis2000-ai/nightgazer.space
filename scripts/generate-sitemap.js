@@ -34,6 +34,7 @@ const pages = [
   { loc: '/spellen/sterrenbeeld',          changefreq: 'daily',   priority: '0.6' },
   { loc: '/spellen/zandbak',               changefreq: 'monthly', priority: '0.5' },
   { loc: '/leren',                         changefreq: 'weekly',  priority: '0.6' },
+  { loc: '/uitleg',                        changefreq: 'weekly',  priority: '0.7' },
   { loc: '/leren/exoplaneten',             changefreq: 'weekly',  priority: '0.7' },
   { loc: '/leren/wormgaten',              changefreq: 'monthly', priority: '0.6' },
   { loc: '/leren/zwarte-gaten',            changefreq: 'monthly', priority: '0.7' },

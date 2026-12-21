@@ -10,9 +10,9 @@ source: "NASA"
 sourceUrl: "https://eyes.nasa.gov/apps/dsn-now/dsn.html"
 tipSource: "SpaceflightNow"
 tipUrl: "https://spaceflightnow.com/2026/11/18/nasas-voyager-1-is-one-light-day-from-earth/"
-imageUrl: "http://eyes.nasa.gov/dsn/images/thumbnail.jpg"
-imageAlt: "NASA’s Voyager 1 is one light-day from Earth"
-imageCredit: "NASA"
+imageUrl: "https://images-assets.nasa.gov/image/PIA26353/PIA26353~medium.jpg"
+imageAlt: "Illustratie van een Voyager-sonde in de ruimte tussen de sterren"
+imageCredit: "NASA/JPL-Caltech (illustratie)"
 kernpunten: ["Voyager 1 staat nu één lichtdag van de aarde, zodat een signaal een volle dag onderweg is.","Het contact verloopt via NASA's Deep Space Network met drie antennecomplexen, waaronder Madrid en Canberra.","Op DSN Now is de activiteit van de antennes live te volgen, al kunnen tests en verkeerde signalen soms een vertekend beeld geven."]
 kerncijfers: [{"waarde":"5","eenheid":"seconden","label":"verversingstijd DSN Now"}]
 ---
