@@ -197,12 +197,14 @@ export default function Zwermgids({ slug }: { slug: Gids['slug'] }) {
             </Link>
           </div>
           <Steun />
+          {g.bronTekst ? <p className="pl-body-s pl-zg__bron">{g.bronTekst}</p> : (
           <p className="pl-body-s pl-zg__bron">
             Gegevens: piek, aantallen en beste moment van{' '}
-            <a href={`https://hemel.waarnemen.com/meteoorzwermen/${g.bron ?? `${g.naam}_${g.jaar}`}.html`} target="_blank" rel="noopener" className="pl-voorw__a">hemel.waarnemen.com</a>,
+            <a href={`https://hemel.waarnemen.com/meteoorzwermen/${g.naam}_${g.jaar}.html`} target="_blank" rel="noopener" className="pl-voorw__a">hemel.waarnemen.com</a>,
             actieve periode van de <a href="https://www.imo.net/calendar/" target="_blank" rel="noopener" className="pl-voorw__a">IMO</a>.
             Zon, maan en radiant zelf berekend voor Utrecht.
           </p>
+          )}
         </section>
       </main>
 
