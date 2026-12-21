@@ -4,7 +4,7 @@ import { startset } from '@/lib/article-index'
 import { ogBeeld } from '@/lib/og'
 
 export const metadata: Metadata = {
-  title:       'Nieuws',
+  title:       'Ruimtenieuws in gewoon Nederlands: astronomie en ruimtevaart',
   description: 'Het laatste astronomie- en ruimtevaartnieuws in het Nederlands. Dagelijks bijgewerkt met artikelen over NASA, ESA, JWST en meer.',
   alternates:  { canonical: '/nieuws/' },
   openGraph: {

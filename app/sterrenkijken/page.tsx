@@ -3,7 +3,7 @@ import Belichtingstabel from './Belichtingstabel'
 import { ogBeeld } from '@/lib/og'
 
 export const metadata: Metadata = {
-  title:       'Sterrenkijken',
+  title:       'Sterrenkijken vanavond: is het helder? Live hemelweer voor Nederland',
   description: 'Wordt het helder vannacht? Live hemelweer per uur: wolken per laag, doorzicht, seeing, dauw en de maan, het beste kijkvenster en zeven nachten vooruit. Plus donkere plekken, ISS-overkomsten en noorderlicht.',
   alternates:  { canonical: '/sterrenkijken/' },
   openGraph: {
