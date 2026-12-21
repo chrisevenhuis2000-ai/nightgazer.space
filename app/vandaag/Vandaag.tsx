@@ -31,7 +31,7 @@ import { Cadeautijd } from '@/app/_plate/Cadeautijd'
 import { OmhoogBlok } from '@/app/_plate/OmhoogBlok'
 import { archivo, FOOTER_COLS, PlateHead, editionLabel, img } from '@/app/_plate/shared'
 import { Ico } from '@/app/_plate/Instruments'
-import { artikelLink, nuInNederland, reelLink, reelNu, uitArchief, zichtbaar, type BioReel, type DagmapItem } from '@/lib/dagmap'
+import { artikelLink, nuInNederland, reelLink, reelNu, reelsLijst, uitArchief, zichtbaar, type BioReel, type DagmapItem } from '@/lib/dagmap'
 import { HULPMIDDEL, NACHTEN } from '@/lib/omhoog'
 
 const INSTAGRAM = 'https://www.instagram.com/nightgazer.space/'
@@ -68,6 +68,8 @@ export default function Vandaag({ items, reels = [], nieuwste, gebouwd }: {
   const carrouselVandaag = opPost && lijst[0]?.datum === vandaag
   // Een reel die naar de bio verwijst gaat een week lang voor alles: wie van die reel komt, moet zijn artikel meteen zien.
   const reel = reelNu(reels, nu)
+  // Er gaan meerdere reels per dag uit: de uitleg van de andere reels staat er direct onder.
+  const meerReels = reelsLijst(reels, nu).filter(r => r.slug !== reel?.slug)
   const nachtEerst = !reel && !!nacht && !carrouselVandaag
   const top: Kaart | undefined = reel ?? (nachtEerst ? undefined : lijst[0])
   const rest: Kaart[] = reel ? lijst.filter(k => k.slug !== reel.slug) : nachtEerst ? lijst : lijst.slice(1)
@@ -110,7 +112,7 @@ export default function Vandaag({ items, reels = [], nieuwste, gebouwd }: {
               )}
               <div className="pl-uhero__in">
                 <span className="pl-label pl-label--stamp">
-                  {reel ? `Uit onze reel · ${datumTekst(reel.datum)}` : !opPost ? 'Het nieuwste artikel' : carrouselVandaag ? `Vandaag op Instagram · ${datumTekst(top.datum)}` : `Laatste carrousel · ${datumTekst(top.datum)}`}
+                  {reel ? 'De uitleg bij onze reel' : !opPost ? 'Het nieuwste artikel' : carrouselVandaag ? `Vandaag op Instagram · ${datumTekst(top.datum)}` : `Laatste carrousel · ${datumTekst(top.datum)}`}
                 </span>
                 <h1 id="pl-vdg-kop" className="pl-h1 pl-vdg__hook">{top.hook || top.title}</h1>
                 {!reel && opPost && uitArchief(top) && <span className="pl-label">{archiefTekst(top)}</span>}
@@ -118,13 +120,39 @@ export default function Vandaag({ items, reels = [], nieuwste, gebouwd }: {
                 <p className="pl-uhero__lede">{top.excerpt}</p>
                 <div className="pl-vdg__actie">
                   <Link href={reel ? reelLink(reel) : artikelLink(top)} className="pl-btn pl-btn--act">
-                    {reel ? 'Lees het artikel' : opPost ? 'Lees het antwoord' : 'Lees het artikel'}
+                    {reel ? 'Lees de uitleg' : opPost ? 'Lees het antwoord' : 'Lees het artikel'}
                     <Ico.arrow />
                   </Link>
                   {(reel || opPost) && <span className="pl-vdg__titel">{top.title}</span>}
                 </div>
               </div>
             </div>
+          </section>
+        )}
+
+        {meerReels.length > 0 && (
+          <section className="pl-wrap" aria-labelledby="pl-vdg-reels">
+            <div className="pl-band">
+              <div className="pl-band__t">
+                <h2 id="pl-vdg-reels" className="pl-h2">{reel ? 'Uitleg bij eerdere reels' : 'Uitleg bij onze reels'}</h2>
+              </div>
+            </div>
+            <ol className="pl-vdg__lijst">
+              {meerReels.slice(0, 8).map(r => (
+                <li key={`reel-${r.datum}-${r.slug}`}>
+                  <Link href={reelLink(r)} className="pl-vdg__rij">
+                    <span className="pl-vdg__fig" aria-hidden="true">
+                      {r.imageUrl && <span className="pl-emulsion pl-emulsion--sm"><img src={img(r.imageUrl, 320)} alt="" loading="lazy" onError={e => { e.currentTarget.style.visibility = 'hidden' }} /></span>}
+                    </span>
+                    <span className="pl-vdg__tekst">
+                      <span className="pl-label">Reel</span>
+                      <span className="pl-vdg__t">{r.hook || r.title}</span>
+                      <span className="pl-body-s">{r.vraag || r.title}</span>
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ol>
           </section>
         )}
 

@@ -1,5 +1,40 @@
 [
   {
+    "datum": "2026-12-21",
+    "tijd": "07:30",
+    "slug": "hoe-lang-duurt-de-langste-nacht",
+    "hook": "Maandag de langste nacht van het jaar. Hoe lang?",
+    "vraag": "Hoeveel uur zit er in Nederland tussen zonsondergang en zonsopkomst?"
+  },
+  {
+    "datum": "2026-12-20",
+    "tijd": "07:30",
+    "slug": "waarom-twinkelen-sterren",
+    "hook": "Waarom twinkelen sterren?",
+    "vraag": "En waarom doet een planeet dat bijna niet?"
+  },
+  {
+    "datum": "2026-12-19",
+    "tijd": "12:30",
+    "slug": "waarom-is-mars-rood",
+    "hook": "Waarom is Mars rood?",
+    "vraag": "Wat heeft roest met water te maken?"
+  },
+  {
+    "datum": "2026-12-13",
+    "tijd": "07:30",
+    "slug": "waarom-zien-we-altijd-dezelfde-kant-van-de-maan",
+    "hook": "Waarom zie je altijd dezelfde kant van de maan?",
+    "vraag": "Draait de maan dan niet?"
+  },
+  {
+    "datum": "2026-12-12",
+    "tijd": "07:30",
+    "slug": "waar-eindigt-het-zonnestelsel",
+    "hook": "Ons zonnestelsel heeft een rand. En die golft.",
+    "vraag": "Waar ligt die rand, en wat laat hem bewegen?"
+  },
+  {
     "datum": "2026-12-08",
     "tijd": "11:30",
     "tot": "2026-12-15",
