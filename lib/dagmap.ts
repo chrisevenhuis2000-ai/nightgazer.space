@@ -38,6 +38,14 @@ export function reelNu<T extends BioReel>(reels: T[], nu: string): T | undefined
   return zichtbaar(reels, nu).find(r => nu.slice(0, 10) < (r.tot || plusDagen(r.datum, REEL_DAGEN)))
 }
 
+/** Zo lang blijft de uitleg van een reel in de lijst "Uitleg bij onze reels" op /vandaag. */
+export const REEL_LIJST_DAGEN = 45
+
+/** Alle reels met uitleg die live zijn en nog in de lijst horen, nieuwste eerst. */
+export function reelsLijst<T extends BioReel>(reels: T[], nu: string): T[] {
+  return zichtbaar(reels, nu).filter(r => nu.slice(0, 10) < plusDagen(r.datum, REEL_LIJST_DAGEN))
+}
+
 /** Link naar het artikel vanuit een reel. */
 export function reelLink(r: Pick<DagmapRegel, 'slug' | 'datum'>): string {
   return `/nieuws/${r.slug}/?utm_source=instagram&utm_medium=reel&utm_campaign=reel-${r.datum}`
