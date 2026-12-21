@@ -3,7 +3,7 @@ import Lanceermanifest from './Lanceermanifest'
 import { ogBeeld } from '@/lib/og'
 
 export const metadata: Metadata = {
-  title:       'Ruimtemissies',
+  title:       'Ruimtemissies volgen: lanceringen van NASA, ESA en SpaceX',
   description: 'Volg actieve en geplande ruimtemissies van NASA, ESA, SpaceX en meer. Het lanceermanifest van dit jaar, wat er nu vliegt en wat al gevlogen heeft.',
   alternates:  { canonical: '/missies/' },
   openGraph: {

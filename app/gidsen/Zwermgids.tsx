@@ -117,6 +117,22 @@ export default function Zwermgids({ slug }: { slug: Gids['slug'] }) {
   return (
     <div className={`pl ${archivo.variable}`}>
       <a href="#pl-main" className="skip-link">Ga naar hoofdinhoud</a>
+      {/* Voor zoekmachines: wat deze pagina is en bij welke nacht hij hoort. */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'Article',
+          headline: g.kop,
+          description: g.lede,
+          inLanguage: 'nl',
+          image: `https://images-assets.nasa.gov/image/${g.beeld.nasaId}/${g.beeld.nasaId}~medium.jpg`,
+          mainEntityOfPage: `https://nightgazer.space/gidsen/${g.slug}/`,
+          author: { '@type': 'Organization', name: 'NightGazer', url: 'https://nightgazer.space/' },
+          publisher: { '@type': 'Organization', name: 'NightGazer', url: 'https://nightgazer.space/' },
+          about: { '@type': 'Thing', name: `${g.naam} ${g.jaar}` },
+        }) }}
+      />
       <PlateHead total={g.stappen.length} edition={editionLabel()} current="gidsen" totalLabel="stappen" />
 
       <main id="pl-main" tabIndex={-1} className="pl-stack">
