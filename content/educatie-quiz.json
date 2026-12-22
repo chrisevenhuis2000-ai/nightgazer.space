@@ -1510,6 +1510,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-12-22",
+      "slug": "hoe-lang-duurt-de-langste-nacht",
+      "titel": "Hoe lang duurt de langste nacht van het jaar?",
+      "beg": {
+        "q": "Waarom is het in de winter bij ons kouder en korter licht?",
+        "options": [
+          "Omdat de aarde dan het verst van de zon af staat",
+          "Omdat de zon in de winter zwakker straalt",
+          "Omdat de aarde scheef staat, zodat het noordelijk halfrond van de zon af hangt",
+          "Omdat de maan dan het zonlicht deels tegenhoudt"
+        ],
+        "correct": 2,
+        "explain": "De aardas staat scheef. In de winter hangt ons halfrond van de zon af, dus is de dag korter en valt het licht schuiner in. De aarde staat in januari juist het dichtst bij de zon."
+      },
+      "ama": {
+        "q": "Wanneer staat de aarde het dichtst bij de zon, en wat zegt dat over de oorzaak van de seizoenen?",
+        "options": [
+          "Begin januari; in de winter is de aarde dus warmer door de grotere nabijheid",
+          "Begin juli; de scheve stand van de aardas speelt geen rol",
+          "Begin juli; de seizoenen komen door de afstand tot de zon",
+          "Begin januari; de seizoenen komen niet door de afstand maar door de scheve stand van de aardas"
+        ],
+        "correct": 3,
+        "explain": "Rond begin januari staat de aarde op ongeveer 147 miljoen km van de zon, begin juli op 152 miljoen km. Toch is het in januari winter op het noordelijk halfrond, omdat de aardas 23,4 graden helt en het zonlicht dan schuiner invalt."
+      },
+      "pro": {
+        "q": "Waarom blijven de ochtenden nog tot eind december later donker worden, terwijl de vroegste zonsondergang al rond 13 december was?",
+        "options": [
+          "Omdat de aardas in december iets van helling verandert",
+          "Omdat de zonnewende pas eind december plaatsvindt",
+          "Omdat de aardbaan elliptisch is en de aardas scheef staat, waardoor de ware zonnetijd afwijkt van de gemiddelde zonnetijd (tijdvergelijking)",
+          "Omdat de atmosfeer het zonlicht in de ochtend sterker breekt dan 's avonds"
+        ],
+        "correct": 2,
+        "explain": "Door de elliptische baan en de helling van de aardas staat de zon niet elke dag precies om 12 uur op haar hoogste punt. Dit verschil heet de tijdvergelijking en verschuift het moment van zonsopgang en zonsondergang ten opzichte van de zonnewende."
+      }
+    },
+    {
       "datum": "2026-12-21",
       "slug": "apod-2026-december-20-solstice-a-year-of-california-sunsets",
       "titel": "Zonnewende in beeld: een jaar lang zonsondergangen boven Californië",
@@ -2002,45 +2040,7 @@
         "correct": 2,
         "explain": "In de formule is F lineair in ρ, terwijl v, C_D en A gelijk blijven. Bij hogere ρ is er meer afremming en dus meer energieverlies per baan, waardoor de baan sneller krimpt. Omdat ρ in de thermosfeer sterk varieert met zonneactiviteit, is de dichtheid de grootste onzekerheid in baanvoorspellingen."
       }
-    },
-    {
-      "datum": "2026-12-08",
-      "slug": "nasas-imap-reveals-new-structures-at-solar-systems-edge",
-      "titel": "NASA-sonde IMAP ontdekt nieuwe structuren aan de rand van het zonnestelsel",
-      "beg": {
-        "q": "Waarom kunnen wetenschappers met de sonde IMAP achterhalen waar bepaalde deeltjes aan de rand van het zonnestelsel vandaan kwamen?",
-        "options": [
-          "De deeltjes sturen zelf een radiosignaal uit met daarin hun herkomst",
-          "De deeltjes laten een zichtbaar spoor achter in de ruimte",
-          "Neutrale deeltjes worden niet afgebogen door magnetische velden en vliegen daarom in een rechte lijn naar de sonde",
-          "De deeltjes bewegen sneller dan het licht en komen daardoor altijd als eerste aan"
-        ],
-        "correct": 2,
-        "explain": "Deeltjes zonder lading trekken zich niets aan van magnetische velden, dus ze vliegen rechtdoor. Als je ziet uit welke richting ze komen, weet je waar ze zijn ontstaan. Geladen deeltjes worden juist door magnetische velden alle kanten op gebogen."
-      },
-      "ama": {
-        "q": "Hoe worden energetische neutrale atomen (ENA's) gevormd die IMAP gebruikt om de rand van de heliosfeer in kaart te brengen?",
-        "options": [
-          "Geladen zonnewinddeeltjes pikken aan de rand van de heliosfeer een elektron op en worden neutraal",
-          "Kosmische straling wordt in de aardatmosfeer omgezet in neutrale atomen",
-          "Neutrale waterstofatomen worden door de zon gesplitst in protonen en neutronen",
-          "Atomen in de stralingsgordels van de aarde verliezen hun neutronen"
-        ],
-        "correct": 0,
-        "explain": "Geladen deeltjes uit de zonnewind nemen via ladingsuitwisseling een elektron op en worden neutraal. Daardoor ontsnappen ze aan de magnetische velden en reizen ze rechtdoor, zodat hun herkomst te bepalen is. Dit principe gebruikte ook IBEX al."
-      },
-      "pro": {
-        "q": "Waarom bieden ENA-metingen een directe afbeelding van de plasmagebieden aan de rand van de heliosfeer, terwijl geladen deeltjes dat niet doen?",
-        "options": [
-          "Na ladingsuitwisseling is de Lorentzkracht nul, dus de ENA's volgen ballistische, rechte banen vanaf de bronregio",
-          "ENA's worden in de heliosfeer door de zonnewind afgeremd en bewaren daardoor hun oorspronkelijke richting",
-          "ENA's planten zich als elektromagnetische golf voort met de lichtsnelheid in vacuüm",
-          "ENA's hebben een veel hogere energie dan geladen deeltjes en worden daardoor niet door zwaartekracht beïnvloed"
-        ],
-        "correct": 0,
-        "explain": "De Lorentzkracht F = qv×B is nul bij q = 0, dus ENA's worden niet afgebogen door interplanetaire of interstellaire magnetische velden. Hun aankomstrichting wijst daardoor naar de bronregio. Op de weg naar de sonde kunnen ze nog wel door zwaartekracht en stralingsdruk worden beïnvloed, maar die effecten zijn klein ten opzichte van de rechte baan."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-21T07:28:37.552Z"
+  "bijgewerkt": "2026-12-22T07:29:53.264Z"
 }
