@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-21T07:44:09.580Z",
+    "lastUpdated": "2026-12-22T07:44:29.818Z",
     "autoUpdated": []
   },
   "missions": [
@@ -2950,7 +2950,7 @@
       "agencyColor": "#ffa040",
       "status": "gepland",
       "soort": "missie",
-      "launched": "22 dec 2026",
+      "launched": "23 dec 2026",
       "objective": "Lancering van de tweede Metop-SG B-weersatelliet van EUMETSAT in een zonsynchrone baan.",
       "body": "Sun-Synchronous Orbit",
       "highlight": "Gepland voor 18 december 2026",
@@ -2965,7 +2965,7 @@
       "missionUrl": "https://www.eumetsat.int/",
       "timeline": [
         {
-          "date": "22 dec 2026",
+          "date": "23 dec 2026",
           "event": "Geplande lancering van Metop-SG B1"
         }
       ],
@@ -3848,10 +3848,10 @@
       "agencyColor": "#c080ff",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "26 dec 2026",
       "objective": "Lancering van BlackSky Gen-3-aardobservatiesatellieten naar een lage baan om de aarde.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: Q4 2026",
+      "highlight": "Lancering gepland: 26 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
@@ -3863,7 +3863,7 @@
       "missionUrl": "",
       "timeline": [
         {
-          "date": "Q4 2026",
+          "date": "26 dec 2026",
           "event": "Geplande lancering van BlackSky Gen-3 7"
         }
       ],
@@ -3881,7 +3881,7 @@
         "low earth orbit"
       ],
       "_lastClaudeUpdate": "2026-10-03T12:51:03.506Z",
-      "launchPrecision": "Quarter 4"
+      "launchPrecision": "Hour"
     },
     {
       "id": "blacksky-gen-3-8",
@@ -6680,7 +6680,7 @@
       "status": "gepland",
       "soort": "lancering",
       "launched": "21 dec 2026",
-      "launchPrecision": "Minute",
+      "launchPrecision": "Second",
       "objective": "Lancering van Starlink-satellieten naar Low Earth Orbit met de Starship-raket.",
       "body": "Low Earth Orbit",
       "highlight": "Lancering gepland: 21 dec 2026",
