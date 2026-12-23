@@ -1,7 +1,10 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-22T07:44:29.818Z",
-    "autoUpdated": []
+    "lastUpdated": "2026-12-23T07:44:12.771Z",
+    "autoUpdated": [
+      "loxsat-1",
+      "starlink-group-31-3-starship-flight-16"
+    ]
   },
   "missions": [
     {
@@ -1635,25 +1638,25 @@
       "name": "LOXSAT 1",
       "agency": "Rocket Lab",
       "agencyColor": "#c080ff",
-      "status": "gepland",
+      "status": "voltooid",
       "soort": "lancering",
       "launched": "23 dec 2026",
       "objective": "Demonstratie van een volledig cryogeen vloeistofbeheersysteem in een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 23 dec 2026",
+      "highlight": "Gelanceerd op 23 dec 2026 met Electron",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
       "description": "LOXSAT 1 is een demonstratiesatelliet die een compleet cryogeen zuurstofbeheersysteem in een lage aardbaan test, ontwikkeld door Eta Space en gefinancierd via NASA's Tipping Point-programma. Het systeem wordt geïntegreerd op een Rocket Lab Photon-LEO-satellietbus en zal gedurende negen maanden cruciale gegevens verzamelen over de opslag en overdracht van vloeibare zuurstof in de ruimte. De missie moet aantonen dat cryogene vloeistoffen betrouwbaar in de ruimte bewaard en overgeheveld kunnen worden, een sleuteltechnologie voor toekomstige ruimteverkenning. Eta Space wil de opgedane kennis gebruiken om een commercieel brandstofopslag- en transferdepot te bouwen dat meerdere klanten kan bedienen.",
       "vehicle": "Electron",
-      "launchSite": "Unknown Pad",
+      "launchSite": "Rocket Lab Launch Complex 1B",
       "duration": "Onbekend",
       "distanceKm": "Onbekend",
       "missionUrl": "https://www.nasa.gov",
       "timeline": [
         {
           "date": "23 dec 2026",
-          "event": "Geplande lancering van LOXSAT 1"
+          "event": "Gelanceerd"
         }
       ],
       "facts": [],
@@ -2950,7 +2953,7 @@
       "agencyColor": "#ffa040",
       "status": "gepland",
       "soort": "missie",
-      "launched": "23 dec 2026",
+      "launched": "31 jan 2027",
       "objective": "Lancering van de tweede Metop-SG B-weersatelliet van EUMETSAT in een zonsynchrone baan.",
       "body": "Sun-Synchronous Orbit",
       "highlight": "Gepland voor 18 december 2026",
@@ -2965,7 +2968,7 @@
       "missionUrl": "https://www.eumetsat.int/",
       "timeline": [
         {
-          "date": "23 dec 2026",
+          "date": "januari 2027",
           "event": "Geplande lancering van Metop-SG B1"
         }
       ],
@@ -2989,7 +2992,7 @@
         "arianespace"
       ],
       "_lastClaudeUpdate": "2026-11-28T16:23:31.766Z",
-      "launchPrecision": "Minute"
+      "launchPrecision": "Month"
     },
     {
       "id": "cas500-2-others",
@@ -6677,13 +6680,13 @@
       "name": "Starlink Group 31-3 (Starship Flight 16)",
       "agency": "SpaceX",
       "agencyColor": "#3dcfdf",
-      "status": "gepland",
+      "status": "voltooid",
       "soort": "lancering",
       "launched": "21 dec 2026",
       "launchPrecision": "Second",
       "objective": "Lancering van Starlink-satellieten naar Low Earth Orbit met de Starship-raket.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 21 dec 2026",
+      "highlight": "Gelanceerd op 21 dec 2026 met Starship",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -6696,7 +6699,7 @@
       "timeline": [
         {
           "date": "21 dec 2026",
-          "event": "Geplande lancering van Starlink Group 31-3 (Starship Flight 16)"
+          "event": "Gelanceerd"
         }
       ],
       "facts": [],
