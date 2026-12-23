@@ -199,7 +199,7 @@ export function QuickBar({ articles, active, onPick }: {
   return (
     <div className="pl-quick">
       <div className="pl-quick__in">
-        <button type="button" className="pl-search" onClick={openSearch} aria-label="Zoek in het archief">
+        <button type="button" className="pl-search" onClick={openSearch} aria-label="Zoeken in het archief">
           <Ico.search />
           <span className="pl-search__word">Zoeken</span>
           <kbd aria-hidden="true">⌘K</kbd>

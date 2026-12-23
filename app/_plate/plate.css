@@ -1066,7 +1066,8 @@ a:hover .pl-emulsion > img,
 }
 .pl-tag__n {
   font-size: 0.75rem;
-  opacity: 0.75;
+  /* geen opacity: met 0.75 haalde het getal 3.8:1, onder de 4.5:1 van AA */
+  color: var(--pl-ink-2);
   /* reserve the widest plausible count so the row does not reflow when the
      real article index replaces the fallback */
   min-width: 2.4ch;
@@ -5659,7 +5660,7 @@ a:hover .pl-emulsion > img,
 .nb-feiten__v small { font-size: .5em; color: var(--pl-ink-3); }
 .nb-feiten__s { font-size: .9375rem; color: var(--pl-ink-2); line-height: 1.45; }
 .nb-hero__onder { position: relative; z-index: 1; border-top: 1px solid var(--pl-rule); padding: 16px clamp(16px, 2.4vw, 28px); color: var(--pl-ink-2); font-size: .95rem; }
-.nb-hero__onder a { color: var(--pl-act); }
+.nb-hero__onder a { color: var(--pl-act); text-decoration: underline; text-underline-offset: 3px; }
 
 @media (max-width: 700px) {
   .nb-hero__maan { width: 420px; height: 420px; right: -200px; top: 20px; }
