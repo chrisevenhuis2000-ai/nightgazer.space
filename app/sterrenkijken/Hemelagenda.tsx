@@ -15,6 +15,10 @@
    ══════════════════════════════════════════════════════════════════════════ */
 
 import { useMemo, useState } from 'react'
+import Link from 'next/link'
+import { maandpagina } from '@/lib/maandpagina'
+
+const maand = maandpagina()
 import { METEORS, showerWindow, zwermAgenda, type Shower } from '@/lib/sky-data'
 import { buildSchedule, type ScheduledLaunch } from '@/lib/mission-schedule'
 import { downloadIcs, slugFile, type CalEvent } from '@/lib/ics'
@@ -193,6 +197,13 @@ export default function Hemelagenda() {
 
       {zichtbaar.length === 0 && (
         <p className="pl-body-s">Niets gepland in deze categorie.</p>
+      )}
+
+      {maand && (
+        <p className="pl-agenda__voet pl-body-s">
+          Planeten, maanfasen en de beste avonden op een rij:{' '}
+          <Link href={`/nieuws/${maand.slug}/`} className="pl-voorw__a">{maand.titel}</Link>.
+        </p>
       )}
 
       {geschat > 0 && (

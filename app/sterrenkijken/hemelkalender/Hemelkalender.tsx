@@ -10,6 +10,7 @@
    ══════════════════════════════════════════════════════════════════════════ */
 
 import Link from 'next/link'
+import { maandpagina } from '@/lib/maandpagina'
 import { SiteFooter } from '../../components/SiteFooter'
 import { archivo, FOOTER_COLS, PlateHead, editionLabel } from '@/app/_plate/shared'
 import { Ico } from '@/app/_plate/Instruments'
@@ -18,6 +19,8 @@ import {
   KALENDER_URL, KALENDER_PRIJS, KALENDER_JAAR, KALENDER_KOP,
   HOOGTEPUNTEN, INHOUD, VOORBEELDEN, MAANDBEELDEN,
 } from '@/lib/hemelkalender'
+
+const maand = maandpagina()
 
 function Koop({ tekst = `Koop op Ko-fi · ${KALENDER_PRIJS}` }: { tekst?: string }) {
   return (
@@ -96,6 +99,8 @@ export default function Hemelkalender() {
                 Alle tijden zijn uitgerekend voor Utrecht; elders in Nederland scheelt het hooguit een paar minuten.
                 Het weer rekent de kalender niet mee: welke nacht deze week helder is, zie je op{' '}
                 <Link href="/sterrenkijken/" className="pl-voorw__a">Sterrenkijken</Link>.
+                {maand && <>{' '}Wat er deze maand te zien is, lees je in{' '}
+                  <Link href={`/nieuws/${maand.slug}/`} className="pl-voorw__a">{maand.titel}</Link>.</>}
               </p>
             </div>
             <div className="pl-plate pl-hk__blok">
