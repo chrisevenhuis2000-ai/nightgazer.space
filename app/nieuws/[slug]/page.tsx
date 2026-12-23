@@ -3,6 +3,7 @@ import fs from 'fs'
 import path from 'path'
 import matter from 'gray-matter'
 import ArtikelPlaat from './ArtikelPlaat'
+import { leesIndex } from '@/lib/article-index'
 import { getAllSlugs } from './generateParams'
 import { parseMarkdown, IMG, type ArticleData } from '@/lib/article-data'
 import { articleCrumbs, breadcrumbList, newsArticle, jsonLd } from '@/lib/structured-data'
@@ -72,6 +73,15 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   }
 }
 
+/* Het plaatnummer uit de index van de build (nieuwste eerst), zelfde telling
+   als plateNo in app/_plate/shared.tsx. */
+let slugs: string[] | null = null
+function plaatNr(slug: string): string | undefined {
+  slugs ??= leesIndex().map(a => a.slug)
+  const i = slugs.indexOf(slug)
+  return i >= 0 ? `Nr. ${Math.max(slugs.length - i, 1)}` : undefined
+}
+
 export default function ArticlePage({ params }: { params: { slug: string } }) {
   const l = load(params.slug)
   if (!l) return <ArtikelPlaat slug={params.slug} />
@@ -97,7 +107,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(structured) }} />
-      <ArtikelPlaat slug={params.slug} initial={initial} />
+      <ArtikelPlaat slug={params.slug} initial={initial} plaat={plaatNr(params.slug)} />
     </>
   )
 }

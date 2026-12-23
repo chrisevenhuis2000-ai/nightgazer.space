@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
 import HomePage from './HomePage'
 import { startset } from '@/lib/article-index'
+import { leesUitleg } from '@/lib/uitleg'
+import { nuInNederland } from '@/lib/dagmap'
 
 /* Titel, beschrijving en openGraph komen uit de root-layout; hier alleen de
    canonical, zodat /?topic=… en varianten naar de homepage zelf wijzen. */
@@ -13,5 +15,5 @@ export const metadata: Metadata = {
 const INITIAL = 40
 
 export default function Page() {
-  return <HomePage start={startset(INITIAL)} />
+  return <HomePage start={startset(INITIAL)} uitleg={leesUitleg()} gebouwd={nuInNederland()} />
 }

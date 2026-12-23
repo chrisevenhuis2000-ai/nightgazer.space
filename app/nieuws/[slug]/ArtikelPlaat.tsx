@@ -150,10 +150,13 @@ function Citaat({ tekst, wie }: { tekst: string; wie: string }) {
 }
 
 /* ══ Pagina ═══════════════════════════════════════════════════════════════ */
-export default function ArtikelPlaat({ slug, initial = null }: {
+export default function ArtikelPlaat({ slug, initial = null, plaat }: {
   slug: string
   /** Tijdens de build geparseerd; staat daarmee in de statische HTML. */
   initial?: ArticleData | null
+  /** Plaatnummer ("Nr. 232") zoals de build het zag. Zonder dit stond er eerst
+      een streepje en sprong de regel op een telefoon naar twee regels. */
+  plaat?: string
 }) {
   const [article, setArticle] = useState<ArticleData | null>(initial)
   const [notFound, setNotFound] = useState(false)
@@ -446,7 +449,7 @@ export default function ArtikelPlaat({ slug, initial = null }: {
             <div className="pl-read-grid">
               <article className="pl-read-main">
                 <div className="pl-meta">
-                  <span className="pl-num">{total > 0 && index >= 0 ? plateNo(total, index) : '—'}</span>
+                  <span className="pl-num">{total > 0 && index >= 0 ? plateNo(total, index) : (plaat ?? '—')}</span>
                   <span className="pl-meta__tick" aria-hidden="true" />
                   <span>{article.category}</span>
                   <span className="pl-meta__tick" aria-hidden="true" />
@@ -460,7 +463,7 @@ export default function ArtikelPlaat({ slug, initial = null }: {
                 {imageUrl && (
                   <figure className={`pl-read-fig${structured ? ' pl-read-fig--wide' : ''}`}>
                     <button type="button" className="pl-emulsion pl-zoombaar" onClick={() => setGroot(true)} aria-label="Bekijk het beeld groot en zoom in">
-                      <img src={IMG(imageUrl, 1200)} alt={article.imageAlt && article.imageAlt !== article.title ? article.imageAlt : ''} />
+                      <img src={IMG(imageUrl, 1200)} fetchPriority="high" alt={article.imageAlt && article.imageAlt !== article.title ? article.imageAlt : ''} />
                       <span className="pl-zoombaar__tip" aria-hidden="true">⤢ Vergroot</span>
                     </button>
                     {groot && (

@@ -25,6 +25,8 @@ import { OmhoogBlok } from './_plate/OmhoogBlok'
 import { Welkom } from './_plate/Welkom'
 import { NachtHero } from './_plate/NachtHero'
 import { LerenBlok } from './_plate/LerenBlok'
+import { UitlegBlok } from './_plate/UitlegBlok'
+import type { UitlegItem } from '@/lib/uitleg'
 import {
   PROXY, APOD_CACHE_KEY,
   type APODData, type Article,
@@ -386,10 +388,13 @@ function apodArtikel(articles: Article[], datum?: string): Article | undefined {
   return articles.find(a => a.slug.startsWith(prefix))
 }
 
-export default function HomePage({ start }: {
+export default function HomePage({ start, uitleg = [], gebouwd = '' }: {
   /** Nieuwste platen en tellingen uit de index, tijdens de build gelezen
    *  (app/page.tsx, lib/article-index.ts). */
   start?: Startset
+  /** De nieuwste uitleg bij de reels (lib/uitleg.ts) en het moment van de build. */
+  uitleg?: UitlegItem[]
+  gebouwd?: string
 } = {}) {
   const initialTotal = start?.totaal ?? 0
   const [apod, setApod] = useState<APODData | null>(null)
@@ -485,6 +490,12 @@ export default function HomePage({ start }: {
             <QuizPlate />
           </div>
         </section>
+
+        {uitleg.length > 0 && (
+          <section className="pl-wrap pl-gap-lg" aria-labelledby="pl-uitlegblok">
+            <UitlegBlok items={uitleg} gebouwd={gebouwd} />
+          </section>
+        )}
 
         <section className="pl-wrap pl-gap-lg" aria-labelledby="lb-kop">
           <LerenBlok />
