@@ -1,10 +1,8 @@
 import type { Metadata } from 'next'
-import fs from 'fs'
-import path from 'path'
-import Uitleg, { type UitlegItem } from './Uitleg'
-import { leesIndex } from '@/lib/article-index'
+import Uitleg from './Uitleg'
 import { ogBeeld } from '@/lib/og'
-import { nuInNederland, type BioReel } from '@/lib/dagmap'
+import { nuInNederland } from '@/lib/dagmap'
+import { leesUitleg } from '@/lib/uitleg'
 
 /* /uitleg: alle uitlegpagina's bij de reels op één plek. /vandaag toont alleen
    de recente; hier blijven ze staan, voor wie een oudere reel zag en voor
@@ -22,24 +20,6 @@ export const metadata: Metadata = {
   },
 }
 
-function leesReels(): BioReel[] {
-  try {
-    const data = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'content', 'bio-reels.json'), 'utf8'))
-    return Array.isArray(data) ? data : []
-  } catch {
-    return []
-  }
-}
-
 export default function Page() {
-  const bySlug = new Map(leesIndex().map(a => [a.slug, a]))
-  const gezien = new Set<string>()
-  const items: UitlegItem[] = []
-  for (const r of leesReels().sort((a, b) => (a.datum < b.datum ? 1 : -1))) {
-    const a = bySlug.get(r.slug)
-    if (!a || gezien.has(r.slug)) continue
-    gezien.add(r.slug)
-    items.push({ slug: r.slug, datum: r.datum, tijd: r.tijd, title: a.title, excerpt: a.excerpt, imageUrl: a.imageUrl })
-  }
-  return <Uitleg items={items} gebouwd={nuInNederland()} />
+  return <Uitleg items={leesUitleg()} gebouwd={nuInNederland()} />
 }

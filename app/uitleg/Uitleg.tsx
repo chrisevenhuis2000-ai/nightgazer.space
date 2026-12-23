@@ -9,8 +9,8 @@ import { SiteFooter } from '../components/SiteFooter'
 import { archivo, FOOTER_COLS, PlateHead, editionLabel, img } from '@/app/_plate/shared'
 import { Ico } from '@/app/_plate/Instruments'
 import { moment, nuInNederland } from '@/lib/dagmap'
+import type { UitlegItem } from '@/lib/uitleg'
 
-export interface UitlegItem { slug: string; datum: string; tijd?: string; title: string; excerpt: string; imageUrl?: string }
 
 export default function Uitleg({ items, gebouwd }: { items: UitlegItem[]; gebouwd: string }) {
   const [nu, setNu] = useState(gebouwd)

@@ -20,13 +20,13 @@ interface Promo {
 }
 
 export const PROMO: Promo | null = {
-  id: 'roman-eerste-beelden',
-  href: '/nieuws/roman-eerste-beelden/',
-  label: 'Nieuw',
-  tekst: 'De Roman-telescoop opent zijn ogen',
-  extra: '· bekijk de eerste 7 beelden',
-  // Een week: tot en met maandag 14 december 2026.
-  eind: '2026-12-15T00:00:00+01:00',
+  id: 'quadrantiden-2027',
+  href: '/gidsen/quadrantiden/',
+  label: 'Binnenkort',
+  tekst: 'Vallende sterren op maandagochtend 4 januari',
+  extra: '· zo zie je de Quadrantiden',
+  // Tot de ochtend van de piek voorbij is.
+  eind: '2027-01-04T08:00:00+01:00',
 }
 
 /* Breaking nieuws gaat voor: de nieuwsbot zet public/breaking.json bij groot
@@ -42,6 +42,7 @@ function breakingPromo(b: Breaking): Promo | null {
 }
 
 const STORE = 'nightgazer_promo_weg'
+const GEBOUWD = Number(process.env.NEXT_PUBLIC_GEBOUWD) || Date.now()
 const NIEUWS = breakingPromo(BREAKING as Breaking)
 
 /** De promo die nu geldt: breaking zolang die loopt, anders de vaste. */
@@ -52,8 +53,10 @@ export function kiesPromo(nu: number, nieuws: Promo | null = NIEUWS, vast: Promo
 
 export function PromoBalk() {
   const pad = usePathname() || ''
-  // Eerst wat de build zag (gelijk op server en in de browser), daarna de klok.
-  const [promo, setPromo] = useState<Promo | null>(NIEUWS ?? PROMO)
+  // Eerst wat op het moment van de build gold (gelijk op server en in de
+  // browser), daarna de klok. Een verlopen balk staat zo niet meer in de HTML:
+  // die verscheen eerst en verdween dan, waardoor elke pagina 89 px versprong.
+  const [promo, setPromo] = useState<Promo | null>(() => kiesPromo(GEBOUWD))
   const [weg, setWeg] = useState(false)
 
   useEffect(() => {
