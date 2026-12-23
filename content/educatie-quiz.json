@@ -1510,6 +1510,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-12-23",
+      "slug": "kan-een-ster-feller-zijn-dan-een-sterrenstelsel",
+      "titel": "Kan één ster feller zijn dan een heel sterrenstelsel?",
+      "beg": {
+        "q": "Waarom kunnen sterrenkundigen een ontploffende witte dwerg gebruiken om te meten hoe ver een sterrenstelsel weg staat?",
+        "options": [
+          "Ze weten hoe fel zo'n ontploffing echt is en zien hoe zwak hij lijkt, en daaruit volgt de afstand",
+          "Ze zien aan de kleur van het stelsel hoe oud het is en rekenen daarmee de afstand uit",
+          "Ze meten hoe groot de ontploffing op de foto is en vergelijken dat met de maan",
+          "Ze horen het geluid van de ontploffing en meten hoelang dat onderweg is"
+        ],
+        "correct": 0,
+        "explain": "Als je weet hoe fel een lamp echt is, kun je aan de zwakte van het licht zien hoe ver hij weg staat. Zo werkt het ook met deze supernova's. Een extra feit: in de ruimte kan geen geluid reizen, omdat er bijna geen lucht is."
+      },
+      "ama": {
+        "q": "Waarom is een supernova van een witte dwerg bruikbaar als meetlat voor afstanden in het heelal?",
+        "options": [
+          "De ontploffing heeft altijd dezelfde kleur, dus de roodverschuiving geeft direct de afstand",
+          "De ontploffing duurt precies even lang, dus de duur geeft de afstand",
+          "Het stelsel dat de supernova bevat is altijd even groot, dus de hoekgrootte geeft de afstand",
+          "De ware helderheid is bekend, dus uit de waargenomen helderheid volgt de afstand"
+        ],
+        "correct": 3,
+        "explain": "Zulke supernova's zijn standaardkaarsen: hun werkelijke helderheid is bekend. Door die te vergelijken met de schijnbare helderheid volgt de afstand. Zo is ontdekt dat de uitdijing van het heelal versnelt."
+      },
+      "pro": {
+        "q": "Welke relatie gebruiken astronomen bij een standaardkaars zoals een type Ia-supernova om de afstand d te bepalen uit de bekende lichtkracht L en de gemeten flux F?",
+        "options": [
+          "F = L · d² / 4π, dus d = √(4πF / L)",
+          "F = L / (4πd), dus d = L / 4πF",
+          "F = L / (4πd²), dus d = √(L / 4πF)",
+          "F = L / (4πd³), dus d = ∛(L / 4πF)"
+        ],
+        "correct": 2,
+        "explain": "De flux neemt af met het kwadraat van de afstand, omdat het licht zich over een boloppervlak 4πd² verdeelt. Met bekende L en gemeten F volgt d = √(L/4πF). Voor verre supernova's moet je ook rekening houden met kosmologische roodverschuiving, waardoor de lichtkrachtafstand afwijkt van de gewone afstand."
+      }
+    },
+    {
       "datum": "2026-12-22",
       "slug": "hoe-lang-duurt-de-langste-nacht",
       "titel": "Hoe lang duurt de langste nacht van het jaar?",
@@ -2002,45 +2040,7 @@
         "correct": 0,
         "explain": "Bij ladingsuitwisseling geeft een neutraal atoom een elektron af aan een energiek ion. Het ion wordt een ENA dat de snelheid en richting van het oorspronkelijke ion behoudt en door magnetische velden niet wordt afgebogen. Zo geeft de ENA-intensiteit per richting informatie over de plasmaverdeling in het brongebied."
       }
-    },
-    {
-      "datum": "2026-12-09",
-      "slug": "nasa-heliophysics-prize",
-      "titel": "NASA looft 1,5 miljoen dollar uit voor betere voorspelling van ruimteweer",
-      "beg": {
-        "q": "Waarom remmen satellieten in een lage baan om de aarde af als de zon heel actief is?",
-        "options": [
-          "De zonnepanelen van de satelliet raken oververhit en werken als rem",
-          "De zwaartekracht van de zon trekt de satelliet sterker naar achteren",
-          "De bovenste luchtlaag zwelt op, waardoor de satelliet meer luchtweerstand ondervindt",
-          "Het aardmagnetisch veld houdt de satelliet vast en trekt hem terug"
-        ],
-        "correct": 2,
-        "explain": "Straling van de zon verwarmt de bovenste atmosfeer, waardoor die opzwelt. Een satelliet vliegt dan door dikkere lucht en remt af, ook al is die lucht op honderden kilometers hoogte nog heel ijl. Daardoor moet hij soms bijgestuurd worden."
-      },
-      "ama": {
-        "q": "Wat gebeurt er met de luchtweerstand op een satelliet op enkele honderden kilometers hoogte wanneer de thermosfeer door zonneactiviteit extra wordt verwarmd?",
-        "options": [
-          "De weerstand neemt af, omdat het warme gas ijler wordt",
-          "De weerstand blijft gelijk, omdat de thermosfeer vrijwel vacuüm is",
-          "De weerstand verdwijnt, omdat het gas volledig geïoniseerd raakt",
-          "De weerstand neemt toe, omdat de dichtheid van het neutrale gas op die hoogte stijgt"
-        ],
-        "correct": 3,
-        "explain": "Verwarming laat de thermosfeer uitzetten, zodat de dichtheid op een vaste hoogte toeneemt. Dat vergroot de weerstand en laat de baan sneller dalen. Daarom is het voorspellen van de dichtheid van neutraal gas zo belangrijk voor baanberekeningen."
-      },
-      "pro": {
-        "q": "Hoe verandert de atmosferische weerstandskracht F = ½·ρ·v²·C_D·A op een satelliet in een lage baan als verhitting van de thermosfeer de dichtheid ρ op de baanhoogte verhoogt, bij gelijke snelheid en vorm?",
-        "options": [
-          "Ze neemt kwadratisch toe met ρ, zodat de baan vrijwel direct instort",
-          "Ze neemt af, omdat de hogere temperatuur de weerstandscoëfficiënt C_D verkleint",
-          "Ze neemt evenredig toe met ρ, en de baan verliest daardoor sneller hoogte",
-          "Ze blijft gelijk, omdat alleen de snelheid v telt en niet de dichtheid"
-        ],
-        "correct": 2,
-        "explain": "In de formule is F lineair in ρ, terwijl v, C_D en A gelijk blijven. Bij hogere ρ is er meer afremming en dus meer energieverlies per baan, waardoor de baan sneller krimpt. Omdat ρ in de thermosfeer sterk varieert met zonneactiviteit, is de dichtheid de grootste onzekerheid in baanvoorspellingen."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-22T07:29:53.264Z"
+  "bijgewerkt": "2026-12-23T07:29:38.967Z"
 }
