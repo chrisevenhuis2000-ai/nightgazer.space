@@ -1510,6 +1510,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-12-24",
+      "slug": "hoe-heet-en-koud-wordt-het-op-de-maan",
+      "titel": "Hoe heet en hoe koud wordt het op de maan?",
+      "beg": {
+        "q": "Waarom wordt het op de maan 's nachts veel kouder dan op aarde?",
+        "options": [
+          "Maanstof zuigt alle warmte op",
+          "Er is bijna geen lucht die de warmte vasthoudt",
+          "De maan is te ver van de zon om warm te blijven",
+          "De maan draait 's nachts sneller om haar as"
+        ],
+        "correct": 1,
+        "explain": "De maan heeft vrijwel geen atmosfeer, dus niets houdt de warmte vast of verspreidt die. Op aarde werkt de dampkring als een deken, waardoor het 's nachts minder snel afkoelt."
+      },
+      "ama": {
+        "q": "Waarom is het temperatuurverschil tussen dag en nacht op de maan zo groot, ruwweg van 127 °C naar −173 °C?",
+        "options": [
+          "De maan draait veel sneller om haar as dan de aarde",
+          "De maan is gemaakt van gesteente dat nauwelijks warmte opneemt",
+          "De maan heeft vrijwel geen atmosfeer die warmte vasthoudt of verspreidt",
+          "De maan krijgt 's nachts straling van de aarde die koelt"
+        ],
+        "correct": 2,
+        "explain": "Zonder atmosfeer is er geen isolatie en geen warmtetransport via lucht, dus het oppervlak warmt in de zon snel op en koelt in het donker sterk af. Een maandag en maannacht duren bovendien ongeveer twee weken, wat de uitersten versterkt."
+      },
+      "pro": {
+        "q": "Welk mechanisme verklaart vooral dat het maanoppervlak in een permanent beschaduwde poolkrater kouder kan worden dan −246 °C?",
+        "options": [
+          "Convectieve afkoeling door dunne stikstofwinden in de krater",
+          "Alleen stralingsverlies naar de ruimte, zonder atmosferische warmtetoevoer of directe zonnestraling",
+          "Absorptie van warmte door waterijs dat daarbij smelt",
+          "Adiabatische expansie van opgesloten gas in het regoliet"
+        ],
+        "correct": 1,
+        "explain": "Zonder atmosfeer en zonlicht verliest het oppervlak warmte door thermische straling en krijgt het vrijwel niets terug. Bij zulke lage temperaturen kunnen vluchtige stoffen als water bevroren blijven, wat de kraters wetenschappelijk interessant maakt."
+      }
+    },
+    {
       "datum": "2026-12-23",
       "slug": "kan-een-ster-feller-zijn-dan-een-sterrenstelsel",
       "titel": "Kan één ster feller zijn dan een heel sterrenstelsel?",
@@ -2002,45 +2040,7 @@
         "correct": 1,
         "explain": "Bij two-way Doppler-tracking geldt dat de frequentieverschuiving evenredig is met de radiale snelheid (Δf/f ≈ v_r/c, bij two-way met een factor 2). Een impulsverandering door het veermechanisme geeft een kleine stap in de snelheid, die direct als sprong in de frequentie zichtbaar is."
       }
-    },
-    {
-      "datum": "2026-12-10",
-      "slug": "nasas-imap-reveals-new-structures-at-solar-systems-edge",
-      "titel": "NASA-sonde IMAP ontdekt nieuwe structuren aan de rand van het zonnestelsel",
-      "beg": {
-        "q": "Waarom kunnen wetenschappers met neutrale deeltjes uitrekenen waar ze vandaan komen, terwijl dat met geladen deeltjes veel lastiger is?",
-        "options": [
-          "Neutrale deeltjes vliegen in een rechte lijn, omdat magnetische velden hen niet afbuigen",
-          "Neutrale deeltjes geven zelf licht af waarmee je ze kunt volgen",
-          "Neutrale deeltjes zijn veel zwaarder en bewegen daardoor altijd langzaam",
-          "Neutrale deeltjes komen altijd rechtstreeks van de aarde"
-        ],
-        "correct": 0,
-        "explain": "Geladen deeltjes worden door magnetische velden steeds van richting veranderd, dus hun route is niet meer te herleiden. Neutrale deeltjes merken daar niets van en vliegen rechtdoor, zodat je hun herkomst kunt bepalen. Zo kan IMAP de rand van de heliosfeer in kaart brengen."
-      },
-      "ama": {
-        "q": "Hoe ontstaan de energetische neutrale atomen (ENA's) die IMAP gebruikt om de rand van de heliosfeer in kaart te brengen?",
-        "options": [
-          "Geladen deeltjes uit de zonnewind pikken aan de rand een elektron op en worden neutraal",
-          "Zwarte gaten in de Melkweg slingeren neutrale atomen naar het zonnestelsel",
-          "Neutrale atomen uit de aardatmosfeer worden door de zon geioniseerd en naar buiten geblazen",
-          "Neutronen uit de kern van de zon vliegen ongehinderd naar buiten en worden atomen"
-        ],
-        "correct": 0,
-        "explain": "Positief geladen zonnewinddeeltjes vangen aan de rand van de heliosfeer een elektron in en worden zo neutraal. Daarna vliegen ze rechtdoor, onafhankelijk van magnetische velden, en kan IMAP ze opvangen. Dat gebeurt onder meer via ladingsuitwisseling met interstellaire neutrale atomen."
-      },
-      "pro": {
-        "q": "Welk natuurkundig proces maakt het mogelijk dat een ENA-detector de structuur van de heliosferische rand op afstand in beeld brengt?",
-        "options": [
-          "Ladingsuitwisseling tussen energierijke ionen en neutrale atomen, waarna het neutrale deeltje ballistisch verder vliegt",
-          "Kernfusie van waterstof in de heliopauze, waarvan de neutrino's worden geteld",
-          "Cyclotronstraling van elektronen in het interstellaire magnetische veld, die als radiosignaal wordt gemeten",
-          "Annihilatie van protonen met antiprotonen aan de heliopauze, waarbij fotonen vrijkomen"
-        ],
-        "correct": 0,
-        "explain": "Bij ladingsuitwisseling geeft een neutraal atoom een elektron af aan een energiek ion. Het ion wordt een ENA dat de snelheid en richting van het oorspronkelijke ion behoudt en door magnetische velden niet wordt afgebogen. Zo geeft de ENA-intensiteit per richting informatie over de plasmaverdeling in het brongebied."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-23T07:29:38.967Z"
+  "bijgewerkt": "2026-12-24T07:30:14.850Z"
 }
