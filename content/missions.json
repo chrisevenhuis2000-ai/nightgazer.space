@@ -1,10 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-23T07:44:12.771Z",
-    "autoUpdated": [
-      "loxsat-1",
-      "starlink-group-31-3-starship-flight-16"
-    ]
+    "lastUpdated": "2026-12-24T07:44:09.838Z",
+    "autoUpdated": []
   },
   "missions": [
     {
@@ -5504,11 +5501,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "23 dec 2026",
+      "launched": "26 dec 2026",
       "launchPrecision": "Minute",
       "objective": "Lancering van 27 Starlink-satellieten naar een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 23 dec 2026",
+      "highlight": "Lancering gepland: 26 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -5520,7 +5517,7 @@
       "missionUrl": "https://www.spacex.com/",
       "timeline": [
         {
-          "date": "23 dec 2026",
+          "date": "26 dec 2026",
           "event": "Geplande lancering van Starlink Group 15-21"
         }
       ],
