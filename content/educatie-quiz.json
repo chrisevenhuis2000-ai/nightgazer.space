@@ -1510,6 +1510,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-12-25",
+      "slug": "hoeveel-groter-is-de-maan-op-kerstavond",
+      "titel": "Hoeveel groter is de maan op kerstavond?",
+      "beg": {
+        "q": "Waarom lijkt de volle maan bij een supermaan iets groter en helderder?",
+        "options": [
+          "Omdat de zon de maan dan extra fel beschijnt",
+          "Omdat de maan dan zelf iets opzwelt",
+          "Omdat de maan op dat moment dichter bij de aarde staat dan gemiddeld",
+          "Omdat de aarde dan dichter bij de zon staat"
+        ],
+        "correct": 2,
+        "explain": "De maan draait in een licht ovaal om de aarde. Staat hij tijdens volle maan op het dichtste punt, dan is hij dichterbij en zien we hem iets groter en helderder. Zijn werkelijke grootte verandert niet."
+      },
+      "ama": {
+        "q": "Waarom is de maan bij een supermaan helderder dan bij een volle maan op het verste punt van zijn baan?",
+        "options": [
+          "Zijn baan om de aarde is een licht ovaal, dus de afstand varieert tussen ongeveer 363.000 en 405.000 kilometer",
+          "De aarde werpt dan minder schaduw op de maan",
+          "De maan draait dan sneller om zijn as en weerkaatst meer zonlicht",
+          "De maan staat dan dichter bij de zon dan de aarde"
+        ],
+        "correct": 0,
+        "explain": "Door de ovale baan verschilt de afstand tot de maan. Dichterbij lijkt de maanschijf groter, en ontvangen wij per vierkante meter meer licht. De maan zelf wordt niet feller of groter."
+      },
+      "pro": {
+        "q": "Hoe verhoudt de schijnbare hoekdiameter van de maan zich tot de afstand, en wat volgt daaruit voor de verhouding tussen perigeum (ca. 363.300 km) en apogeum (ca. 405.500 km)?",
+        "options": [
+          "De hoekdiameter is onafhankelijk van de afstand omdat de maan synchroon roteert",
+          "De hoekdiameter is omgekeerd evenredig met het kwadraat van de afstand, dus ruim 25 procent groter in het perigeum",
+          "De hoekdiameter is ongeveer omgekeerd evenredig met de afstand, dus ruim 11 procent groter in het perigeum dan in het apogeum",
+          "De hoekdiameter is evenredig met het kwadraat van de afstand, dus ruim 25 procent groter in het perigeum"
+        ],
+        "correct": 2,
+        "explain": "Voor kleine hoeken geldt θ ≈ d/r, dus de hoekdiameter is omgekeerd evenredig met de afstand. De verhouding 405.500/363.300 is ongeveer 1,12. De helderheid schaalt wel met 1/r², en dat verklaart waarom het verschil in licht (tot 30 procent) groter is dan in grootte."
+      }
+    },
+    {
       "datum": "2026-12-24",
       "slug": "hoe-heet-en-koud-wordt-het-op-de-maan",
       "titel": "Hoe heet en hoe koud wordt het op de maan?",
@@ -2002,45 +2040,7 @@
         "correct": 2,
         "explain": "De transitdiepte is ΔF/F ≈ (Rp/R*)². Met Rp/R* ≈ 6371 km / 695.700 km ≈ 0,0092 geeft dat ongeveer 8,4·10⁻⁵, dus circa 84 ppm. De diepte schaalt met het kwadraat van de stralenverhouding, niet lineair. Daarom is voor aardachtige planeten zeer nauwkeurige fotometrie nodig."
       }
-    },
-    {
-      "datum": "2026-12-11",
-      "slug": "latest-updates-bepicolombo039s-arrival-at-mercury",
-      "titel": "BepiColombo voltooid: twee ruimtesondes draaien nu om Mercurius",
-      "beg": {
-        "q": "Waarom kon het team aan het radiosignaal van de sonde zien dat Mio was afgestoten?",
-        "options": [
-          "Het signaal kwam daarna sneller aan op aarde doordat radiogolven versnellen",
-          "Het radiosignaal werd na de scheiding veel helderder van kleur",
-          "De frequentie van het signaal verschoof doordat de snelheid van de sonde plotseling veranderde",
-          "Het signaal klonk lager omdat de sonde lichter was geworden"
-        ],
-        "correct": 2,
-        "explain": "Het Dopplereffect zorgt ervoor dat een verandering in snelheid de frequentie van een signaal verschuift, net als bij een ambulancesirene. Het veermechanisme gaf de sonde een kleine duw, en die was in het signaal te zien."
-      },
-      "ama": {
-        "q": "Welk natuurkundig effect gebruikten de vluchtdynamici om de scheiding van Mio te herkennen?",
-        "options": [
-          "Het Zeemaneffect: het magnetische veld splitst de spectraallijnen",
-          "Thomsonverstrooiing van het radiosignaal aan zonnewindelektronen",
-          "Zwaartekrachtlenswerking door Mercurius",
-          "Het Dopplereffect: een snelheidsverandering verschuift de frequentie van het radiosignaal"
-        ],
-        "correct": 3,
-        "explain": "Als de snelheid langs de zichtlijn verandert, verschuift de ontvangen frequentie van het radiosignaal. Zo is zelfs een kleine duw van een veermechanisme te meten, omdat frequenties zeer nauwkeurig te meten zijn."
-      },
-      "pro": {
-        "q": "Welke grootheid in het radiosignaal van de sonde verraadt een kleine snelheidsverandering ten gevolge van het afstoten van Mio?",
-        "options": [
-          "De amplitude van het signaal, die met het kwadraat van de afstand afneemt",
-          "De Doppler-verschuiving Δf/f ≈ v_r/c van de draaggolf, die verandert met de radiale snelheid",
-          "De signaalvertraging door het Shapiro-effect van de zon",
-          "De polarisatiehoek van het draaggolfsignaal"
-        ],
-        "correct": 1,
-        "explain": "Bij two-way Doppler-tracking geldt dat de frequentieverschuiving evenredig is met de radiale snelheid (Δf/f ≈ v_r/c, bij two-way met een factor 2). Een impulsverandering door het veermechanisme geeft een kleine stap in de snelheid, die direct als sprong in de frequentie zichtbaar is."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-24T07:30:14.850Z"
+  "bijgewerkt": "2026-12-25T07:28:52.734Z"
 }
