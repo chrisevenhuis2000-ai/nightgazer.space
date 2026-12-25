@@ -1,5 +1,61 @@
 [
   {
+    "datum": "2027-01-03",
+    "tijd": "12:30",
+    "slug": "hoe-laat-opstaan-voor-de-quadrantiden",
+    "hook": "Maandagochtend vallende sterren. Hoe laat moet je opstaan?",
+    "vraag": "Wanneer zie je de meeste Quadrantiden?"
+  },
+  {
+    "datum": "2027-01-03",
+    "tijd": "07:30",
+    "slug": "hoeveel-weegt-de-zon",
+    "hook": "Zet de zon op een weegschaal. Hoeveel weegt hij?",
+    "vraag": "Hoe weeg je iets waar je niet bij kunt?"
+  },
+  {
+    "datum": "2027-01-02",
+    "tijd": "12:30",
+    "slug": "hoe-zwaar-drukt-de-lucht-op-venus",
+    "hook": "Hoe zwaar drukt de lucht op Venus?",
+    "vraag": "Waarom gaat een ruimtesonde op Venus zo snel kapot?"
+  },
+  {
+    "datum": "2027-01-02",
+    "tijd": "07:30",
+    "slug": "hoeveel-manen-passen-in-de-aarde",
+    "hook": "Hoeveel manen passen in de aarde?",
+    "vraag": "Waarom zijn het er bijna 50, als de aarde maar vier keer zo breed is?"
+  },
+  {
+    "datum": "2026-12-30",
+    "tijd": "12:30",
+    "slug": "hoe-ver-weg-is-jupiter",
+    "hook": "Dat felle lichtje vanavond. Hoe ver weg is het?",
+    "vraag": "Welk fel lichtje zie je eind december in het oosten?"
+  },
+  {
+    "datum": "2026-12-29",
+    "tijd": "12:30",
+    "slug": "hoe-breed-is-ruimteschip-orion",
+    "hook": "Ruimteschip Orion vouwt vier zonnevleugels uit. Hoe breed?",
+    "vraag": "Waarom heeft een ruimteschip vleugels nodig?"
+  },
+  {
+    "datum": "2026-12-28",
+    "tijd": "12:30",
+    "slug": "hoe-hoog-is-de-maanraket-van-artemis-iii",
+    "hook": "Deze maanraket gaat naar buiten. Hoe hoog is hij?",
+    "vraag": "Wat rijdt er precies naar het lanceerplatform?"
+  },
+  {
+    "datum": "2026-12-28",
+    "tijd": "07:30",
+    "slug": "hoeveel-langer-is-het-licht-op-1-januari",
+    "hook": "De dagen worden weer langer. Hoeveel erbij op 1 januari?",
+    "vraag": "Waarom merk je de langere dagen eerst in de avond?"
+  },
+  {
     "datum": "2026-12-27",
     "tijd": "12:30",
     "slug": "wat-ziet-de-satelliet-achter-het-weerbericht",
