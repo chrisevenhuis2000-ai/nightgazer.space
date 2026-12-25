@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-24T07:44:09.838Z",
+    "lastUpdated": "2026-12-25T07:44:42.117Z",
     "autoUpdated": []
   },
   "missions": [
@@ -3848,10 +3848,10 @@
       "agencyColor": "#c080ff",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "26 dec 2026",
+      "launched": "27 dec 2026",
       "objective": "Lancering van BlackSky Gen-3-aardobservatiesatellieten naar een lage baan om de aarde.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 26 dec 2026",
+      "highlight": "Lancering gepland: 27 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
@@ -3863,7 +3863,7 @@
       "missionUrl": "",
       "timeline": [
         {
-          "date": "26 dec 2026",
+          "date": "27 dec 2026",
           "event": "Geplande lancering van BlackSky Gen-3 7"
         }
       ],
@@ -5463,11 +5463,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "3 jan 2027",
-      "launchPrecision": "Minute",
+      "launched": "31 jan 2027",
+      "launchPrecision": "Month",
       "objective": "Lancering van de vijftiende groep satellieten voor een verkenningsconstellatie van de NRO.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 3 jan 2027",
+      "highlight": "Lancering gepland: januari 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -5479,7 +5479,7 @@
       "missionUrl": "https://www.nro.gov/",
       "timeline": [
         {
-          "date": "3 jan 2027",
+          "date": "januari 2027",
           "event": "Geplande lancering van NROL-195"
         }
       ],
@@ -6149,13 +6149,13 @@
       "soort": "missie",
       "launched": "31 mrt 2027",
       "launchPrecision": "Month",
-      "objective": "PLATO bestudeert aardachtige exoplaneten tot in de leefbare zone van zonachtige sterren.",
+      "objective": "PLATO bestudeert aardachtige exoplaneten in de leefbare zone van zonachtige sterren.",
       "body": "L2-punt",
-      "highlight": "Lancering gepland voor 31 maart 2027 met Ariane 62",
+      "highlight": "Gepland voor lancering op 31 maart 2027 naar het L2-punt.",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
-      "description": "PLATO (PLAnetary Transits and Oscillations of stars) is een ESA-missie met 26 camera's aan boord. De missie meet de grootte van exoplaneten en zoekt naar exomanen en ringen eromheen. Daarnaast karakteriseert PLATO de moedersterren van planeten door kleine variaties in sterrenlicht te analyseren.",
+      "description": "PLATO (PLAnetary Transits and Oscillations of stars) is een ESA-missie met 26 camera's die aardachtige exoplaneten bestudeert in banen tot in de leefbare zone van zonachtige sterren. De missie meet de grootte van exoplaneten en zoekt naar exomanen en ringen daaromheen. Daarnaast karakteriseert PLATO de moedersterren van planeten door kleine lichtschommelingen in het sterlicht te analyseren.",
       "vehicle": "Ariane 62",
       "launchSite": "Ariane Launch Area 4",
       "duration": "Onbekend",
@@ -6175,7 +6175,7 @@
         "ariane 62",
         "l2-punt"
       ],
-      "_lastClaudeUpdate": "2026-11-24T19:05:39.235Z"
+      "_lastClaudeUpdate": "2026-12-25T07:44:26.506Z"
     },
     {
       "id": "crew-14",
@@ -6193,7 +6193,7 @@
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
-      "description": "Crew-14 is de veertiende operationele bemande vlucht van een SpaceX Crew Dragon naar het Internationaal Ruimtestation, uitgevoerd in het kader van NASA's Commercial Crew Program. De lancering staat gepland voor 31 maart 2027 met een Falcon 9-raket.",
+      "description": "Crew-14 is de veertiende bemande operationele vlucht van een Crew Dragon-ruimtevaartuig naar het Internationaal Ruimtestation, uitgevoerd door SpaceX in het kader van NASA's Commercial Crew Program. De lancering staat gepland voor 31 maart 2027 met een Falcon 9-raket.",
       "vehicle": "Falcon 9",
       "launchSite": "Space Launch Complex 40",
       "duration": "Onbekend",
@@ -6211,9 +6211,10 @@
         "crew dragon",
         "nasa",
         "commercial crew program",
-        "iss"
+        "iss",
+        "falcon 9"
       ],
-      "_lastClaudeUpdate": "2026-11-24T19:05:44.007Z"
+      "_lastClaudeUpdate": "2026-12-25T07:44:31.953Z"
     },
     {
       "id": "sda-tranche-2-transport-layer-h",
@@ -6301,13 +6302,13 @@
       "soort": "missie",
       "launched": "31 mrt 2027",
       "launchPrecision": "Quarter 1",
-      "objective": "Meten van de energieinput van de zon op aarde met twee speciale instrumenten.",
+      "objective": "Meten van de totale en spectrale zonne-instraling op aarde met twee gespecialiseerde instrumenten.",
       "body": "Sun-Synchronous Orbit",
-      "highlight": "Gepland voor lancering op 31 maart 2027.",
+      "highlight": "Gepland voor lancering op 31 maart 2027 met een Electron-raket.",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
-      "description": "TSIS-2 is een satelliet van NASA die de energieinput van de zon op aarde meet. De satelliet bestaat uit twee instrumenten: de Total Irradiance Monitor (TIM), die de totale helderheid meet, en de Spectral Irradiance Monitor (SIM), die de spectrale bestraling meet over een golflengtebereik dat 96 procent van de energie in het zonnespectrum omvat. Beide instrumenten zijn vergelijkbaar met die van de TSIS-1-missie aan boord van het Internationaal Ruimtestation.",
+      "description": "TSIS-2 is een satelliet van NASA die de energieinput van de zon op aarde meet. De satelliet draagt twee instrumenten: de Total Irradiance Monitor (TIM) en de Spectral Irradiance Monitor (SIM). TIM meet de totale helderheid van de zon, terwijl SIM de spectrale instraling meet over een golflengtegebied dat 96% van de energie in het zonnespectrum omvat. Beide instrumenten zijn vergelijkbaar met die van de TSIS-1-missie aan boord van het Internationaal Ruimtestation.",
       "vehicle": "Electron",
       "launchSite": "Unknown Pad",
       "duration": "Onbekend",
@@ -6325,9 +6326,10 @@
         "rocket lab",
         "electron",
         "sun-synchronous orbit",
-        "zonnemeting"
+        "zonnemeting",
+        "zonne-instraling"
       ],
-      "_lastClaudeUpdate": "2026-11-24T19:05:57.086Z"
+      "_lastClaudeUpdate": "2026-12-25T07:44:35.986Z"
     },
     {
       "id": "amazon-leo-lf-04",
@@ -6793,11 +6795,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "30 dec 2026",
+      "launched": "2 jan 2027",
       "launchPrecision": "Minute",
       "objective": "Lancering van 27 Starlink-satellieten naar een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 30 dec 2026",
+      "highlight": "Lancering gepland: 2 jan 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -6809,7 +6811,7 @@
       "missionUrl": "https://www.spacex.com/",
       "timeline": [
         {
-          "date": "30 dec 2026",
+          "date": "2 jan 2027",
           "event": "Geplande lancering van Starlink Group 15-19"
         }
       ],
@@ -6831,11 +6833,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "28 dec 2026",
+      "launched": "30 dec 2026",
       "launchPrecision": "Minute",
       "objective": "SpaceX lanceert een batch Starshield-satellieten voor het SDN Backbone-programma van de Amerikaanse Space Force.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 28 dec 2026",
+      "highlight": "Lancering gepland: 30 dec 2026",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -6847,7 +6849,7 @@
       "missionUrl": "https://www.spaceforce.mil/",
       "timeline": [
         {
-          "date": "28 dec 2026",
+          "date": "30 dec 2026",
           "event": "Geplande lancering van USSF-494"
         }
       ],
