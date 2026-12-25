@@ -28,6 +28,13 @@
     "vraag": "Waarom zijn het er bijna 50, als de aarde maar vier keer zo breed is?"
   },
   {
+    "datum": "2026-12-31",
+    "tijd": "07:30",
+    "slug": "duurt-een-jaar-echt-365-dagen",
+    "hook": "Oudjaar. Duurt een jaar echt 365 dagen?",
+    "vraag": "Waarom bestaat 29 februari?"
+  },
+  {
     "datum": "2026-12-30",
     "tijd": "12:30",
     "slug": "hoe-ver-weg-is-jupiter",
@@ -35,11 +42,25 @@
     "vraag": "Welk fel lichtje zie je eind december in het oosten?"
   },
   {
+    "datum": "2026-12-30",
+    "tijd": "07:30",
+    "slug": "hoe-oud-ben-jij-op-mars",
+    "hook": "Bijna oudjaar. Hoe oud ben jij op Mars?",
+    "vraag": "Hoe reken je je leeftijd om naar Marsjaren?"
+  },
+  {
     "datum": "2026-12-29",
     "tijd": "12:30",
     "slug": "hoe-breed-is-ruimteschip-orion",
     "hook": "Ruimteschip Orion vouwt vier zonnevleugels uit. Hoe breed?",
     "vraag": "Waarom heeft een ruimteschip vleugels nodig?"
+  },
+  {
+    "datum": "2026-12-29",
+    "tijd": "07:30",
+    "slug": "hoe-oud-is-het-licht-van-de-eerste-sterren",
+    "hook": "Sporen van de eerste sterren. Hoe oud is dat licht?",
+    "vraag": "Wat zag de Webb-telescoop in sterrenstelsel Hebe?"
   },
   {
     "datum": "2026-12-28",
