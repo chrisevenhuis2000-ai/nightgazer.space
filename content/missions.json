@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T07:44:09.219Z",
+    "lastUpdated": "2026-12-28T07:44:21.222Z",
     "autoUpdated": [
-      "starlink-group-15-21"
+      "blacksky-gen-3-7"
     ]
   },
   "missions": [
@@ -3848,25 +3848,25 @@
       "name": "BlackSky Gen-3 7",
       "agency": "Rocket Lab",
       "agencyColor": "#c080ff",
-      "status": "gepland",
+      "status": "voltooid",
       "soort": "lancering",
       "launched": "27 dec 2026",
       "objective": "Lancering van BlackSky Gen-3-aardobservatiesatellieten naar een lage baan om de aarde.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 27 dec 2026",
+      "highlight": "Gelanceerd op 27 dec 2026 met Electron",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
       "description": "Rocket Lab plant de lancering van een nieuwe BlackSky Gen-3-aardobservatiesatelliet met de Electron-raket. De missie voegt capaciteit toe aan het commerciële beeldvormingsnetwerk van BlackSky, dat hoogfrequente en scherpe satellietbeelden levert aan overheids- en commerciële klanten wereldwijd. De Gen-3-satellieten vertegenwoordigen een significante stap vooruit in beeldresolutie en herbezoektijd ten opzichte van voorgaande generaties. Rocket Lab heeft eerder meerdere BlackSky-satellieten succesvol in een baan gebracht en bestendigt zo de samenwerking tussen beide bedrijven.",
       "vehicle": "Electron",
-      "launchSite": "Unknown Pad",
+      "launchSite": "Rocket Lab Launch Complex 1A",
       "duration": "Onbekend",
       "distanceKm": "Onbekend",
-      "missionUrl": "",
+      "missionUrl": "https://www.blacksky.com/",
       "timeline": [
         {
           "date": "27 dec 2026",
-          "event": "Geplande lancering van BlackSky Gen-3 7"
+          "event": "Gelanceerd"
         }
       ],
       "facts": [],
@@ -3883,7 +3883,7 @@
         "low earth orbit"
       ],
       "_lastClaudeUpdate": "2026-10-03T12:51:03.506Z",
-      "launchPrecision": "Hour"
+      "launchPrecision": "Minute"
     },
     {
       "id": "blacksky-gen-3-8",
