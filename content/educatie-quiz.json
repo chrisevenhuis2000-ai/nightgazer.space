@@ -516,258 +516,258 @@
       ]
     },
     "sterrenstelsels": {
-      "week": "2026-W52",
+      "week": "2026-W53",
       "vragen": [
         {
-          "id": "2026-W52-sterrenstelsels-1",
+          "id": "2026-W53-sterrenstelsels-1",
           "beg": {
-            "q": "Welke vorm heeft onze Melkweg als je er van bovenaf naar zou kijken?",
+            "q": "Wat is de naam van het sterrenstelsel waarin onze Zon staat?",
             "options": [
-              "Een spiraal met een staafvormige balk in het midden",
-              "Een dunne ring met een leeg midden",
-              "Een perfecte bol zonder armen",
-              "Een onregelmatige wolk zonder vaste vorm"
-            ],
-            "correct": 0,
-            "explain": "De Melkweg is een spiraalstelsel met spiraalarmen en een balk van sterren door het centrum. Omdat we er middenin zitten, zien we hem van de zijkant als een lichtband aan de hemel."
-          },
-          "ama": {
-            "q": "Tot welke klasse van de Hubble-indeling rekenen astronomen de Melkweg?",
-            "options": [
-              "Elliptisch stelsel (E)",
-              "Gebalkt spiraalstelsel (SB)",
-              "Onregelmatig stelsel (Irr)",
-              "Lensvormig stelsel (S0)"
+              "Het Andromedastelsel",
+              "De Melkweg",
+              "Het Driehoeksstelsel",
+              "De Grote Magelhaense Wolk"
             ],
             "correct": 1,
-            "explain": "De Melkweg is een gebalkt spiraalstelsel, ruwweg type SBb of SBc. Dat is bevestigd met metingen van de sterrenverdeling in het centrale gebied."
+            "explain": "Onze Zon is een van de honderden miljarden sterren in de Melkweg. Vanaf de aarde zien we de schijf van dit stelsel als een lichte band aan de nachthemel."
           },
-          "pro": {
-            "q": "Waarom werd de centrale balk van de Melkweg pas overtuigend aangetoond met infraroodwaarnemingen (bijvoorbeeld Spitzer/GLIMPSE)?",
+          "ama": {
+            "q": "Hoeveel sterren telt de Melkweg naar schatting ongeveer?",
             "options": [
-              "De balk straalt uitsluitend in het infrarood",
-              "Infraroodtelescopen hebben een groter gezichtsveld dan optische telescopen",
-              "Alleen infrarood kan sterren van verschillende leeftijden onderscheiden",
-              "Infraroodstraling wordt veel minder door stof in de schijf uitgedoofd dan zichtbaar licht"
+              "Enkele miljoenen",
+              "Enkele duizenden",
+              "Meer dan 100 biljoen",
+              "Tussen 200 en 400 miljard"
             ],
             "correct": 3,
-            "explain": "Stof in de galactische schijf dooft zichtbaar licht sterk uit, maar infrarood dringt er veel beter doorheen. Daardoor kon de verdeling van oudere sterren in de balk in kaart worden gebracht."
-          }
-        },
-        {
-          "id": "2026-W52-sterrenstelsels-2",
-          "beg": {
-            "q": "Wat levert de enorme hoeveelheid energie van een quasar, de felle kern van een ver sterrenstelsel?",
-            "options": [
-              "Een enorme ster die bijna op is",
-              "Botsingen tussen planeten in het stelsel",
-              "Een supermassief zwart gat dat gas opslokt",
-              "Duizenden supernova's die tegelijk ontploffen"
-            ],
-            "correct": 2,
-            "explain": "Gas dat naar een supermassief zwart gat valt vormt een hete schijf die extreem veel straling uitzendt. Zo kan een kern het hele stelsel overschijnen."
-          },
-          "ama": {
-            "q": "Wat is de massa van het zwarte gat Sagittarius A* in het centrum van de Melkweg ongeveer?",
-            "options": [
-              "Zo'n 4 miljoen zonsmassa's",
-              "Zo'n 4 biljoen zonsmassa's",
-              "Zo'n 4 miljard zonsmassa's",
-              "Zo'n 4 duizend zonsmassa's"
-            ],
-            "correct": 0,
-            "explain": "Uit de banen van sterren rond Sgr A* volgt een massa van ongeveer 4 miljoen zonsmassa's. Dat is een zeer bescheiden zwart gat vergeleken met die in quasars, die miljarden zonsmassa's kunnen bevatten."
+            "explain": "Schattingen liggen tussen ongeveer 200 en 400 miljard sterren. De onzekerheid komt doordat we vooral zwakke, lichte sterren moeilijk tellen en stof ons zicht blokkeert."
           },
           "pro": {
-            "q": "Welke twee krachten zijn in evenwicht bij de Eddington-lichtkracht van een accreterend zwart gat?",
+            "q": "Hoe wordt de stellaire massa van de Melkweg doorgaans geschat, ondanks stofextinctie in de schijf?",
             "options": [
-              "Zwaartekracht en de magnetische druk van de accretieschijf",
-              "Zwaartekracht en de druk van donkere materie",
-              "Zwaartekracht en stralingsdruk op elektronen (Thomsonverstrooiing)",
-              "Centrifugaalkracht en gasdruk in de schijf"
+              "Uitsluitend via de helderheid van de Zon",
+              "Door de radiostraling van de Andromedanevel te meten",
+              "Door alleen de zichtbare sterren aan de hemel te tellen",
+              "Via nabij-infrarode fotometrie en dynamische modellen van stersnelheden en rotatiecurves"
             ],
-            "correct": 2,
-            "explain": "Bij de Eddington-lichtkracht, ongeveer 1,3×10³¹ W per zonsmassa, compenseert de stralingsdruk op vrije elektronen de zwaartekracht op het gas. Boven die waarde zou het instromende gas worden weggeblazen."
+            "correct": 3,
+            "explain": "Infrarood dringt door stof heen, en dynamische modellen koppelen bewegingen aan massa. Zo wordt de verdeling van stellaire massa afgeleid zonder dat men elke ster hoeft te zien."
           }
         },
         {
-          "id": "2026-W52-sterrenstelsels-3",
+          "id": "2026-W53-sterrenstelsels-2",
           "beg": {
-            "q": "Waarom lijken de spiraalarmen van een sterrenstelsel vaak blauwachtig?",
+            "q": "Welke vorm heeft het Andromedastelsel?",
             "options": [
-              "Ze bevatten veel jonge, hete sterren",
-              "Ze liggen dichter bij ons dan de rest van het stelsel",
-              "Ze bestaan vooral uit ijs",
-              "Er zitten alleen oude sterren in"
-            ],
-            "correct": 0,
-            "explain": "In de armen worden nieuwe sterren gevormd, en de zwaarste daarvan zijn heet en blauw. Ze leven kort, dus ze staan nog dicht bij de plek waar ze zijn ontstaan."
-          },
-          "ama": {
-            "q": "In welk deel van een spiraalstelsel vindt de meeste stervorming plaats?",
-            "options": [
-              "In de centrale bol (bulge)",
-              "In de donkere halo om het stelsel",
-              "In de spiraalarmen van de schijf",
-              "In de bolvormige sterrenhopen in de halo"
+              "Een lange staaf zonder armen",
+              "Een perfecte bol zonder structuur",
+              "Een spiraal",
+              "Een onregelmatige wolk"
             ],
             "correct": 2,
-            "explain": "De spiraalarmen bevatten veel gas en stof, de grondstof voor nieuwe sterren. De bulge en de halo bestaan vooral uit oudere sterren met weinig gas."
-          },
-          "pro": {
-            "q": "Wat zegt de dichtheidsgolftheorie (Lin & Shu) over spiraalarmen?",
-            "options": [
-              "Ze worden gevormd door de magnetische veldlijnen van de halo",
-              "Het zijn patronen van hogere dichtheid waar sterren doorheen bewegen, geen vaste groepen sterren",
-              "Het zijn vaste structuren waarin dezelfde sterren permanent blijven",
-              "Ze zijn restanten van botsingen met dwergstelsels"
-            ],
-            "correct": 1,
-            "explain": "In de dichtheidsgolftheorie is een spiraalarm een golfpatroon met een eigen patroonsnelheid. Sterren en gas bewegen er met een andere snelheid doorheen, behalve op de corotatiestraal. Zo blijft het patroon bestaan ondanks de differentiële rotatie."
-          }
-        },
-        {
-          "id": "2026-W52-sterrenstelsels-4",
-          "beg": {
-            "q": "Wat gebeurt er met de sterren als de Melkweg en het Andromedastelsel straks samensmelten?",
-            "options": [
-              "Alle sterren botsen en vernietigen elkaar",
-              "Bijna geen enkele ster botst, want de afstanden tussen sterren zijn enorm",
-              "De sterren smelten samen tot één gigantische ster",
-              "De sterren worden allemaal uit de stelsels geslingerd"
-            ],
-            "correct": 1,
-            "explain": "Tussen sterren zit zoveel lege ruimte dat directe botsingen uiterst zeldzaam zijn. Wel veranderen de banen van de sterren, en het samengesmolten stelsel krijgt een nieuwe vorm."
+            "explain": "Andromeda is net als de Melkweg een spiraalstelsel. Het is het grootste grote stelsel dicht bij ons."
           },
           "ama": {
-            "q": "Welk type stelsel zal volgens simulaties waarschijnlijk uit de samensmelting van de Melkweg en Andromeda ontstaan?",
+            "q": "Welk type stelsel is ellipsvormig, bevat vooral oude sterren en heeft weinig gas voor nieuwe sterren?",
             "options": [
-              "Een klein onregelmatig dwergstelsel",
-              "Een stelsel zonder zwart gat",
+              "Een onregelmatig stelsel",
               "Een elliptisch stelsel",
-              "Een nog grotere gebalkte spiraal met dezelfde armen"
+              "Een spiraalstelsel",
+              "Een quasar"
             ],
-            "correct": 2,
-            "explain": "Botsingen tussen grote spiraalstelsels verstoren de schijven en leiden tot een elliptisch stelsel. Dit mogelijke eindproduct wordt soms 'Milkomeda' genoemd."
+            "correct": 1,
+            "explain": "Elliptische stelsels hebben weinig koud gas en dus weinig stervorming. Hun sterren zijn daardoor overwegend oud en roodachtig."
           },
           "pro": {
-            "q": "Welk proces zorgt ervoor dat de banen van twee botsende stelsels krimpen, waardoor ze uiteindelijk samensmelten?",
+            "q": "Hoe worden stelsels geordend in de Hubble-stemvorkclassificatie?",
             "options": [
-              "Dopplerverbreding",
-              "Roche-lobvulling",
-              "Dynamische wrijving",
-              "Thomsonverstrooiing"
+              "Op afstand tot de Melkweg",
+              "Uitsluitend op rotatiesnelheid van de halo",
+              "Op morfologie: ellipsen (E0–E7), lenticulairen (S0) en spiralen (Sa–Sc en SBa–SBc)",
+              "Op de massa van het centrale zwarte gat"
             ],
             "correct": 2,
-            "explain": "Dynamische wrijving (Chandrasekhar) is het zwaartekrachteffect waarbij een massief object door de halo van het andere stelsel beweegt. Het verliest daarbij baanenergie en impulsmoment aan de omringende sterren en donkere materie."
+            "explain": "Hubble ordende stelsels naar uiterlijk, met ellipsen links en spiralen in twee takken (met en zonder balk). Het schema is een morfologische indeling en geen evolutiereeks."
           }
         },
         {
-          "id": "2026-W52-sterrenstelsels-5",
+          "id": "2026-W53-sterrenstelsels-3",
           "beg": {
-            "q": "Hoeveel procent van het heelal bestaat uit gewone materie, zoals sterren, planeten en wijzelf?",
+            "q": "Wat denken astronomen dat er in het centrum van de Melkweg zit?",
+            "options": [
+              "Een tweede zon",
+              "Een gigantische planeet",
+              "Een supermassief zwart gat",
+              "Een enorme leegte zonder iets erin"
+            ],
+            "correct": 2,
+            "explain": "Rond het centrum bewegen sterren zeer snel rond een onzichtbaar punt. Dat wijst op een zwart gat met miljoenen keer de massa van de Zon."
+          },
+          "ama": {
+            "q": "Hoe heet het supermassieve zwarte gat in het centrum van de Melkweg?",
+            "options": [
+              "Messier 87*",
+              "Sagittarius A*",
+              "Cygnus X-1",
+              "Proxima A"
+            ],
+            "correct": 1,
+            "explain": "Sagittarius A* heeft een massa van ruwweg 4 miljoen zonsmassa's. Het ligt op ongeveer 26.000 lichtjaar van ons."
+          },
+          "pro": {
+            "q": "Op welke waarnemingen berust de massabepaling van Sgr A*?",
+            "options": [
+              "De zwaartekrachtgolven van Sgr A* zelf",
+              "De rotatiecurve van de buitenste schijf",
+              "Dopplermetingen van pulsars in de Oortwolk",
+              "Keplerbanen van sterren zoals S2, waaruit een massa van circa 4 × 10⁶ M☉ volgt"
+            ],
+            "correct": 3,
+            "explain": "Door de baan van S2 over decennia te volgen en de wetten van Kepler toe te passen, volgt de centrale massa. De ontdekkers kregen daarvoor in 2020 de Nobelprijs voor de Natuurkunde."
+          }
+        },
+        {
+          "id": "2026-W53-sterrenstelsels-4",
+          "beg": {
+            "q": "Wat gebeurt er meestal als twee sterrenstelsels elkaar naderen en botsen?",
+            "options": [
+              "Hun zwaartekracht vervormt ze, en de sterren botsen zelden direct",
+              "Ze stuiteren zonder verandering van elkaar af",
+              "Het ene stelsel verdampt meteen",
+              "Alle sterren knallen op elkaar en verdwijnen"
+            ],
+            "correct": 0,
+            "explain": "De ruimte tussen sterren is enorm groot, dus sterren raken elkaar zelden. De zwaartekracht trekt wel lange staarten en nieuwe vormen uit de stelsels."
+          },
+          "ama": {
+            "q": "Wat is een bekende gevolg van botsingen tussen gasrijke stelsels?",
+            "options": [
+              "Er ontstaat een golf van nieuwe stervorming (starburst)",
+              "Alle sterren worden zwarte gaten",
+              "Stelsels worden altijd kleiner",
+              "Het gas stopt direct met bestaan"
+            ],
+            "correct": 0,
+            "explain": "Door de botsing wordt gas samengedrukt, waardoor veel sterren in korte tijd ontstaan. Voorbeelden zijn de Antennestelsels."
+          },
+          "pro": {
+            "q": "Wat betekent dynamische wrijving bij het samensmelten van stelsels?",
+            "options": [
+              "Sterren verliezen massa door stralingsdruk",
+              "Gas wordt opgewarmd door magnetische reconnectie",
+              "De Hubble-expansie remt de stelsels af",
+              "Een satelliet verliest baanenergie doordat zijn zwaartekracht een achterblijvend overdichtheidsspoor in de omringende halo veroorzaakt"
+            ],
+            "correct": 3,
+            "explain": "Chandrasekhar-wrijving laat een massief object energie en impuls verliezen aan de achtergrond van lichtere deeltjes. Daardoor spiraliseert een satellietstelsel naar het centrum van het grotere stelsel."
+          }
+        },
+        {
+          "id": "2026-W53-sterrenstelsels-5",
+          "beg": {
+            "q": "Hoe weten we dat er donkere materie bestaat, als we haar niet kunnen zien?",
+            "options": [
+              "Doordat ze een groen licht uitzendt",
+              "Doordat ze door telescopen wordt gefotografeerd",
+              "Doordat ze de aarde opwarmt",
+              "Door haar zwaartekracht op sterren en licht"
+            ],
+            "correct": 3,
+            "explain": "Donkere materie zendt geen licht uit, maar oefent wel zwaartekracht uit. Die zien we aan snelheden van sterren en aan het buigen van licht."
+          },
+          "ama": {
+            "q": "Welk deel van de energie-inhoud van het heelal is ongeveer donkere materie?",
             "options": [
               "Ongeveer 27%",
+              "Ongeveer 68%",
               "Ongeveer 95%",
-              "Ongeveer 50%",
               "Ongeveer 5%"
             ],
-            "correct": 3,
-            "explain": "Gewone materie is maar ongeveer 5% van het heelal. Ongeveer 27% is donkere materie en de rest, ongeveer 68%, is donkere energie."
-          },
-          "ama": {
-            "q": "Hoe verhoudt de hoeveelheid donkere materie zich ruwweg tot de hoeveelheid gewone materie in het heelal?",
-            "options": [
-              "Ongeveer 5 op 1",
-              "Gewone materie overheerst ongeveer 5 op 1",
-              "Ongeveer 1 op 1",
-              "Ongeveer 50 op 1"
-            ],
             "correct": 0,
-            "explain": "Met ~27% donkere materie tegenover ~5% gewone materie is de verhouding ongeveer 5 op 1. Zwaartekrachtmetingen van stelsels en clusters passen bij die verhouding."
+            "explain": "Donkere materie is ongeveer 27%, gewone materie ongeveer 5% en donkere energie ongeveer 68%. Daarmee is donkere materie ruwweg vijf keer zo overvloedig als gewone materie."
           },
           "pro": {
-            "q": "Welke waarneming levert de beste meting van de dichtheid van koude donkere materie (Ω_c h² ≈ 0,12)?",
+            "q": "Welke kosmologische grootheid wordt in het ΛCDM-model gebruikt voor het aandeel donkere materie (ongeveer 0,26 tot 0,27)?",
             "options": [
-              "De hoogtes van de akoestische pieken in het kosmische achtergrondstralingsspectrum (Planck)",
-              "De röntgenhelderheid van actieve galactische kernen",
-              "De rotatiesnelheid van de Zon rond het galactisch centrum",
-              "De helderheid van type Ia-supernova's op lage roodverschuiving"
-            ],
-            "correct": 0,
-            "explain": "De relatieve hoogtes van de akoestische pieken in de CMB hangen af van de baryon- en donkere-materiedichtheid. Planck vond zo Ω_c h² ≈ 0,12."
-          }
-        },
-        {
-          "id": "2026-W52-sterrenstelsels-6",
-          "beg": {
-            "q": "In ons zonnestelsel bewegen planeten verder van de Zon langzamer. Wat zie je bij de sterren in de buitenste delen van een sterrenstelsel?",
-            "options": [
-              "Ze bewegen ongeveer even snel als de binnenste sterren",
-              "Ze bewegen veel sneller dan de binnenste sterren",
-              "Ze staan helemaal stil",
-              "Ze bewegen alleen heen en weer"
-            ],
-            "correct": 0,
-            "explain": "De buitenste sterren gaan niet merkbaar langzamer, wat je op grond van de zichtbare massa wel zou verwachten. Dat wijst op extra, onzichtbare massa: donkere materie."
-          },
-          "ama": {
-            "q": "Als de rotatiesnelheid v op grote afstand r constant is, hoe verandert de massa M(<r) binnen die straal dan met r?",
-            "options": [
-              "M ∝ r²",
-              "M ∝ r",
-              "M ∝ 1/r",
-              "M is constant"
-            ],
-            "correct": 1,
-            "explain": "Voor een cirkelbaan geldt v² = GM(<r)/r, dus bij constante v is M(<r) = v²r/G en groeit de massa lineair met r. Zichtbare materie wordt naar buiten toe juist schaars, dus er moet een uitgebreide halo van onzichtbare massa zijn."
-          },
-          "pro": {
-            "q": "Welk dichtheidsprofiel ρ(r) hoort bij een perfect vlakke rotatiecurve in een bolvormige halo?",
-            "options": [
-              "ρ ∝ r⁻¹ (centrale cusp)",
-              "ρ ∝ r⁻² (isotherme halo)",
-              "ρ constant",
-              "ρ ∝ r⁻³"
-            ],
-            "correct": 1,
-            "explain": "Bij vlakke v geldt M(<r) ∝ r, dus dM/dr ∝ 4πr²ρ = constant en dus ρ ∝ r⁻². Het NFW-profiel loopt voor grote r steiler (ρ ∝ r⁻³), maar bij tussenliggende stralen blijft het dicht bij r⁻²."
-          }
-        },
-        {
-          "id": "2026-W52-sterrenstelsels-7",
-          "beg": {
-            "q": "Hoe lang doet de Zon er ongeveer over om één keer rond het centrum van de Melkweg te draaien?",
-            "options": [
-              "Ongeveer 230 miljard jaar",
-              "Ongeveer 230 miljoen jaar",
-              "Ongeveer 230 duizend jaar",
-              "Ongeveer 230 jaar"
-            ],
-            "correct": 1,
-            "explain": "Eén omloop van de Zon om het galactisch centrum duurt ongeveer 230 miljoen jaar, een 'galactisch jaar'. Sinds de dinosaurussen heeft de Zon dus ruwweg één rondje gemaakt."
-          },
-          "ama": {
-            "q": "Hoe lang doet licht er ongeveer over om de Melkweg van het ene naar het andere uiteinde over te steken?",
-            "options": [
-              "Ongeveer 100 miljoen jaar",
-              "Ongeveer 1000 jaar",
-              "Ongeveer 10.000 jaar",
-              "Ongeveer 100.000 jaar"
-            ],
-            "correct": 3,
-            "explain": "De schijf heeft een diameter van ongeveer 105.000 lichtjaar, dus licht doet er ruwweg 100.000 jaar over. Daarmee is de Melkweg erg groot op menselijke schaal."
-          },
-          "pro": {
-            "q": "Welke omlooptijd volgt voor de Zon bij een afstand R ≈ 8 kpc tot het centrum en een baansnelheid v ≈ 230 km/s?",
-            "options": [
-              "Ongeveer 2×10⁶ jaar",
-              "Ongeveer 2×10⁴ jaar",
-              "Ongeveer 2×10⁸ jaar",
-              "Ongeveer 2×10¹⁰ jaar"
+              "Ω_γ, de fotondichtheid",
+              "H₀, de Hubble-constante",
+              "Ω_c, de dichtheidsparameter van koude donkere materie",
+              "Ω_k, de krommingsparameter"
             ],
             "correct": 2,
-            "explain": "T = 2πR/v met R ≈ 2,5×10¹⁷ km geeft T ≈ 6,8×10¹⁵ s, ongeveer 2,1×10⁸ jaar. Dat komt overeen met het bekende getal van zo'n 220–230 miljoen jaar."
+            "explain": "In ΛCDM is Ω_c de dichtheid van koude donkere materie ten opzichte van de kritieke dichtheid. Metingen van de kosmische achtergrondstraling door Planck geven ongeveer 0,26."
+          }
+        },
+        {
+          "id": "2026-W53-sterrenstelsels-6",
+          "beg": {
+            "q": "Wat is de vorm van onze Melkweg gezien van opzij?",
+            "options": [
+              "Een kubus",
+              "Een dunne schijf met een verdikking in het midden",
+              "Een perfecte bol",
+              "Een lange dunne naald"
+            ],
+            "correct": 1,
+            "explain": "De meeste sterren liggen in een platte schijf, met een dikkere centrale bol. Daarom zien wij de Melkweg als een band aan de hemel."
+          },
+          "ama": {
+            "q": "Ongeveer hoe groot is de diameter van de schijf van de Melkweg?",
+            "options": [
+              "Ongeveer 10.000 lichtjaar",
+              "Ongeveer 105.000 lichtjaar",
+              "Ongeveer 10 miljoen lichtjaar",
+              "Ongeveer 1.000 lichtjaar"
+            ],
+            "correct": 1,
+            "explain": "De sterrenschijf is ongeveer 105.000 lichtjaar breed. De dikte is slechts enkele duizenden lichtjaren."
+          },
+          "pro": {
+            "q": "Welk onderdeel van de Melkweg bevat de oudste sterren en bolvormige sterrenhopen met lage metaalrijkdom?",
+            "options": [
+              "De stellaire halo",
+              "De spiraalarmen",
+              "De dunne schijf",
+              "De dikke gasschijf"
+            ],
+            "correct": 0,
+            "explain": "De halo bevat oude, metaalarme sterren en kogelhopen, overblijfselen uit de vroege vorming en van opgeslokte dwergstelsels. De dunne schijf is juist jonger en metaalrijker."
+          }
+        },
+        {
+          "id": "2026-W53-sterrenstelsels-7",
+          "beg": {
+            "q": "Wat gaat er over ongeveer 4,5 miljard jaar gebeuren tussen de Melkweg en het Andromedastelsel?",
+            "options": [
+              "Ze botsen en smelten uiteindelijk samen",
+              "Ze veranderen in een zwart gat",
+              "Er gebeurt niets",
+              "Ze vliegen weg van elkaar met lichtsnelheid"
+            ],
+            "correct": 0,
+            "explain": "De twee stelsels naderen elkaar door hun onderlinge zwaartekracht. Na de botsing vormen ze waarschijnlijk één groot elliptisch stelsel."
+          },
+          "ama": {
+            "q": "Hoe wordt het toekomstige samengevoegde stelsel van Melkweg en Andromeda soms genoemd?",
+            "options": [
+              "Milkomeda",
+              "Superwolk",
+              "Galaxia Prime",
+              "Lokale Bol"
+            ],
+            "correct": 0,
+            "explain": "De bijnaam Milkomeda is een samentrekking van Milky Way en Andromeda. Simulaties laten zien dat het resultaat waarschijnlijk een elliptisch stelsel is."
+          },
+          "pro": {
+            "q": "Waarom kan de voorspelde botsing tussen Melkweg en Andromeda ondanks de naderingssnelheid van circa 110 km/s plaatsvinden?",
+            "options": [
+              "Beide stelsels hebben geen halo's",
+              "Hun onderlinge zwaartekracht overheerst lokaal de kosmische expansie, dus ze zijn gebonden",
+              "De kosmische expansie versnelt ze naar elkaar toe",
+              "Donkere energie trekt ze samen"
+            ],
+            "correct": 1,
+            "explain": "Binnen de Lokale Groep is de zwaartekracht sterker dan de expansie van het heelal. Daardoor vertonen deze stelsels een blauwverschuiving in plaats van de gebruikelijke roodverschuiving."
           }
         }
       ]
@@ -2042,5 +2042,5 @@
       }
     }
   ],
-  "bijgewerkt": "2026-12-28T07:28:46.912Z"
+  "bijgewerkt": "2026-12-28T17:48:38.227Z"
 }
