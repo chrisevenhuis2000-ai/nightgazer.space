@@ -1510,6 +1510,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-12-29",
+      "slug": "hoeveel-langer-is-het-licht-op-1-januari",
+      "titel": "Hoeveel langer is het licht op 1 januari?",
+      "beg": {
+        "q": "Waarom lijkt het 's ochtends nog steeds donkerder te worden terwijl de dagen na 21 december al langer worden?",
+        "options": [
+          "Wolken blokkeren 's ochtends meer zonlicht dan 's avonds.",
+          "De zon komt in deze weken nog iets later op, terwijl hij 's avonds juist veel later ondergaat.",
+          "De dagen worden pas na 1 februari echt langer, dus in december en januari is er geen winst.",
+          "De zon gaat in de ochtend steeds trager op doordat de aarde stilstaat."
+        ],
+        "correct": 1,
+        "explain": "Rond 21 december komt de zon nog een paar minuten later op, terwijl hij 's avonds al later ondergaat. De winst aan daglicht zit dus eerst helemaal in de avond. Dat komt doordat de zonnetijd en onze klok niet precies gelijk lopen."
+      },
+      "ama": {
+        "q": "Wat is de belangrijkste reden dat de zon rond 1 januari later opkomt dan op 21 december, terwijl hij ook later ondergaat?",
+        "options": [
+          "De klok loopt niet gelijk met de zon: de zon bereikt elke dag iets later zijn hoogste punt.",
+          "De aardas verandert in deze weken sterk van stand.",
+          "De afstand tot de zon neemt snel toe, waardoor de zon later opkomt.",
+          "De aarde draait in januari merkbaar langzamer om haar as dan in december."
+        ],
+        "correct": 0,
+        "explain": "Door de ovale baan en de scheve aardas bereikt de zon rond de jaarwisseling elke dag iets later zijn hoogste punt (de zonnetijdvereffening). Het hele daglichtpatroon schuift daardoor wat naar later op. De dag zelf wordt wel langer, in dit geval met ruim 6 minuten tussen 21 december en 1 januari."
+      },
+      "pro": {
+        "q": "Welke twee effecten veroorzaken samen de zonnetijdvereffening, waardoor het middaguur rond de jaarwisseling dagelijks iets later valt?",
+        "options": [
+          "De atmosferische straalbreking en de parallax van de zon.",
+          "De excentriciteit van de aardbaan en de helling van de ecliptica ten opzichte van de evenaar.",
+          "De precessie van de aardas en de nutatie door de maan.",
+          "De getijdenwrijving van de aarde en de afplatting van de aarde."
+        ],
+        "correct": 1,
+        "explain": "Volgens de tweede wet van Kepler beweegt de aarde in januari (rond het perihelium) sneller in haar baan, en de helling van de ecliptica van circa 23,4° verandert hoe de zon langs de hemelevenaar projecteert. Samen geven ze de zonnetijdvereffening. Daardoor verschillen ware zonnetijd en gemiddelde tijd over het jaar met zo'n 16 minuten."
+      }
+    },
+    {
       "datum": "2026-12-28",
       "slug": "apod-2026-december-28-moon-corona-halo-and-arcs-over-manitob",
       "titel": "Maan omringd door corona, halo en bogen boven het Canadese Manitoba",
@@ -2002,45 +2040,7 @@
         "correct": 0,
         "explain": "De Jeans-massa schaalt ruwweg met T^(3/2) en ρ^(-1/2). Sterke compressie, zeker met efficiënte koeling, verlaagt die massa, waardoor klonten gravitationeel instabiel worden en kunnen instorten tot sterren."
       }
-    },
-    {
-      "datum": "2026-12-15",
-      "slug": "apod-2026-december-12-phaethons-brood",
-      "titel": "Phaethon en zijn 'kroost': de planetoïde achter de Geminiden",
-      "beg": {
-        "q": "Waarom lijken de vallende sterren van een meteorenzwerm als de Geminiden allemaal vanuit hetzelfde punt aan de hemel te komen?",
-        "options": [
-          "Omdat de deeltjes van de zwerm in vrijwel dezelfde richting door de ruimte bewegen",
-          "Omdat de maan de deeltjes naar één plek in de lucht trekt",
-          "Omdat onze ogen vanzelf naar het helderste punt aan de hemel kijken",
-          "Omdat alle vallende sterren echt uit één ster in de Tweelingen worden weggeschoten"
-        ],
-        "correct": 0,
-        "explain": "Alle deeltjes van een zwerm bewegen ongeveer evenwijdig. Net als bij rails die in de verte samenkomen, lijken hun sporen daardoor vanuit één punt te komen, de radiant. Dat punt ligt bij de Geminiden in het sterrenbeeld Tweelingen."
-      },
-      "ama": {
-        "q": "Wat verklaart waarom de meteoorsporen van de Geminiden terugwijzen naar één radiant in de Tweelingen?",
-        "options": [
-          "De aarde draait zo dat alle meteoren vanaf het zuidelijke halfrond worden aangetrokken",
-          "De meteoroïden bewegen vrijwel evenwijdig, en het perspectief laat die banen vanuit één punt lijken uit te waaieren",
-          "De deeltjes komen werkelijk uit de sterren van de Tweelingen, op enkele lichtjaren afstand",
-          "Het magnetische veld van de aarde buigt de deeltjes naar de Tweelingen"
-        ],
-        "correct": 1,
-        "explain": "De meteoroïden van de stroom van Phaethon trekken in vrijwel dezelfde richting door de ruimte. Door perspectief lijken evenwijdige banen vanuit één verdwijnpunt te komen. Meteoren zijn dus lokale verschijnselen in onze atmosfeer en hebben niets met de sterren erachter te maken."
-      },
-      "pro": {
-        "q": "Waarom convergeren de geometrisch bijna evenwijdige banen van Geminiden-meteoroïden op de hemelbol in één radiant?",
-        "options": [
-          "Perspectief: bijna parallelle snelheidsvectoren hebben een gemeenschappelijk verdwijnpunt op de hemelbol, de radiant",
-          "De aardse atmosfeer breekt het binnenkomende licht zodat alle sporen naar één punt buigen",
-          "Alle meteoroïden hebben exact dezelfde snelheid en dus dezelfde ingangshoek in elke plaats op aarde",
-          "De deeltjes worden door stralingsdruk van de zon vanuit één punt uitgestoten"
-        ],
-        "correct": 0,
-        "explain": "Bij vrijwel gelijke heliocentrische snelheidsvectoren geldt dat de banen, vanaf de aarde gezien, naar hetzelfde verdwijnpunt wijzen: de radiant. Die ligt in de richting waaruit de stroom komt, hier in de Tweelingen. De plaats van de radiant volgt dus uit de baan van de moederplaneetoïde Phaethon en de baan van de aarde."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-28T17:48:38.227Z"
+  "bijgewerkt": "2026-12-29T08:06:11.187Z"
 }
