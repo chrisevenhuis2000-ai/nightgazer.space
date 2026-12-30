@@ -1510,6 +1510,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-12-30",
+      "slug": "hoe-oud-ben-jij-op-mars",
+      "titel": "Hoe oud ben jij op Mars?",
+      "beg": {
+        "q": "Waarom duurt een jaar op Mars langer dan een jaar op aarde?",
+        "options": [
+          "Mars draait sneller om zijn as dan de aarde",
+          "Mars staat dichter bij de zon en blijft daardoor langer in de buurt hangen",
+          "Mars is kleiner dan de aarde en heeft daarom meer tijd nodig",
+          "Mars staat verder van de zon, dus zijn baan is langer en hij beweegt trager"
+        ],
+        "correct": 3,
+        "explain": "Een jaar is één rondje om de zon. Mars heeft een grotere baan en beweegt ook nog langzamer, dus hij doet er 687 aardse dagen over. Hoe verder een planeet van de zon staat, hoe langer zijn jaar duurt."
+      },
+      "ama": {
+        "q": "Een Marsjaar duurt 687 aardse dagen. Welke verklaring past daar het best bij?",
+        "options": [
+          "Mars beweegt sneller dan de aarde, maar op een veel grotere baan",
+          "Mars heeft twee manen die zijn baan vertragen",
+          "Mars heeft een grotere baan en een lagere baansnelheid dan de aarde",
+          "Mars heeft een dag die veel langer is dan een aardse dag"
+        ],
+        "correct": 2,
+        "explain": "Mars staat gemiddeld ongeveer anderhalf keer zo ver van de zon als de aarde. Zijn baan is dus langer en hij gaat langzamer, en dat samen geeft 687 dagen. Een dag op Mars duurt maar zo'n 40 minuten langer dan de onze, dus dat verklaart het niet."
+      },
+      "pro": {
+        "q": "Welke wet beschrijft dat de omlooptijd van planeten om de zon toeneemt met hun baanafstand, zodat Mars een jaar van 687 dagen heeft?",
+        "options": [
+          "De derde wet van Kepler: T² is evenredig met a³",
+          "De tweede wet van Kepler: T is evenredig met a",
+          "De eerste wet van Kepler: banen zijn cirkels met de zon in het middelpunt",
+          "De wet van Hubble: snelheid is evenredig met afstand"
+        ],
+        "correct": 0,
+        "explain": "Volgens Keplers derde wet is het kwadraat van de omlooptijd evenredig met de derde macht van de halve lange as. Met a ≈ 1,52 AE komt dat uit op T ≈ 1,88 aardse jaar, ofwel zo'n 687 dagen. De eerste wet zegt overigens dat banen ellipsen zijn met de zon in een brandpunt."
+      }
+    },
+    {
       "datum": "2026-12-29",
       "slug": "hoeveel-langer-is-het-licht-op-1-januari",
       "titel": "Hoeveel langer is het licht op 1 januari?",
@@ -2002,45 +2040,7 @@
         "correct": 2,
         "explain": "Meteoroïdenstromen ontstaan meestal doordat een komeet bij zonsnadering stof meevoert met zijn uitgestoten gas. Phaethon is geclassificeerd als planetoïde maar laat toch een stofspoor achter, wat wijst op een vloeiende overgang tussen planetoïden en kometen."
       }
-    },
-    {
-      "datum": "2026-12-16",
-      "slug": "apod-2026-december-14-wings-of-the-seagull-nebula",
-      "titel": "Diepe opname toont dat de Meeuwnevel twee paar vleugels heeft",
-      "beg": {
-        "q": "Waarom kan een explosie van een zware ster ervoor zorgen dat er later nieuwe sterren ontstaan?",
-        "options": [
-          "De schokgolf drukt gaswolken samen, waardoor dichte klonten kunnen ontstaan die onder hun eigen zwaartekracht ineenstorten",
-          "De schokgolf blaast al het gas weg, zodat er ruimte vrijkomt voor nieuwe sterren",
-          "De explosie maakt het gas in de omgeving koud en weegt het gas daardoor minder",
-          "De explosie slaat stukken uit de ster die direct als nieuwe sterren verder vliegen"
-        ],
-        "correct": 0,
-        "explain": "Een schokgolf van een supernova perst gas samen. Op de dichtste plekken wint de zwaartekracht het van de druk, waardoor het gas ineenstort tot nieuwe sterren. Zo zet de dood van de ene generatie sterren de geboorte van de volgende in gang."
-      },
-      "ama": {
-        "q": "Wat is de rol van een supernova-schokgolf bij het ontstaan van nieuwe sterren in een gaswolk zoals de Meeuwnevel?",
-        "options": [
-          "De schokgolf verhit het gas zo sterk dat het niet meer kan samenklonteren en sterren dus voorkomt",
-          "De schokgolf laat het gas sneller draaien, waardoor het in één keer een ster vormt",
-          "De schokgolf drukt het gas samen, waardoor dichte klonten onder hun eigen zwaartekracht kunnen instorten",
-          "De schokgolf splitst waterstofatomen in protonen en neutronen, die daarna sterren vormen"
-        ],
-        "correct": 2,
-        "explain": "Door compressie van het gas ontstaan dichte gebieden waar de zwaartekracht de gasdruk kan overwinnen, waarna instorting en stervorming volgen. Dit proces heet getriggerde stervorming en wordt in veel nevels gezien."
-      },
-      "pro": {
-        "q": "Welk mechanisme maakt dat een supernova-schokgolf die een bestaande gaswand raakt stervorming kan aanzwengelen?",
-        "options": [
-          "Compressie vergroot de dichtheid en verlaagt de kritieke Jeans-massa, zodat klonten gravitationeel instabiel kunnen worden",
-          "De schokgolf ioniseert al het waterstof, waardoor de gasdruk verdwijnt en het gas vrij valt",
-          "De schokgolf voegt magnetische velden toe die de zwaartekracht in het gas opheffen",
-          "De schokgolf verhoogt de temperatuur zodat de Jeans-massa toeneemt en grotere wolken sneller instorten"
-        ],
-        "correct": 0,
-        "explain": "De Jeans-massa schaalt ruwweg met T^(3/2) en ρ^(-1/2). Sterke compressie, zeker met efficiënte koeling, verlaagt die massa, waardoor klonten gravitationeel instabiel worden en kunnen instorten tot sterren."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-29T08:06:11.187Z"
+  "bijgewerkt": "2026-12-30T07:29:01.978Z"
 }
