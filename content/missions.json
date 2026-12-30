@@ -1,7 +1,9 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-29T07:44:22.809Z",
-    "autoUpdated": []
+    "lastUpdated": "2026-12-30T07:44:16.670Z",
+    "autoUpdated": [
+      "nrol-159"
+    ]
   },
   "missions": [
     {
@@ -6796,11 +6798,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "2 jan 2027",
-      "launchPrecision": "Minute",
+      "launched": "31 jan 2027",
+      "launchPrecision": "Month",
       "objective": "Lancering van 27 Starlink-satellieten naar een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 2 jan 2027",
+      "highlight": "Lancering gepland: januari 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -6812,7 +6814,7 @@
       "missionUrl": "https://www.spacex.com/",
       "timeline": [
         {
-          "date": "2 jan 2027",
+          "date": "januari 2027",
           "event": "Geplande lancering van Starlink Group 15-19"
         }
       ],
@@ -6834,11 +6836,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "30 dec 2026",
+      "launched": "4 jan 2027",
       "launchPrecision": "Minute",
       "objective": "SpaceX lanceert een batch Starshield-satellieten voor het SDN Backbone-programma van de Amerikaanse Space Force.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 30 dec 2026",
+      "highlight": "Lancering gepland: 4 jan 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -6850,7 +6852,7 @@
       "missionUrl": "https://www.spaceforce.mil/",
       "timeline": [
         {
-          "date": "30 dec 2026",
+          "date": "4 jan 2027",
           "event": "Geplande lancering van USSF-494"
         }
       ],
@@ -6901,6 +6903,44 @@
         "low earth orbit"
       ],
       "_lastClaudeUpdate": "2026-12-20T07:44:08.887Z"
+    },
+    {
+      "id": "nrol-159",
+      "_ll2Id": "cde8d0ac-6b26-4da7-8c96-58666b0ab26d",
+      "name": "NROL-159",
+      "agency": "SpaceX",
+      "agencyColor": "#3dcfdf",
+      "status": "gepland",
+      "soort": "lancering",
+      "launched": "12 jan 2027",
+      "launchPrecision": "Minute",
+      "objective": "Lancering van de zeventiende batch satellieten voor een verkenningsconstellatie van NRO.",
+      "body": "Low Earth Orbit",
+      "highlight": "Lancering gepland: 12 jan 2027",
+      "icon": "🚀",
+      "bgFrom": "#040e14",
+      "bgTo": "#0a2030",
+      "description": "NROL-159 is een geplande Falcon 9-lancering voor de National Reconnaissance Office. Het betreft de zeventiende batch satellieten uit een constellatie die door SpaceX en Northrop Grumman wordt gebouwd voor beeldvorming en andere verkenningscapaciteiten in een lage aardbaan.",
+      "vehicle": "Falcon 9",
+      "launchSite": "Space Launch Complex 4E",
+      "duration": "Onbekend",
+      "distanceKm": "Onbekend",
+      "missionUrl": "https://www.nro.gov/",
+      "timeline": [
+        {
+          "date": "12 jan 2027",
+          "event": "Geplande lancering van NROL-159"
+        }
+      ],
+      "facts": [],
+      "relatedTags": [
+        "spacex",
+        "falcon 9",
+        "nro",
+        "low earth orbit",
+        "northrop grumman"
+      ],
+      "_lastClaudeUpdate": "2026-12-30T07:44:11.672Z"
     }
   ]
 }
