@@ -1510,6 +1510,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2026-12-31",
+      "slug": "duurt-een-jaar-echt-365-dagen",
+      "titel": "Duurt een jaar echt 365 dagen?",
+      "beg": {
+        "q": "Waarom krijgt februari eens in de vier jaar een extra dag?",
+        "options": [
+          "Omdat de maan elke vier jaar een dag achterloopt op de zon",
+          "Omdat een rondje van de aarde om de zon ongeveer een kwart dag langer duurt dan 365 dagen",
+          "Omdat de aarde elke vier jaar iets sneller om haar as gaat draaien",
+          "Omdat februari de kortste maand is en dus een extra dag nodig heeft"
+        ],
+        "correct": 1,
+        "explain": "Een jaar duurt ongeveer 365 dagen en 6 uur, terwijl de kalender er 365 telt. Vier keer ongeveer 6 uur is 24 uur, dus eens in de vier jaar voegen we een hele dag toe om de kalender gelijk te houden met de seizoenen."
+      },
+      "ama": {
+        "q": "Waarom had 1900 geen 29 februari, terwijl 2000 die wel had?",
+        "options": [
+          "Omdat alleen jaren deelbaar door 100 een schrikkeldag krijgen",
+          "Omdat eeuwjaren nooit een schrikkeljaar zijn",
+          "Omdat een jaar iets korter is dan 365,25 dag, en eeuwjaren alleen schrikkeljaar zijn als ze deelbaar zijn door 400",
+          "Omdat 1900 vóór de invoering van de kalender viel"
+        ],
+        "correct": 2,
+        "explain": "Het jaar duurt precies gerekend 5 uur, 48 minuten en 45 seconden boven de 365 dagen, iets minder dan een kwart dag. Door eeuwjaren over te slaan, tenzij ze deelbaar zijn door 400, corrigeert de kalender dat verschil. Daarom was 2000 wel een schrikkeljaar en 1900 niet."
+      },
+      "pro": {
+        "q": "Wat gebeurt er met de gemiddelde kalenderjaarlengte als je de regel 'eeuwjaren alleen schrikkeljaar als deelbaar door 400' toepast ten opzichte van alleen 'elke vier jaar'?",
+        "options": [
+          "Hij stijgt van 365,25 naar 365,2575 dagen",
+          "Hij daalt naar 365,2 dagen, precies gelijk aan het tropische jaar",
+          "Hij daalt van 365,25 naar 365,2425 dagen, dichter bij de tropische jaarlengte van ongeveer 365,2422 dagen",
+          "Hij blijft 365,25 dagen, maar de schrikkeldagen schuiven naar een andere maand"
+        ],
+        "correct": 2,
+        "explain": "In 400 jaar vallen 3 schrikkeldagen weg (1700, 1800, 1900 in zo'n cyclus), dus 97 in plaats van 100 schrikkeldagen. Dat geeft 365 + 97/400 = 365,2425 dagen. Dat komt zeer dicht bij het tropische jaar van circa 365,2422 dagen."
+      }
+    },
+    {
       "datum": "2026-12-30",
       "slug": "hoe-oud-ben-jij-op-mars",
       "titel": "Hoe oud ben jij op Mars?",
@@ -2002,45 +2040,7 @@
         "correct": 2,
         "explain": "De tijdvertraging bestaat uit een geometrisch deel (verschil in padlengte) en een Shapiro-deel (potentiaal van de lens). Beide schalen met de hoekdiameterafstanden, die van de kosmologie afhangen. Doordat gammaflitsen kort en scherp zijn, is het tijdsverschil nauwkeurig te meten."
       }
-    },
-    {
-      "datum": "2026-12-17",
-      "slug": "apod-2026-december-17-geminids-between-winter-walnut-trees",
-      "titel": "Geminiden schieten tussen kale walnotenbomen door",
-      "beg": {
-        "q": "Waarom lijken alle vallende sterren van een meteorenzwerm uit één punt aan de hemel te komen?",
-        "options": [
-          "Alle stofdeeltjes ontstaan echt op één plek, vlak boven de aarde",
-          "De camera of het oog vervormt het beeld naar het midden toe",
-          "De sterren in Tweelingen schieten zelf stof naar de aarde",
-          "Het is een perspectiefeffect: de stofdeeltjes bewegen in bijna parallelle banen, net als sneeuwvlokken in een autolamp"
-        ],
-        "correct": 3,
-        "explain": "Parallelle banen lijken door perspectief vanuit één punt te komen, zoals sneeuwvlokken of regendruppels voor een rijdende auto. Dat punt heet het radiant en geeft de zwerm zijn naam, zoals de Geminiden uit Tweelingen (Gemini)."
-      },
-      "ama": {
-        "q": "Wat is het bijzondere aan de herkomst van de Geminiden, vergeleken met de meeste meteorenzwermen?",
-        "options": [
-          "Het stof komt van de planetoïde 3200 Phaethon in plaats van van een komeet",
-          "Het stof komt van de Zon zelf",
-          "Het stof komt van een maan van Jupiter",
-          "Het stof is afkomstig van een exploderende ster"
-        ],
-        "correct": 0,
-        "explain": "De meeste zwermen ontstaan als de aarde door het stofspoor van een komeet trekt. De Geminiden komen van de planetoïde 3200 Phaethon, wat laat zien dat de grens tussen planetoïden en kometen vager is dan gedacht."
-      },
-      "pro": {
-        "q": "Waarom is een meteorenzwerm met als bron de planetoïde 3200 Phaethon wetenschappelijk opvallend?",
-        "options": [
-          "Meteoroïden van planetoïden verbranden nooit in de dampkring",
-          "Een zwerm kan alleen ontstaan uit materiaal van buiten het zonnestelsel",
-          "Planetoïden gelden doorgaans niet als bron van meteoroïdenstromen, omdat die meestal ontstaan door gasuitstoot van kometen",
-          "Planetoïden hebben een baan die nooit de baan van de aarde kruist, dus een zwerm is onmogelijk"
-        ],
-        "correct": 2,
-        "explain": "Meteoroïdenstromen ontstaan meestal doordat een komeet bij zonsnadering stof meevoert met zijn uitgestoten gas. Phaethon is geclassificeerd als planetoïde maar laat toch een stofspoor achter, wat wijst op een vloeiende overgang tussen planetoïden en kometen."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-30T07:29:01.978Z"
+  "bijgewerkt": "2026-12-31T07:28:38.275Z"
 }
