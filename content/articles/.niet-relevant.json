@@ -1,4 +1,9 @@
 {
+  "2026-nasa-engineering-safety-center-honor-awards": {
+    "titel": "2026 NASA Engineering & Safety Center Honor Awards",
+    "reden": "Dit is een interne lijst van NASA-onderscheidingen voor medewerkers en teams, organisatienieuws zonder nieuwe ontdekkingen of missie-ontwikkelingen.",
+    "datum": "2026-12-31"
+  },
   "a-81-reaches-south-georgia": {
     "titel": "A-81 Reaches South Georgia",
     "reden": "Dit is aardobservatie over het afdrijven van een Antarctische ijsberg en gaat niet over sterrenkunde of de ruimtevaart zelf.",
@@ -53,6 +58,11 @@
     "titel": "Counting Down to 2027: Four",
     "reden": "Dit is een aardobservatiebeeld van een rivier en landbouwgebied in de VS, zonder nieuws over de ruimtevaart zelf of een nieuwe satelliet of missie.",
     "datum": "2026-12-28"
+  },
+  "counting-down-to-2027-one": {
+    "titel": "Counting Down to 2027: One",
+    "reden": "Dit is een herplaatste aardobservatiefoto van een lenticulaire wolk boven Nieuw-Zeeland over weer en wolkenvorming, niet over astronomie of de ruimtevaart zelf.",
+    "datum": "2026-12-31"
   },
   "counting-down-to-2027-three": {
     "titel": "Counting Down to 2027: Three",
