@@ -28,6 +28,13 @@
     "vraag": "Waarom zijn het er bijna 50, als de aarde maar vier keer zo breed is?"
   },
   {
+    "datum": "2027-01-01",
+    "tijd": "12:30",
+    "slug": "hoeveel-rondjes-draaide-de-zon-al",
+    "hook": "Nieuwjaar. Hoeveel rondjes draaide de zon al?",
+    "vraag": "Hoe oud is de zon in Melkwegjaren?"
+  },
+  {
     "datum": "2026-12-31",
     "tijd": "07:30",
     "slug": "duurt-een-jaar-echt-365-dagen",
