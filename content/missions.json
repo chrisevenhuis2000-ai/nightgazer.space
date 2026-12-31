@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-30T07:44:16.670Z",
+    "lastUpdated": "2026-12-31T07:44:18.130Z",
     "autoUpdated": [
-      "nrol-159"
+      "ussf-xxx-r-10"
     ]
   },
   "missions": [
@@ -1911,10 +1911,10 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "objective": "Lancering van satellietcluster voor wereldwijde detectie en tracking van hypersonische raketdreigingen.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -1926,7 +1926,7 @@
       "missionUrl": "https://www.sda.mil/",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van SDA Tranche 1 Tracking Layer E"
         }
       ],
@@ -2221,10 +2221,10 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "objective": "SpaceX lanceert 24 satellieten voor de internetconstellatie van het Ierse Rivada Space Networks.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -2236,7 +2236,7 @@
       "missionUrl": "https://rivadaspace.com/",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van Rivada 10"
         }
       ],
@@ -2264,10 +2264,10 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "objective": "SpaceX lanceert 24 satellieten voor het breedbandinternetnetwerk van Rivada Space Networks.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -2279,7 +2279,7 @@
       "missionUrl": "https://rivadaspace.com/",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van Rivada 11"
         }
       ],
@@ -2309,10 +2309,10 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "objective": "SpaceX lanceert 24 satellieten voor de internetconstellatie van Rivada Space Networks.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -2324,7 +2324,7 @@
       "missionUrl": "https://rivadaspace.com/",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van Rivada 12"
         }
       ],
@@ -2356,10 +2356,10 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "objective": "SpaceX lanceert 24 satellieten voor de internetconstellatie van Rivada Space Networks.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -2371,7 +2371,7 @@
       "missionUrl": "https://rivadaspace.com/",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van Rivada 7"
         }
       ],
@@ -2402,10 +2402,10 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "objective": "Lancering van 24 satellieten voor de internetconstellatie van Rivada Space Networks.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -2417,7 +2417,7 @@
       "missionUrl": "https://rivadaspace.com/",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van Rivada 8"
         }
       ],
@@ -2447,10 +2447,10 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "objective": "Lancering van 24 satellieten voor de Rivada-internetconstellatie in een polaire baan.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -2462,7 +2462,7 @@
       "missionUrl": "https://rivadaspace.com/",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van Rivada 9"
         }
       ],
@@ -2661,10 +2661,10 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "objective": "Lancering van geclassificeerde SDA Tranche 2 Transport Layer-satellieten in een polaire baan.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -2676,7 +2676,7 @@
       "missionUrl": "https://www.sda.mil/",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van SDA Tranche 2 Transport Layer A"
         }
       ],
@@ -2861,10 +2861,10 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "objective": "SpaceX lanceert geclassificeerde SDA Tranche 2-satellieten voor ruimtegebaseerde raketdetectie in poolbaan.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -2876,7 +2876,7 @@
       "missionUrl": "https://www.sda.mil/",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van SDA Tranche 2 Tracking Layer A"
         }
       ],
@@ -2906,10 +2906,10 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "objective": "SpaceX lanceert geclassificeerde SDA-satellieten voor de Tranche 2 Tracking Layer in een polaire baan.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -2921,7 +2921,7 @@
       "missionUrl": "https://www.sda.mil/",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van SDA Tranche 2 Tracking Layer B"
         }
       ],
@@ -3407,7 +3407,7 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "missie",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "objective": "Firefly's tweede Blue Ghost-maanlander zet twee NASA-instrumenten af op de verre zijde van de Maan.",
       "body": "Maan",
       "highlight": "Geplande lancering eind 2026; eerste landing ooit op verre zijde door commercieel voertuig.",
@@ -3422,7 +3422,7 @@
       "missionUrl": "",
       "timeline": [
         {
-          "date": "31 dec 2026",
+          "date": "2027",
           "event": "Geplande lancering van Blue Ghost Lunar Lander Mission 2"
         }
       ],
@@ -3442,7 +3442,8 @@
         "verre zijde maan",
         "esa lunar pathfinder"
       ],
-      "_lastClaudeUpdate": "2026-08-04T10:26:29.883Z"
+      "_lastClaudeUpdate": "2026-08-04T10:26:29.883Z",
+      "launchPrecision": "Year"
     },
     {
       "id": "telesat-lightspeed-1",
@@ -3591,10 +3592,10 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "objective": "Lancering van de Inmarsat GX-7-satelliet voor wereldwijde breedbanddiensten in de Ka-band voor mobiele gebruikers.",
       "body": "Geostationaire baan",
-      "highlight": "Lancering gepland: Q4 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -3606,7 +3607,7 @@
       "missionUrl": "",
       "timeline": [
         {
-          "date": "Q4 2026",
+          "date": "2027",
           "event": "Geplande lancering van Inmarsat-7 F1 (GX-7)"
         }
       ],
@@ -3628,7 +3629,7 @@
         "spacex falcon 9"
       ],
       "_lastClaudeUpdate": "2026-10-03T12:50:41.152Z",
-      "launchPrecision": "Quarter 4"
+      "launchPrecision": "Year"
     },
     {
       "id": "nova-c-im-3",
@@ -3685,10 +3686,10 @@
       "agencyColor": "#ffa040",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2029",
       "objective": "Ariane 64 | GO-1 — missie van Arianespace naar Aardeomloopbaan.",
       "body": "Aardeomloopbaan",
-      "highlight": "Lancering gepland: 31 dec 2026",
+      "highlight": "Lancering gepland: 31 dec 2029",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
@@ -3700,7 +3701,7 @@
       "missionUrl": "",
       "timeline": [
         {
-          "date": "31 dec 2026",
+          "date": "31 dec 2029",
           "event": "Geplande lancering van Ariane 64 | GO-1"
         }
       ],
@@ -3709,7 +3710,8 @@
         "ariane-64-go-1",
         "arianespace",
         "aardeomloopbaan"
-      ]
+      ],
+      "launchPrecision": "Decade"
     },
     {
       "id": "6x-hawkeye-360",
@@ -3893,10 +3895,10 @@
       "agencyColor": "#c080ff",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "objective": "Lancering van BlackSky Gen-3-aardobservatiesatellieten naar een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
@@ -3908,7 +3910,7 @@
       "missionUrl": "",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van BlackSky Gen-3 8"
         }
       ],
@@ -3936,10 +3938,10 @@
       "agencyColor": "#c080ff",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "objective": "Lancering van BlackSky Gen-3-aardobservatiesatellieten naar een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
@@ -3951,7 +3953,7 @@
       "missionUrl": "",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van BlackSky Gen-3 9"
         }
       ],
@@ -4065,10 +4067,10 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "objective": "SpaceX lanceert twee geheime militaire payloads voor de US Space Force rechtstreeks naar een geostationaire baan.",
       "body": "Geostationaire baan",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -4080,7 +4082,7 @@
       "missionUrl": "https://www.spaceforce.mil/",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van USSF-31"
         }
       ],
@@ -4156,10 +4158,10 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "objective": "SpaceX lanceert een geheime lading voor de Amerikaanse Space Force naar een geostationaire baan.",
       "body": "Geostationaire baan",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -4171,7 +4173,7 @@
       "missionUrl": "https://www.spaceforce.mil/",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van USSF-75"
         }
       ],
@@ -4655,11 +4657,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
-      "launchPrecision": "Month",
+      "launched": "31 dec 2027",
+      "launchPrecision": "Year",
       "objective": "SpaceX lanceert geclassificeerde SDA-satellieten voor de Tranche 2 Transport Layer in een polaire baan.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: december 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -4671,7 +4673,7 @@
       "missionUrl": "https://www.sda.mil/",
       "timeline": [
         {
-          "date": "december 2026",
+          "date": "2027",
           "event": "Geplande lancering van SDA Tranche 2 Transport Layer D"
         }
       ],
@@ -4693,11 +4695,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
-      "launchPrecision": "Month",
+      "launched": "31 dec 2027",
+      "launchPrecision": "Year",
       "objective": "Lancering van geclassificeerde SDA Tranche 2 Transport Layer-satellieten naar een polaire baan.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: december 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -4709,7 +4711,7 @@
       "missionUrl": "https://www.sda.mil/",
       "timeline": [
         {
-          "date": "december 2026",
+          "date": "2027",
           "event": "Geplande lancering van SDA Tranche 2 Transport Layer E"
         }
       ],
@@ -4807,11 +4809,11 @@
       "agencyColor": "#c080ff",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "launchPrecision": "Year",
       "objective": "Lancering van een SAR-aardobservatiesatelliet voor het Japanse bedrijf iQPS.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
@@ -4823,7 +4825,7 @@
       "missionUrl": "https://i-qps.net/en/",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van iQPS Launch 11"
         }
       ],
@@ -4845,11 +4847,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "launchPrecision": "Year",
       "objective": "Lancering van 24 satellieten voor de Rivada-internetconstellatie in een poolbaan.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -4861,7 +4863,7 @@
       "missionUrl": "https://rivadaspace.com/",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van Rivada 1"
         }
       ],
@@ -4884,11 +4886,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "launchPrecision": "Year",
       "objective": "Lancering van 24 satellieten voor de internetconstellatie van Rivada naar een polaire baan.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -4900,7 +4902,7 @@
       "missionUrl": "https://rivadaspace.com/",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van Rivada 2"
         }
       ],
@@ -4924,11 +4926,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "launchPrecision": "Year",
       "objective": "Lancering van 24 satellieten voor de internetconstellatie van Rivada in een polaire baan.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -4940,7 +4942,7 @@
       "missionUrl": "https://rivadaspace.com/",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van Rivada 3"
         }
       ],
@@ -4963,11 +4965,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "launchPrecision": "Year",
       "objective": "SpaceX lanceert 24 Rivada-satellieten naar een polaire baan voor een nieuw internetnetwerk.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -4979,7 +4981,7 @@
       "missionUrl": "https://rivadaspace.com/",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van Rivada 4"
         }
       ],
@@ -5002,11 +5004,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "launchPrecision": "Year",
       "objective": "SpaceX lanceert 24 satellieten voor het internetnetwerk van Rivada in een polaire baan.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -5018,7 +5020,7 @@
       "missionUrl": "https://rivadaspace.com/",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van Rivada 5"
         }
       ],
@@ -5041,11 +5043,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "launchPrecision": "Year",
       "objective": "Lancering van 24 satellieten voor de Rivada-internetconstellatie in een polaire baan.",
       "body": "Polar Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -5057,7 +5059,7 @@
       "missionUrl": "https://rivadaspace.com/",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van Rivada 6"
         }
       ],
@@ -5080,11 +5082,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "launchPrecision": "Year",
       "objective": "Lancering van maximaal 18 Lightspeed-satellieten voor de Canadese operator Telesat naar een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -5096,7 +5098,7 @@
       "missionUrl": "https://www.telesat.com/",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van Telesat Lightspeed 2"
         }
       ],
@@ -5119,11 +5121,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "launchPrecision": "Year",
       "objective": "Lancering van maximaal 18 Lightspeed-satellieten voor Telesat naar Low Earth Orbit.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -5135,7 +5137,7 @@
       "missionUrl": "https://www.telesat.com/",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van Telesat Lightspeed 3"
         }
       ],
@@ -5157,11 +5159,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "launchPrecision": "Year",
       "objective": "Lancering van tot 18 Lightspeed-satellieten voor Telesat naar een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -5173,7 +5175,7 @@
       "missionUrl": "https://www.telesat.com/",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van Telesat Lightspeed 4"
         }
       ],
@@ -5196,11 +5198,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "launchPrecision": "Year",
       "objective": "Lancering van maximaal 18 Lightspeed-satellieten voor de Canadese operator Telesat.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -5212,7 +5214,7 @@
       "missionUrl": "https://www.telesat.com/",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van Telesat Lightspeed 5"
         }
       ],
@@ -5234,11 +5236,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2028",
       "launchPrecision": "Year",
       "objective": "Lancering van maximaal 18 Lightspeed-satellieten voor Telesat naar een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2028",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -5250,7 +5252,7 @@
       "missionUrl": "https://www.telesat.com/",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2028",
           "event": "Geplande lancering van Telesat Lightspeed 6"
         }
       ],
@@ -5272,11 +5274,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2028",
       "launchPrecision": "Year",
       "objective": "Lancering van maximaal 18 Lightspeed-satellieten voor de Canadese operator Telesat naar een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2028",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -5288,7 +5290,7 @@
       "missionUrl": "https://www.telesat.com/",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2028",
           "event": "Geplande lancering van Telesat Lightspeed 7"
         }
       ],
@@ -5311,11 +5313,11 @@
       "agencyColor": "#c080ff",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "launchPrecision": "Year",
       "objective": "HASTE | Leidos-4 — missie van Rocket Lab naar Aardeomloopbaan.",
       "body": "Aardeomloopbaan",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
@@ -5327,7 +5329,7 @@
       "missionUrl": "",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van HASTE | Leidos-4"
         }
       ],
@@ -5350,11 +5352,11 @@
       "agencyColor": "#c080ff",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 dec 2026",
+      "launched": "31 dec 2027",
       "launchPrecision": "Year",
       "objective": "HASTE | Leidos-5 — missie van Rocket Lab naar Aardeomloopbaan.",
       "body": "Aardeomloopbaan",
-      "highlight": "Lancering gepland: 2026",
+      "highlight": "Lancering gepland: 2027",
       "icon": "🚀",
       "bgFrom": "#040408",
       "bgTo": "#080810",
@@ -5366,7 +5368,7 @@
       "missionUrl": "",
       "timeline": [
         {
-          "date": "2026",
+          "date": "2027",
           "event": "Geplande lancering van HASTE | Leidos-5"
         }
       ],
@@ -6532,11 +6534,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "31 jan 2027",
-      "launchPrecision": "Month",
+      "launched": "7 jan 2027",
+      "launchPrecision": "Minute",
       "objective": "Lancering van satellieten voor het Amazon Leo-breedbandsatellietnetwerk in een lage aardbaan.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: januari 2027",
+      "highlight": "Lancering gepland: 7 jan 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -6548,7 +6550,7 @@
       "missionUrl": "https://leo.amazon.com/",
       "timeline": [
         {
-          "date": "januari 2027",
+          "date": "7 jan 2027",
           "event": "Geplande lancering van Amazon Leo (LF-05)"
         }
       ],
@@ -6836,11 +6838,11 @@
       "agencyColor": "#3dcfdf",
       "status": "gepland",
       "soort": "lancering",
-      "launched": "4 jan 2027",
+      "launched": "8 jan 2027",
       "launchPrecision": "Minute",
       "objective": "SpaceX lanceert een batch Starshield-satellieten voor het SDN Backbone-programma van de Amerikaanse Space Force.",
       "body": "Low Earth Orbit",
-      "highlight": "Lancering gepland: 4 jan 2027",
+      "highlight": "Lancering gepland: 8 jan 2027",
       "icon": "🚀",
       "bgFrom": "#040e14",
       "bgTo": "#0a2030",
@@ -6852,7 +6854,7 @@
       "missionUrl": "https://www.spaceforce.mil/",
       "timeline": [
         {
-          "date": "4 jan 2027",
+          "date": "8 jan 2027",
           "event": "Geplande lancering van USSF-494"
         }
       ],
@@ -6941,6 +6943,44 @@
         "northrop grumman"
       ],
       "_lastClaudeUpdate": "2026-12-30T07:44:11.672Z"
+    },
+    {
+      "id": "ussf-xxx-r-10",
+      "_ll2Id": "5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb",
+      "name": "USSF-xxx (\"R-10\")",
+      "agency": "SpaceX",
+      "agencyColor": "#3dcfdf",
+      "status": "gepland",
+      "soort": "lancering",
+      "launched": "10 jan 2027",
+      "launchPrecision": "Minute",
+      "objective": "Lancering van een batch Starshield-satellieten voor het SDN Backbone-programma van de Amerikaanse Space Force.",
+      "body": "Low Earth Orbit",
+      "highlight": "Lancering gepland: 10 jan 2027",
+      "icon": "🚀",
+      "bgFrom": "#040e14",
+      "bgTo": "#0a2030",
+      "description": "USSF-xxx, ook bekend als R-10, is een geclassificeerde missie van SpaceX voor de United States Space Force. Aan boord bevindt zich een batch Starshield-satellieten bestemd voor het Space Data Network Backbone (SDN Backbone), een proliferated LEO-constellatie die als geïntegreerd communicatienetwerk fungeert voor hoge doorvoer en lage latentie. Het SDN Backbone werkt samen met de Transport Layer van het Space Development Agency en moet gezamenlijk een uniforme, open architectuur vormen voor datatransport.",
+      "vehicle": "Falcon 9",
+      "launchSite": "Space Launch Complex 4E",
+      "duration": "Onbekend",
+      "distanceKm": "Onbekend",
+      "missionUrl": "https://www.spaceforce.mil/",
+      "timeline": [
+        {
+          "date": "10 jan 2027",
+          "event": "Geplande lancering van USSF-xxx (\"R-10\")"
+        }
+      ],
+      "facts": [],
+      "relatedTags": [
+        "spacex",
+        "falcon 9",
+        "ussf",
+        "starshield",
+        "sdn backbone"
+      ],
+      "_lastClaudeUpdate": "2026-12-31T07:44:12.531Z"
     }
   ]
 }
