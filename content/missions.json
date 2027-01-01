@@ -1,8 +1,16 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-31T07:44:18.130Z",
+    "lastUpdated": "2027-01-01T07:45:12.082Z",
     "autoUpdated": [
-      "ussf-xxx-r-10"
+      "polsir-1",
+      "polsir-2",
+      "transporter-20-dedicated-sso-rideshare",
+      "spacex-hls-leo-demo",
+      "trinity",
+      "ussf-149",
+      "nrol-86",
+      "ussf-155",
+      "wgs-12-ussf-206"
     ]
   },
   "missions": [
@@ -6981,6 +6989,348 @@
         "sdn backbone"
       ],
       "_lastClaudeUpdate": "2026-12-31T07:44:12.531Z"
+    },
+    {
+      "id": "polsir-1",
+      "_ll2Id": "00e88b18-f8d1-4dbc-84e1-5e5067fdf0c6",
+      "name": "PolSIR-1",
+      "agency": "Rocket Lab",
+      "agencyColor": "#c080ff",
+      "status": "gepland",
+      "soort": "lancering",
+      "launched": "30 jun 2027",
+      "launchPrecision": "Month",
+      "objective": "Twee CubeSats meten ijswolken op grote hoogte in tropische en subtropische gebieden.",
+      "body": "Low Earth Orbit",
+      "highlight": "Lancering gepland: juni 2027",
+      "icon": "🚀",
+      "bgFrom": "#040408",
+      "bgTo": "#080810",
+      "description": "De PolSIR-missie bestaat uit twee 16U CubeSats die elk een instrument aan boord hebben om elektromagnetische straling in een specifiek spectrum te meten. Daarmee wordt onderzocht hoe de hoeveelheid ijs in tropische wolken gedurende de dag verandert en hoe die veranderingen samenhangen met grotere stormen. De twee satellieten vliegen in banen die enkele uren van elkaar zijn gescheiden, zodat het dagelijkse patroon van wolkijsgehalte in kaart kan worden gebracht. De verzamelde gegevens moeten bijdragen aan nauwkeurigere weersvoorspellingen.",
+      "vehicle": "Electron",
+      "launchSite": "Unknown Pad",
+      "duration": "Onbekend",
+      "distanceKm": "Onbekend",
+      "missionUrl": "",
+      "timeline": [
+        {
+          "date": "juni 2027",
+          "event": "Geplande lancering van PolSIR-1"
+        }
+      ],
+      "facts": [],
+      "relatedTags": [
+        "cubesat",
+        "low earth orbit",
+        "electron",
+        "rocket lab",
+        "ijswolken"
+      ],
+      "_lastClaudeUpdate": "2027-01-01T07:44:05.576Z"
+    },
+    {
+      "id": "polsir-2",
+      "_ll2Id": "b40f5810-e8b6-4f2c-8686-8bde7ab950a1",
+      "name": "PolSIR-2",
+      "agency": "Rocket Lab",
+      "agencyColor": "#c080ff",
+      "status": "gepland",
+      "soort": "lancering",
+      "launched": "30 jun 2027",
+      "launchPrecision": "Month",
+      "objective": "Twee CubeSats meten ijswolken op grote hoogte in tropische en subtropische gebieden.",
+      "body": "Low Earth Orbit",
+      "highlight": "Lancering gepland: juni 2027",
+      "icon": "🚀",
+      "bgFrom": "#040408",
+      "bgTo": "#080810",
+      "description": "De PolSIR-2-missie bestaat uit twee 16U CubeSats die elk een instrument aan boord hebben om elektromagnetische straling in een specifiek spectrum te meten. Zo wordt bepaald hoe de hoeveelheid ijs in tropische wolken gedurende de dag toe- en afneemt en hoe veranderingen in dat ijs samenhangen met grotere stormen. De twee satellieten vliegen in banen die enkele uren van elkaar zijn gescheiden, zodat het dagelijkse patroon van wolkenijsgehalte kan worden gevolgd. De verzamelde gegevens moeten bijdragen aan nauwkeurigere weersvoorspellingen.",
+      "vehicle": "Electron",
+      "launchSite": "Unknown Pad",
+      "duration": "Onbekend",
+      "distanceKm": "Onbekend",
+      "missionUrl": "",
+      "timeline": [
+        {
+          "date": "juni 2027",
+          "event": "Geplande lancering van PolSIR-2"
+        }
+      ],
+      "facts": [],
+      "relatedTags": [
+        "cubesat",
+        "low earth orbit",
+        "electron",
+        "rocket lab",
+        "ijswolken"
+      ],
+      "_lastClaudeUpdate": "2027-01-01T07:44:19.366Z"
+    },
+    {
+      "id": "transporter-20-dedicated-sso-rideshare",
+      "_ll2Id": "7e8171b8-5c83-4cac-85a3-fe83f276034c",
+      "name": "Transporter 20 (Dedicated SSO Rideshare)",
+      "agency": "SpaceX",
+      "agencyColor": "#3dcfdf",
+      "status": "gepland",
+      "soort": "lancering",
+      "launched": "30 jun 2027",
+      "launchPrecision": "Month",
+      "objective": "Falcon 9 brengt tientallen microsatellieten en nanosatellieten naar een zonsynchrone baan.",
+      "body": "Sun-Synchronous Orbit",
+      "highlight": "Lancering gepland: juni 2027",
+      "icon": "🚀",
+      "bgFrom": "#040e14",
+      "bgTo": "#0a2030",
+      "description": "Transporter 20 is een dedicated rideshare-vlucht van SpaceX naar een zonsynchrone baan. Aan boord bevinden zich tientallen kleine micro- en nanosatellieten voor commerciële en overheidsklanten.",
+      "vehicle": "Falcon 9",
+      "launchSite": "Space Launch Complex 4E",
+      "duration": "Onbekend",
+      "distanceKm": "Onbekend",
+      "missionUrl": "https://www.spacex.com/",
+      "timeline": [
+        {
+          "date": "juni 2027",
+          "event": "Geplande lancering van Transporter 20 (Dedicated SSO Rideshare)"
+        }
+      ],
+      "facts": [],
+      "relatedTags": [
+        "spacex",
+        "falcon 9",
+        "rideshare",
+        "sun-synchronous orbit",
+        "nanosatellieten"
+      ],
+      "_lastClaudeUpdate": "2027-01-01T07:44:33.458Z"
+    },
+    {
+      "id": "spacex-hls-leo-demo",
+      "_ll2Id": "b97ec300-56b8-49b1-9a17-43b06bcae6f1",
+      "name": "SpaceX HLS LEO Demo",
+      "agency": "SpaceX",
+      "agencyColor": "#3dcfdf",
+      "status": "gepland",
+      "soort": "missie",
+      "launched": "30 jun 2027",
+      "launchPrecision": "Month",
+      "objective": "Starship HLS-pathfinder demonstreert koppelingsprocedures in LEO ter ondersteuning van Artemis III.",
+      "body": "Low Earth Orbit",
+      "highlight": "Gepland voor 30 juni 2027; nog niet gelanceerd",
+      "icon": "🚀",
+      "bgFrom": "#040e14",
+      "bgTo": "#0a2030",
+      "description": "De SpaceX HLS LEO Demo is een onbemande vlucht met een Starship-versie 3 uitgerust met een koppelingssysteem, maar zonder bemandingscabine of milieubeheerssystemen. Het ruimtevaartuig lanceert nadat de Artemis III Orion aan boord van SLS in LEO is gebracht en zijn demonstraties met de Blue Moon-lander van Blue Origin heeft afgerond. Na koppeling blijven Orion en Starship ongeveer een dag verbonden voor inspecties en tests.",
+      "vehicle": "Starship",
+      "launchSite": "Launch Complex 39A Starship Pad",
+      "duration": "Onbekend",
+      "distanceKm": "Onbekend",
+      "missionUrl": "https://www.spacex.com/",
+      "timeline": [
+        {
+          "date": "juni 2027",
+          "event": "Geplande lancering van SpaceX HLS LEO Demo"
+        }
+      ],
+      "facts": [],
+      "relatedTags": [
+        "spacex",
+        "starship",
+        "artemis iii",
+        "low earth orbit",
+        "hls"
+      ],
+      "_lastClaudeUpdate": "2027-01-01T07:44:42.585Z"
+    },
+    {
+      "id": "trinity",
+      "_ll2Id": "02e34864-4363-4056-b884-9d4a7a9cd5e8",
+      "name": "Trinity",
+      "agency": "SpaceX",
+      "agencyColor": "#3dcfdf",
+      "status": "gepland",
+      "soort": "lancering",
+      "launched": "30 jun 2027",
+      "launchPrecision": "Quarter 2",
+      "objective": "Drie K2 Space-satellieten testen een multi-orbit platform in LEO, MEO en GTO.",
+      "body": "Geostationaire baan",
+      "highlight": "Lancering gepland: Q2 2027",
+      "icon": "🚀",
+      "bgFrom": "#040e14",
+      "bgTo": "#0a2030",
+      "description": "Trinity is een missie van de Amerikaanse satellietfabrikant K2 Space met drie satellieten, elk bestemd voor een andere baan. Twee satellieten worden in LEO afgezet: één blijft daar tijdelijk voordat hij naar MEO stijgt, de andere begint direct met het verhogen van zijn baan met als doel dit binnen 90 dagen te voltooien. De derde satelliet wordt rechtstreeks in een geostationaire transferbaan gebracht.",
+      "vehicle": "Falcon 9",
+      "launchSite": "Unknown Pad",
+      "duration": "Onbekend",
+      "distanceKm": "Onbekend",
+      "missionUrl": "",
+      "timeline": [
+        {
+          "date": "Q2 2027",
+          "event": "Geplande lancering van Trinity"
+        }
+      ],
+      "facts": [],
+      "relatedTags": [
+        "spacex",
+        "falcon 9",
+        "k2 space",
+        "geostationaire baan",
+        "multi-orbit"
+      ],
+      "_lastClaudeUpdate": "2027-01-01T07:44:48.889Z"
+    },
+    {
+      "id": "ussf-149",
+      "_ll2Id": "c75c006e-43f7-4abd-9c48-2252c2284586",
+      "name": "USSF-149",
+      "agency": "SpaceX",
+      "agencyColor": "#3dcfdf",
+      "status": "gepland",
+      "soort": "lancering",
+      "launched": "30 jun 2027",
+      "launchPrecision": "Fiscal Year",
+      "objective": "SpaceX lanceert een geheime lading voor de Amerikaanse Space Force.",
+      "body": "Unknown",
+      "highlight": "Lancering gepland: 2027",
+      "icon": "🚀",
+      "bgFrom": "#040e14",
+      "bgTo": "#0a2030",
+      "description": "USSF-149 is een geplande Falcon 9-vlucht van SpaceX voor de Amerikaanse Space Force. De precieze lading en doelbaan zijn geheim.",
+      "vehicle": "Falcon 9",
+      "launchSite": "Unknown Pad",
+      "duration": "Onbekend",
+      "distanceKm": "Onbekend",
+      "missionUrl": "https://www.spaceforce.mil/",
+      "timeline": [
+        {
+          "date": "2027",
+          "event": "Geplande lancering van USSF-149"
+        }
+      ],
+      "facts": [],
+      "relatedTags": [
+        "spacex",
+        "falcon 9",
+        "us space force",
+        "ussf",
+        "geheime lading"
+      ],
+      "_lastClaudeUpdate": "2027-01-01T07:44:54.772Z"
+    },
+    {
+      "id": "nrol-86",
+      "_ll2Id": "11e5e716-ba29-4472-815b-0ebf4a126c6e",
+      "name": "NROL-86",
+      "agency": "SpaceX",
+      "agencyColor": "#3dcfdf",
+      "status": "gepland",
+      "soort": "lancering",
+      "launched": "30 jun 2027",
+      "launchPrecision": "Fiscal Year",
+      "objective": "Lancering van een geheime lading voor het Amerikaanse National Reconnaissance Office.",
+      "body": "Unknown",
+      "highlight": "Lancering gepland: 2027",
+      "icon": "🚀",
+      "bgFrom": "#040e14",
+      "bgTo": "#0a2030",
+      "description": "NROL-86 is een geplande missie van SpaceX met een Falcon Heavy-raket voor het Amerikaanse National Reconnaissance Office. De lading is geclassificeerd en de beoogde baan is onbekend.",
+      "vehicle": "Falcon Heavy",
+      "launchSite": "Launch Complex 39A",
+      "duration": "Onbekend",
+      "distanceKm": "Onbekend",
+      "missionUrl": "https://www.nro.gov/",
+      "timeline": [
+        {
+          "date": "2027",
+          "event": "Geplande lancering van NROL-86"
+        }
+      ],
+      "facts": [],
+      "relatedTags": [
+        "spacex",
+        "falcon heavy",
+        "nro",
+        "nrol-86",
+        "geclassificeerd"
+      ],
+      "_lastClaudeUpdate": "2027-01-01T07:44:58.513Z"
+    },
+    {
+      "id": "ussf-155",
+      "_ll2Id": "1c4ac109-3f35-42a0-9105-3205ae4a38d4",
+      "name": "USSF-155",
+      "agency": "SpaceX",
+      "agencyColor": "#3dcfdf",
+      "status": "gepland",
+      "soort": "lancering",
+      "launched": "30 jun 2027",
+      "launchPrecision": "Fiscal Year",
+      "objective": "Lancering van een geheime lading voor de Amerikaanse Space Force met een Falcon Heavy.",
+      "body": "Unknown",
+      "highlight": "Lancering gepland: 2027",
+      "icon": "🚀",
+      "bgFrom": "#040e14",
+      "bgTo": "#0a2030",
+      "description": "USSF-155 is een geclassificeerde missie van SpaceX voor de Amerikaanse Space Force. De lancering staat gepland voor 30 juni 2027 en maakt gebruik van de Falcon Heavy.",
+      "vehicle": "Falcon Heavy",
+      "launchSite": "Launch Complex 39A",
+      "duration": "Onbekend",
+      "distanceKm": "Onbekend",
+      "missionUrl": "https://www.spaceforce.mil/",
+      "timeline": [
+        {
+          "date": "2027",
+          "event": "Geplande lancering van USSF-155"
+        }
+      ],
+      "facts": [],
+      "relatedTags": [
+        "spacex",
+        "falcon heavy",
+        "us space force",
+        "geclassificeerd",
+        "ussf"
+      ],
+      "_lastClaudeUpdate": "2027-01-01T07:45:02.371Z"
+    },
+    {
+      "id": "wgs-12-ussf-206",
+      "_ll2Id": "06648c69-704b-439b-bcf5-cb394809b3b0",
+      "name": "WGS-12 (USSF-206)",
+      "agency": "SpaceX",
+      "agencyColor": "#3dcfdf",
+      "status": "gepland",
+      "soort": "lancering",
+      "launched": "30 jun 2027",
+      "launchPrecision": "Fiscal Year",
+      "objective": "Lancering van de twaalfde WGS-communicatiesatelliet voor militair gebruik naar geostationaire baan.",
+      "body": "Geostationaire baan",
+      "highlight": "Lancering gepland: 2027",
+      "icon": "🚀",
+      "bgFrom": "#040e14",
+      "bgTo": "#0a2030",
+      "description": "WGS-12 (USSF-206) is de twaalfde satelliet in de Wideband Global SATCOM-reeks, een versleuteld militair communicatiesysteem. SpaceX zal de satelliet met een Falcon Heavy naar een geostationaire baan brengen. De lancering staat gepland voor 30 juni 2027.",
+      "vehicle": "Falcon Heavy",
+      "launchSite": "Launch Complex 39A",
+      "duration": "Onbekend",
+      "distanceKm": "Onbekend",
+      "missionUrl": "https://www.spaceforce.mil/",
+      "timeline": [
+        {
+          "date": "2027",
+          "event": "Geplande lancering van WGS-12 (USSF-206)"
+        }
+      ],
+      "facts": [],
+      "relatedTags": [
+        "wgs",
+        "falcon heavy",
+        "spacex",
+        "geostationaire baan",
+        "militaire communicatie"
+      ],
+      "_lastClaudeUpdate": "2027-01-01T07:45:07.388Z"
     }
   ]
 }
