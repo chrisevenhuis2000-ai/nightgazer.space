@@ -1,5 +1,82 @@
 [
   {
+    "datum": "2027-01-10",
+    "tijd": "12:30",
+    "slug": "hoeveel-sterren-zitten-er-in-de-melkweg",
+    "hook": "Onze Melkweg. Hoeveel sterren zitten erin?",
+    "vraag": "Waarom weten we het niet precies?"
+  },
+  {
+    "datum": "2027-01-09",
+    "tijd": "07:30",
+    "slug": "hoe-hoog-spring-je-op-mars",
+    "hook": "Hoe hoog spring je op Mars?",
+    "vraag": "Hoe hoog zou jij op de maan springen?"
+  },
+  {
+    "datum": "2027-01-08",
+    "tijd": "12:30",
+    "slug": "hoe-lang-duurt-een-raketreis-naar-de-maan",
+    "hook": "Met de raket naar de maan. Hoe lang duurt het?",
+    "vraag": "Hoeveel sneller is een raket dan de auto?"
+  },
+  {
+    "datum": "2027-01-08",
+    "tijd": "07:30",
+    "slug": "hoe-groot-is-de-maan-naast-nederland",
+    "hook": "Hoe groot is de maan naast Nederland?",
+    "vraag": "Hoeveel keer past Nederland op de maan?"
+  },
+  {
+    "datum": "2027-01-07",
+    "tijd": "07:30",
+    "slug": "met-de-auto-naar-de-maan",
+    "hook": "Met de auto naar de maan. Hoe lang rijd je?",
+    "vraag": "Wanneer kom je aan als je vandaag vertrekt?"
+  },
+  {
+    "datum": "2027-01-06",
+    "tijd": "12:30",
+    "slug": "hoe-koud-is-de-brandstof-van-de-maanraket",
+    "hook": "De maanraket gaat tanken. Hoe koud is die brandstof?",
+    "vraag": "Waarom moet raketbrandstof zo koud zijn?"
+  },
+  {
+    "datum": "2027-01-06",
+    "tijd": "07:30",
+    "slug": "hoe-lang-duurt-een-dag-op-de-maan",
+    "hook": "Eén dag op de maan. Hoe lang duurt die?",
+    "vraag": "Hoe lang wacht je op de maan op de volgende zonsopkomst?"
+  },
+  {
+    "datum": "2027-01-05",
+    "tijd": "12:30",
+    "slug": "hoeveel-mensen-liepen-op-de-maan",
+    "hook": "Hoeveel mensen liepen er op de maan?",
+    "vraag": "Waarom stapte niet iedereen uit?"
+  },
+  {
+    "datum": "2027-01-05",
+    "tijd": "07:30",
+    "slug": "hoe-lang-duurt-een-dag-op-mars",
+    "hook": "Een dag op Mars. Hoe lang duurt die?",
+    "vraag": "Wat doe je met 40 minuten extra per dag?"
+  },
+  {
+    "datum": "2027-01-04",
+    "tijd": "12:30",
+    "slug": "hoe-snel-gaat-een-vallende-ster",
+    "hook": "Vannacht vallende sterren. Hoe snel gaat er één?",
+    "vraag": "Hoe lang doet een vallende ster over Nederland?"
+  },
+  {
+    "datum": "2027-01-04",
+    "tijd": "07:30",
+    "slug": "hoe-snel-draai-je-rond-op-aarde",
+    "hook": "Je zit stil. Hoe snel draai je rond?",
+    "vraag": "Waarom voel je niets van de draaiing van de aarde?"
+  },
+  {
     "datum": "2027-01-03",
     "tijd": "12:30",
     "slug": "hoe-laat-opstaan-voor-de-quadrantiden",
