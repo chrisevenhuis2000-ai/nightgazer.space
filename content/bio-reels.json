@@ -56,6 +56,13 @@
     "vraag": "Waarom stapte niet iedereen uit?"
   },
   {
+    "datum": "2027-01-05",
+    "tijd": "07:30",
+    "slug": "hoe-lang-duurt-een-dag-op-mars",
+    "hook": "Een dag op Mars. Hoe lang duurt die?",
+    "vraag": "Wat doe je met 40 minuten extra per dag?"
+  },
+  {
     "datum": "2027-01-04",
     "tijd": "12:30",
     "slug": "hoe-snel-gaat-een-vallende-ster",
