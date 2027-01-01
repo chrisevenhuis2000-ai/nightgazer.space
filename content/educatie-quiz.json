@@ -1510,6 +1510,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2027-01-01",
+      "slug": "hoe-ver-weg-is-jupiter",
+      "titel": "Hoe ver weg is Jupiter?",
+      "beg": {
+        "q": "Het licht van Jupiter is 38 minuten onderweg naar ons; wat betekent dat voor wat je ziet als je naar Jupiter kijkt?",
+        "options": [
+          "Je ziet Jupiter waar hij over 38 minuten zal staan",
+          "Je ziet Jupiter zoals hij 38 minuten geleden was",
+          "Je ziet Jupiter 38 minuten langer dan hij werkelijk schijnt",
+          "Je ziet Jupiter precies zoals hij nu is"
+        ],
+        "correct": 1,
+        "explain": "Licht heeft tijd nodig om een afstand af te leggen. Wat je nu ziet, is dus licht dat 38 minuten geleden van Jupiter vertrok. Dat geldt voor alles aan de hemel: hoe verder weg, hoe ouder het beeld."
+      },
+      "ama": {
+        "q": "Jupiter staat op 30 december 4,62 astronomische eenheden van de aarde; hoe lang is het licht van Jupiter dan ongeveer onderweg?",
+        "options": [
+          "Ongeveer 8 minuten",
+          "Ongeveer 43 minuten",
+          "Ongeveer 2 uur",
+          "Ongeveer 38 minuten"
+        ],
+        "correct": 3,
+        "explain": "Licht doet ongeveer 8,3 minuten over één astronomische eenheid, dus 4,62 × 8,3 ≈ 38 minuten. De 43 minuten uit het artikel gelden voor zonlicht dat de gemiddelde afstand van 5,2 eenheden tot Jupiter aflegt. Door de veranderende afstand verandert de reistijd van het licht mee."
+      },
+      "pro": {
+        "q": "Hoe groot is de lichtreistijd t = d/c voor d = 691 miljoen km en c ≈ 3,0 × 10^5 km/s?",
+        "options": [
+          "Ongeveer 2,3 × 10^3 s",
+          "Ongeveer 2,3 × 10^6 s",
+          "Ongeveer 4,6 × 10^3 s",
+          "Ongeveer 2,3 × 10^2 s"
+        ],
+        "correct": 0,
+        "explain": "t = 6,91 × 10^8 km / 3,0 × 10^5 km/s ≈ 2,3 × 10^3 s, ongeveer 38 minuten. Bij nauwkeurige positiebepaling corrigeren astronomen hiervoor (lichttijdcorrectie), omdat Jupiter in die tijd verder is gelopen in zijn baan."
+      }
+    },
+    {
       "datum": "2026-12-31",
       "slug": "duurt-een-jaar-echt-365-dagen",
       "titel": "Duurt een jaar echt 365 dagen?",
@@ -2002,45 +2040,7 @@
         "correct": 3,
         "explain": "De zon staat bij de zomerzonnewende op declinatie +ε, dus is de culminatiehoogte h = 90° − φ + ε. Bij de winterzonnewende is het 90° − φ − ε. Voor Sint-Petersburg (φ ≈ 60°) is het verschil tussen beide extremen dus 2ε ≈ 47°."
       }
-    },
-    {
-      "datum": "2026-12-18",
-      "slug": "apod-2026-december-18-candidate-grb-lens-pair",
-      "titel": "Twee gammaflitsen, één bron? Burgerwetenschapper vindt mogelijk eerste gelensde gammaflits",
-      "beg": {
-        "q": "Waarom zou je dezelfde gammaflits twee keer kunnen zien als er een zwaar sterrenstelsel tussen de flits en ons in staat?",
-        "options": [
-          "Het zwaartekrachtveld van het stelsel buigt het licht, zodat het via verschillende routes bij ons aankomt.",
-          "De aarde draait rond en kijkt daardoor twee keer naar dezelfde plek.",
-          "Het stelsel kopieert de flits door hem op te slaan en opnieuw uit te zenden.",
-          "Het stelsel maakt de flits zo helder dat hij twee keer zo lang duurt."
-        ],
-        "correct": 0,
-        "explain": "Een zware massa buigt de ruimte en dus ook het licht. Daardoor kan licht langs meerdere wegen naar ons toe komen, die niet even lang zijn. Zo zien we dezelfde gebeurtenis met een tijdsverschil meerdere keren."
-      },
-      "ama": {
-        "q": "Waarom zien we bij zwaartekrachtlenswerking hetzelfde verschijnsel meerdere keren met een tijdsverschil ertussen?",
-        "options": [
-          "De gammastraling wordt in het sterrenstelsel eerst een tijdlang vastgehouden en dan pas losgelaten.",
-          "Het licht reist langs de ene route sneller dan de lichtsnelheid.",
-          "De lichtroutes hebben verschillende lengtes, waardoor het licht op verschillende momenten aankomt.",
-          "De satellieten Fermi en Swift meten elke flits standaard twee keer."
-        ],
-        "correct": 2,
-        "explain": "Licht dat via verschillende routes langs de lenzende massa gaat, legt verschillende afstanden af en komt op verschillende tijden aan. Het tijdsverschil hangt af van de afstanden en de massaverdeling, en dus van de kosmologie. De lichtsnelheid blijft overal gelijk."
-      },
-      "pro": {
-        "q": "Waarom kan het tijdsverschil tussen de beelden van een gelensde gammaflits informatie geven over de uitdijingssnelheid van het heelal?",
-        "options": [
-          "De roodverschuiving van de flits verandert door de lens met een vaste factor per beeld.",
-          "Het tijdsverschil is gelijk aan de Hubble-tijd van de flits.",
-          "Het tijdsverschil hangt af van de padlengteverschillen en de potentiaal van de lens, en daarmee van afstanden en kosmologische parameters.",
-          "Het tijdsverschil is onafhankelijk van afstanden en alleen bepaald door de duur van de flits."
-        ],
-        "correct": 2,
-        "explain": "De tijdvertraging bestaat uit een geometrisch deel (verschil in padlengte) en een Shapiro-deel (potentiaal van de lens). Beide schalen met de hoekdiameterafstanden, die van de kosmologie afhangen. Doordat gammaflitsen kort en scherp zijn, is het tijdsverschil nauwkeurig te meten."
-      }
     }
   ],
-  "bijgewerkt": "2026-12-31T07:28:38.275Z"
+  "bijgewerkt": "2027-01-01T07:29:28.434Z"
 }
