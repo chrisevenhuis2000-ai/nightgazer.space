@@ -1,5 +1,26 @@
 [
   {
+    "datum": "2027-01-10",
+    "tijd": "12:30",
+    "slug": "hoeveel-sterren-zitten-er-in-de-melkweg",
+    "hook": "Onze Melkweg. Hoeveel sterren zitten erin?",
+    "vraag": "Waarom weten we het niet precies?"
+  },
+  {
+    "datum": "2027-01-09",
+    "tijd": "07:30",
+    "slug": "hoe-hoog-spring-je-op-mars",
+    "hook": "Hoe hoog spring je op Mars?",
+    "vraag": "Hoe hoog zou jij op de maan springen?"
+  },
+  {
+    "datum": "2027-01-08",
+    "tijd": "12:30",
+    "slug": "hoe-lang-duurt-een-raketreis-naar-de-maan",
+    "hook": "Met de raket naar de maan. Hoe lang duurt het?",
+    "vraag": "Hoeveel sneller is een raket dan de auto?"
+  },
+  {
     "datum": "2027-01-08",
     "tijd": "07:30",
     "slug": "hoe-groot-is-de-maan-naast-nederland",
@@ -12,6 +33,13 @@
     "slug": "met-de-auto-naar-de-maan",
     "hook": "Met de auto naar de maan. Hoe lang rijd je?",
     "vraag": "Wanneer kom je aan als je vandaag vertrekt?"
+  },
+  {
+    "datum": "2027-01-06",
+    "tijd": "12:30",
+    "slug": "hoe-koud-is-de-brandstof-van-de-maanraket",
+    "hook": "De maanraket gaat tanken. Hoe koud is die brandstof?",
+    "vraag": "Waarom moet raketbrandstof zo koud zijn?"
   },
   {
     "datum": "2027-01-06",
