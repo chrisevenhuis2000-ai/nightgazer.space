@@ -1510,6 +1510,44 @@
   },
   "dagvragen": [
     {
+      "datum": "2027-01-02",
+      "slug": "hoeveel-manen-passen-in-de-aarde",
+      "titel": "Hoeveel manen passen in de aarde?",
+      "beg": {
+        "q": "Waarom passen er ongeveer 49 manen in de aarde, terwijl de maan maar iets meer dan een kwart zo breed is?",
+        "options": [
+          "Omdat een bol ook hoog en diep is, dus het verschil in breedte telt drie keer mee",
+          "Omdat de aarde een holle bol is waar extra ruimte in zit",
+          "Omdat je de manen platgedrukt kunt stapelen",
+          "Omdat de maan veel lichter is dan de aarde"
+        ],
+        "correct": 0,
+        "explain": "Inhoud groeit niet alleen met de breedte, maar ook met de hoogte en diepte. Het breedteverschil van bijna 3,7 keer werkt daarom drie keer door, en dat geeft ongeveer 49. Hele, ronde manen passen er overigens minder van, want tussen bollen blijft altijd lege ruimte."
+      },
+      "ama": {
+        "q": "De diameter van de aarde is ongeveer 3,7 keer die van de maan. Hoe kom je daaruit op het aantal manen dat qua volume in de aarde past?",
+        "options": [
+          "Je kwadrateert 3,7, dus ongeveer 14",
+          "Je neemt 3,7 tot de vierde macht, dus ongeveer 187",
+          "Je neemt 3,7 tot de derde macht, dus ongeveer 49",
+          "Je vermenigvuldigt 3,7 met 2, dus ongeveer 7"
+        ],
+        "correct": 2,
+        "explain": "Volume schaalt met de derde macht van de straal of diameter. 3,7 tot de derde is ongeveer 50, in lijn met NASA's volumeverhouding van 0,0203 (ongeveer 1/49). Het kwadraat zou de verhouding van oppervlakten geven, niet van inhoud."
+      },
+      "pro": {
+        "q": "Hoe verhoudt het volume van de maan zich tot dat van de aarde als de stralen zich verhouden als ongeveer 0,273 : 1?",
+        "options": [
+          "Ongeveer 0,273, want volume is evenredig met de straal",
+          "Ongeveer 0,020, want volume is evenredig met de derde macht van de straal",
+          "Ongeveer 0,005, want volume is evenredig met de vierde macht van de straal",
+          "Ongeveer 0,075, want volume is evenredig met het kwadraat van de straal"
+        ],
+        "correct": 1,
+        "explain": "Voor een bol geldt V = 4/3 πr³, dus de volumeverhouding is (0,273)³ ≈ 0,0203. Dat komt overeen met NASA's waarde en betekent dat er ongeveer 49 maanvolumes in het aardvolume gaan. Het kwadraat 0,075 is juist de verhouding van de oppervlakten."
+      }
+    },
+    {
       "datum": "2027-01-01",
       "slug": "hoe-ver-weg-is-jupiter",
       "titel": "Hoe ver weg is Jupiter?",
@@ -2002,45 +2040,7 @@
         "correct": 3,
         "explain": "De declinatie van de zon varieert door de obliquiteit van de ecliptica (ongeveer 23,4°) tussen de zonnewenden. Het azimut van op- en ondergang hangt af van die declinatie en van de geografische breedte. Precessie werkt veel te langzaam en de excentriciteit verandert alleen de afstand, niet de richting van het ondergangspunt."
       }
-    },
-    {
-      "datum": "2026-12-19",
-      "slug": "apod-2026-december-19-pinhole-panorama-solargraph",
-      "titel": "Eén belichting van bijna een jaar: zonnebanen boven Sint-Petersburg vastgelegd met een gaatjescamera",
-      "beg": {
-        "q": "Waarom staat de zon in de winter veel lager aan de hemel dan in de zomer?",
-        "options": [
-          "De zon draait in de winter een stuk langzamer rond de aarde",
-          "De wolken in de winter drukken de zon omlaag",
-          "De aarde staat in de winter veel verder van de zon af",
-          "De aardas staat scheef ten opzichte van de baan om de zon"
-        ],
-        "correct": 3,
-        "explain": "De scheve stand van de aardas bepaalt hoe hoog de zon boven de horizon komt, en dus de seizoenen en de daglengte. De afstand tot de zon speelt hierbij nauwelijks een rol: op het noordelijk halfrond staat de aarde in januari zelfs iets dichter bij de zon."
-      },
-      "ama": {
-        "q": "Op een solargraaf van Sint-Petersburg ligt de zonnebaan het dichtst bij het zenit; bij welk moment hoort die baan?",
-        "options": [
-          "De winterzonnewende, wanneer de zon het laagst staat",
-          "De herfst-equinox, wanneer de zon precies in het oosten opkomt",
-          "De lente-equinox, wanneer dag en nacht even lang zijn",
-          "De zomerzonnewende, wanneer de zon het hoogst staat"
-        ],
-        "correct": 3,
-        "explain": "Bij de zomerzonnewende bereikt de zon op het noordelijk halfrond haar hoogste stand, dus ligt die baan het dichtst bij het zenit. De baan langs de horizon hoort bij de winterzonnewende. Dat de zon nooit helemaal in het zenit komt, komt doordat Sint-Petersburg op ongeveer 60 graden noorderbreedte ligt."
-      },
-      "pro": {
-        "q": "Wat is de hoogte van de zon boven de horizon op het middaguur bij de zomerzonnewende op noorderbreedte φ, met aardasHelling ε ≈ 23,4°?",
-        "options": [
-          "90° − φ − ε",
-          "φ + ε",
-          "90° − φ",
-          "90° − φ + ε"
-        ],
-        "correct": 3,
-        "explain": "De zon staat bij de zomerzonnewende op declinatie +ε, dus is de culminatiehoogte h = 90° − φ + ε. Bij de winterzonnewende is het 90° − φ − ε. Voor Sint-Petersburg (φ ≈ 60°) is het verschil tussen beide extremen dus 2ε ≈ 47°."
-      }
     }
   ],
-  "bijgewerkt": "2027-01-01T07:29:28.434Z"
+  "bijgewerkt": "2027-01-02T07:28:51.242Z"
 }
